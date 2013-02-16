@@ -1,13 +1,24 @@
 ## Target date April 5th 2013
 
-Capabilities:
+### Code architecture:
+1. Allow for the following components to be easily substituted:
+
+  1. Manifest parsing
+  2. Segment parsing (to allow MBFF, TS and other segmenrt types to be support
+  3. Switching rules and adaption logic
+  4. Buffering logic
+  5. Request sequencing logic
+  6. Retry and error handling
+
+
+### Capabilities:
 
 1. Load and parse the conformance manifests listed in the Reference Samples page. These are pulled from the DASH264 v0.9 test cases. 
-2. Understand and be able to interpret the following segment addressing schemes:
-  2.1 SegmentTemplate
-  2.2 SegmentTimeline
-  2.3 SegmentList
-  2.4 SegementBase
+2. Understand and be able to interpret the following segment addressing schemes:  
+   2. SegmentTemplate
+   2. SegmentTimeline
+   2. SegmentList
+   2. SegementBase
 3. Sequence and request the appropriate video and audio segments
 4. Append the media data correctly via the MediaSource API.
 5. Implement adaption logic to switch between video and audio representations as throughput fluctuates.
@@ -18,7 +29,7 @@ Capabilities:
 
 
 
-Debug player UI requirements
+### Debug player UI requirements:
 
 1. Video display area.
 2. Native play/pause/seek/vol controls are acceptable.
@@ -27,7 +38,7 @@ Debug player UI requirements
 5. Debug trace, with enable/disable as well as filter. 
 6. Detect if MSE is not supported in the browser and if it isn't, notify the user in a clear manner and do not load (or disable) any input or display components. 
 
-Conformance manifests:
+### Conformance manifests:
 
 1. Basic On-Demand
 2. Multi-resolution Video
