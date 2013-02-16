@@ -1,4 +1,4 @@
-## Milestone 1.0 - target date April 5th 2013
+## Target date April 5th 2013
 
 Capabilities:
 
@@ -27,7 +27,8 @@ Debug player UI requirements
 5. Debug trace, with enable/disable as well as filter. 
 6. Detect if MSE is not supported in the browser and if it isn't, notify the user in a clear manner and do not load (or disable) any input or display components. 
 
-Conformance manifests
+Conformance manifests:
+
 1. Basic On-Demand
 2. Multi-resolution Video
 3. Multiple Audio Representations
