@@ -1,6 +1,6 @@
-The player is a set of many small, discrete "classes".  The goal was to group related decisions together, but to keep groups of decisions fairly small, so that any one (or more) decisions can be easily extended/overwritten.
+The player is a set of many small, discrete "classes".  The goal was to group related decisions together, but to keep groups of decisions fairly small, so that any decision can be easily extended/overwritten.
 
-After identifying which decision you would like to change, you should first implement your own version of the method.
+After identifying which decision you would like to change you should first implement your own version of the method.
 
 For example, here's how you might override the decision 'shouldBufferMore' (which decides whether or not more data should be loaded into the buffer).
 [source,javascript]
