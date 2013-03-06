@@ -53,8 +53,8 @@ var video = document.querySelector(".dash-video-player video"),
     context = new MyPackage.classes.SuperContext(),
     player = new MediaPlayer(context);
 
-    player.startup();
-    player.autoPlay = true;
-    player.attachView(video);
-    player.attachSource(source);
+player.startup();
+player.autoPlay = true;
+player.attachView(video);
+player.attachSource(source);
 ----
