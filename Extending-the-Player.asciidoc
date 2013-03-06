@@ -18,7 +18,7 @@ MyPackage.classes.SuperBufferDecisions.prototype = new MediaPlayer.dependencies.
 MyPackage.classes.SuperBufferDecisions.prototype.constructor = MyPackage.classes.SuperBufferDecisions;
 ----
 
-This 'class' has been placed inside of it's own package `MyPackage.classes` so that there's no global conflicts.  The prototype of `SuperBufferDecisions` has been set to an instance of the `MediaPlayer.dependencies.BufferExtensions' object.  This is a very simple form of inheritance.  The methods we wanted to override has been defined in the return block.
+This "class" has been placed inside of it's own package `MyPackage.classes` so that there's no global conflicts.  The prototype of `SuperBufferDecisions` has been set to an instance of the `MediaPlayer.dependencies.BufferExtensions' object.  This is a very simple form of inheritance.  The methods we wanted to override has been defined in the return block.
 
 Next we need to tell the player to use the new class instead of the preexisting class.
 
