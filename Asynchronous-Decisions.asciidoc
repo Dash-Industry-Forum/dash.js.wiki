@@ -11,10 +11,12 @@ This allows the decision to be asynchronous while letting the code be organized 
 To create and return a promise, a deferred object must first be created.  This object contains the promise that will be returned.  Later, when a value has been produced, the deferred object can be resolved, which will fulfill the promise callback.
 It's even OK to resolve a deferred instance before returning the promise.  As soon as a callback is added to the promise it will be fulfilled if the deferred instance was already resolved.
 A deferred instance can also be rejected should the promise cannot be fulfilled.  This will trigger the fail callback (if any) registered with the promise.
+
 Here's a very basic example:
-`
+[source,javascript]
+----
 function getPromise () {
-     var deferred = Q.defer()';
+     var deferred = Q.defer();
      deferred.resolve(value);
      return deferred.promise;
 }
@@ -26,12 +28,13 @@ function doSomething () {
           }
      );
 }
-`
+----
 
 If a decision does not need to be asynchronous, the framework has a method that returns a synchronous promise.  This method is `Q.when(value)`.
 
 Here's a slightly more real example:
-`
+[source,javascript]
+----
 function shouldLoadNextFragment () {
      var result = (this.bufferLength < manifest.minBufferTime);
      Q.when(result);
@@ -77,4 +80,4 @@ function doLoadIfRequired () {
           }
      );
 }
-`
+----
