@@ -1,6 +1,12 @@
 Menu
 
-* [Asynchronous Decisions](Asynchronous Decisions)
+
+* [Asynchronous Decisions](
+* [Extending the Player](
+* [JSLint Compliance](
+* [Milestone 1.0 Scope](
+
+
 
 
 ### What
