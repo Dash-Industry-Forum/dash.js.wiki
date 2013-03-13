@@ -1,3 +1,8 @@
+Menu
+
+* [Asynchronous Decisions](Asynchronous Decisions)
+
+
 ### What
 dash.js is an initiative to establish a production quality framework for building video and audio players that play back MPEG-DASH content using client-side JavaScript libraries leveraging the [Media Source Extensions](https://dvcs.w3.org/hg/html-media/raw-file/tip/media-source/media-source.html) API set as defined by the W3C. The core objectives of this project are to build an open source Javascript library which
 * Is codec agnostic
