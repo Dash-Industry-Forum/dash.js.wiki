@@ -5,6 +5,7 @@ Menu
 * [Extending the Player](https://github.com/Dash-Industry-Forum/dash.js/wiki/Extending-the-Player)
 * [JSLint Compliance](https://github.com/Dash-Industry-Forum/dash.js/wiki/JSLint-Compliance)
 * [Milestone 1.0 Scope](https://github.com/Dash-Industry-Forum/dash.js/wiki/Milestone-1.0-Scope)
+* [Meeting Minutes](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-Minutes)
 
 
 
