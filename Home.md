@@ -1,13 +1,11 @@
 Menu
 
-
 * [Asynchronous Decisions](https://github.com/Dash-Industry-Forum/dash.js/wiki/Asynchronous-Decisions)
 * [Extending the Player](https://github.com/Dash-Industry-Forum/dash.js/wiki/Extending-the-Player)
 * [JSLint Compliance](https://github.com/Dash-Industry-Forum/dash.js/wiki/JSLint-Compliance)
 * [Milestone 1.0 Scope](https://github.com/Dash-Industry-Forum/dash.js/wiki/Milestone-1.0-Scope)
+* [How to Contribute Code](https://github.com/Dash-Industry-Forum/dash.js/wiki/How-to-Contribute-Code)
 * [Meeting Minutes](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-Minutes)
-
-
 
 
 ### What
