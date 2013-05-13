@@ -8,4 +8,4 @@ We welcome contributions. Here are the steps necessary to contribute to this pro
 5. If you are submitting code as an individual or on behalf of a company who is _not a member_ of the DASH [Industry Forum](http://dashif.org/members), then download, sign, scan and email back to the email list the [Feedback Agreement](http://dashif.org/documents/DASH-IF-Feedback-Agreement-5-9-2013.pdf). Your code will not be reviewed and accepted by the Admins until this has been received. DASH IF members do not need to take this step, as the Forum's By-Laws already cover your submission to this open source project. 
 6. Issue a Pull Request.
 7. The Admins will review your code and may optionally request conformance, functional or other changes. Work with them to resolve any issues. 
-8. Your code will be added to the main branch and available for all. 
+8. Upon acceptance, your code will be added to the main branch and available for all. 
