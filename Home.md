@@ -33,7 +33,7 @@ HTTP Adaptive streaming provides for robust streaming, with random access, that 
 This project is organized by the [Dash Industry Forum](http://dashif.org), a non-profit industry association established to catalyze the adoption of MPEG-DASH. [Membership](http://dashif.org/members/) includes many large media companies, including Microsoft, Qualcomm, Ericsson, Adobe, Sony, Cisco, Intel and Akamai. 
 
 ### License
-All code in this repository is covered by the [BSD-3 license](http://opensource.org/licenses/BSD-3-Clause). This permissive license allows redistribution and use in source and binary forms, with or without modification, without cost or any license fees. It is our intent that you use this code to freely build DASH player for personal, company internal, or commercial purposes.
+All code in this repository is covered by the [BSD-3 license](http://opensource.org/licenses/BSD-3-Clause). This permissive license allows redistribution and use in source and binary forms, with or without modification, without cost or any license fees. It is our intent that you use this code to freely build DASH players for personal, company internal, or commercial purposes.
 
 ### Email list
 This project communicates via the 'dashjs' Google group.  You may apply to join the email list by visiting [https://groups.google.com/d/forum/dashjs](https://groups.google.com/d/forum/dashjs).
