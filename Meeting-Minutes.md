@@ -1,3 +1,19 @@
+**May 14, 2013**
+
+Present Will,
+
+Agenda
+
+1. Confirm time for meeting or ask for adjustments
+2. Summarize updates to site
+ 1. License headers added to files
+ 2. "How to contribute" section added to wiki, along with links to the feedback agreement.
+ 3. Reference player updated to v0.2.3
+3. Governance doc distributed by Ross - discuss
+4. MS to submit code for SME. 
+5. Launch, blog, promote - when ? 
+
+
 **April 26, 2013**
 
 Present Will, Doug, Ross, Bart, Angelo, Yojak, Jeff, Steve, Nathan, Kirk, John, Rich, Vishal, Makoto,Charles
