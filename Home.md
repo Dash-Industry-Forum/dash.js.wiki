@@ -7,6 +7,8 @@ Menu
 * [How to Contribute Code](https://github.com/Dash-Industry-Forum/dash.js/wiki/How-to-Contribute-Code)
 * [Meeting Minutes](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-Minutes)
 
+### Demo
+Find the latest working version of the player [here](http://dashif.org/reference/players/javascript/index.html).
 
 ### What
 dash.js is an initiative to establish a production quality framework for building video and audio players that play back MPEG-DASH content using client-side JavaScript libraries leveraging the [Media Source Extensions](https://dvcs.w3.org/hg/html-media/raw-file/tip/media-source/media-source.html) API set as defined by the W3C. The core objectives of this project are to build an open source Javascript library which
