@@ -11,7 +11,8 @@ Agenda
  3. Reference player updated to v0.2.3
 3. Governance doc distributed by Ross - discuss
 4. MS to submit code for SME. 
-5. Launch, blog, promote - when ? 
+5. List of features for DASH IOP.
+6. Launch, blog, promote - when ? 
 
 
 **April 26, 2013**
