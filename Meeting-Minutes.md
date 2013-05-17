@@ -5,14 +5,15 @@ Present Will,
 Agenda
 
 1. Confirm time for meeting or ask for adjustments
-2. Summarize updates to site
+2. Switch over to DASH IF audio and webex for future calls 
+3. Summarize updates to site
  1. License headers added to files
  2. "How to contribute" section added to wiki, along with links to the feedback agreement.
  3. Reference player updated to v0.2.3
-3. Governance doc distributed by Ross - discuss
-4. MS to submit code for SME. 
-5. List of features for DASH IOP.
-6. Launch, blog, promote - when ? 
+4. Governance doc distributed by Ross - discuss
+5. MS to submit code for SME. 
+6. List of features for DASH IOP.
+7. Launch, blog, promote - when ? 
 
 
 **April 26, 2013**
