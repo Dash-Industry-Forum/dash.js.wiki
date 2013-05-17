@@ -5,21 +5,21 @@ Present Will, Jeff, Bart, Kirk, Angelo, Nathan, Alex, Ross, Jan, Iraj, Kilroy, B
 Agenda
 
 1. Confirm time for meeting or ask for adjustments - stick with time. 10h00 PST every two weeks starting May 17th
-2. Switch over to DASH IF audio and webex for future calls  - from next meeting. Will to update meeting invite. 
+2. Switch over to DASH IF audio and webex for future calls  - from next meeting. **Will** to update meeting invite. 
 3. Summarize updates to site
  1. License headers added to files
  2. "How to contribute" section added to wiki, along with links to the feedback agreement.
  3. Reference player updated to v0.2.3
  4. MS code - fixes for other browsers, test infrastructure, using grunt. 
 4. Add read-me for how-to run grunt and tests - Kirk. 
-5. Ross to add Kirk as Admin, to take role of Project Committer. 
-6. Governance doc distributed by Ross - discussed and approved by those present. . Need continuous integration later. Ross to mount gov doc on wiki. Need new page to list roles. 
-7. Bart sends out doc for integration changes - [ http://nvie.com/posts/a-successful-git-branching-model/]( http://nvie.com/posts/a-successful-git-branching-model/) - please review. 
-8. Open pull requests - who is reviewing - Nathan is looking. Nathan response to pull request from Adam and Ross will follow-up with him about procedure. 
-9. Send copy of any signed feedback agreements to DASH IF Exec Director for safe-keeping. Will to do. 
-10. Ask Google for logo to add to contributors section of player - Will. 
-11. Will to make bullet points for Jan. Jan to pimp Jeff's session at SME next week. 
-12 Nathan send Kirk list of test vectors that don't work in Chrome to test in IE. . 
+5. **Ross** to add Kirk as Admin, to take role of Project Committer. 
+6. Governance doc distributed by Ross - discussed and approved by those present. . Need continuous integration later. **Ross **to mount gov doc on wiki. Need new page to list roles. 
+7. **Bart** sends out doc for integration changes - [ http://nvie.com/posts/a-successful-git-branching-model/]( http://nvie.com/posts/a-successful-git-branching-model/) - please review. 
+8. Open pull requests - who is reviewing - Nathan is looking. **Nathan **response to pull request from Adam and **Ross **will follow-up with him about procedure. 
+9. Send copy of any signed feedback agreements to DASH IF Exec Director for safe-keeping. **Will** to do. 
+10. Ask Google for logo to add to contributors section of player - **Will**. 
+11. **Will** to make bullet points for Jan. Jan to pimp Jeff's session at SME next week. 
+12. **Nathan** send Kirk list of test vectors that don't work in Chrome to test in IE. . 
 13 At SME, the general DASH session will announce the project and demo the player. Jeff goes in to deeper dive. Current status is that project is announced but we will defer 1.0 release until broader compatibility is achieved against test vectors after browser upgrades. 
 
 
