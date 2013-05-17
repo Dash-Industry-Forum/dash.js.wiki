@@ -11,9 +11,9 @@ Agenda
  2. "How to contribute" section added to wiki, along with links to the feedback agreement.
  3. Reference player updated to v0.2.3
  4. MS code - fixes for other browsers, test infrastructure, using grunt. 
-4. Add read-me for how-to run grunt and tests - Kirk. 
+4. Add read-me for how-to run grunt and tests - **Kirk**. 
 5. **Ross** to add Kirk as Admin, to take role of Project Committer. 
-6. Governance doc distributed by Ross - discussed and approved by those present. . Need continuous integration later. **Ross **to mount gov doc on wiki. Need new page to list roles. 
+6. Governance doc distributed by Ross - discussed and approved by those present. . Need continuous integration later. **Ross** to mount gov doc on wiki. Need new page to list roles. 
 7. **Bart** sends out doc for integration changes - [ http://nvie.com/posts/a-successful-git-branching-model/]( http://nvie.com/posts/a-successful-git-branching-model/) - please review. 
 8. Open pull requests - who is reviewing - Nathan is looking. **Nathan **response to pull request from Adam and **Ross **will follow-up with him about procedure. 
 9. Send copy of any signed feedback agreements to DASH IF Exec Director for safe-keeping. **Will** to do. 
