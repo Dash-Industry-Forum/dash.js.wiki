@@ -11,9 +11,10 @@ Agenda
  2. "How to contribute" section added to wiki, along with links to the feedback agreement.
  3. Reference player updated to v0.2.3
 4. Governance doc distributed by Ross - discuss
-5. MS to submit code for SME. 
-6. List of features for DASH IOP.
-7. Launch, blog, promote - when ? 
+5. Open pull requests - who is reviewing
+6. MS to submit code for SME. 
+7. List of features for DASH IOP.
+8. Launch, blog, promote - when ? 
 
 
 **April 26, 2013**
