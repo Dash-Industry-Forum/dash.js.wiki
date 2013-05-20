@@ -5,7 +5,7 @@ Menu
 * [JSLint Compliance](https://github.com/Dash-Industry-Forum/dash.js/wiki/JSLint-Compliance)
 * [Grunt tasks](https://github.com/Dash-Industry-Forum/dash.js/wiki/Grunt-tasks)
 * [Milestone 1.0 Scope](https://github.com/Dash-Industry-Forum/dash.js/wiki/Milestone-1.0-Scope)
-* [How to Contribute Code](https://github.com/Dash-Industry-Forum/dash.js/wiki/How-to-Contribute-Code)
+* [How to Contribute](https://github.com/Dash-Industry-Forum/dash.js/wiki/How-to-Contribute)
 * [Meeting Minutes](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-Minutes)
 
 ### Demo
