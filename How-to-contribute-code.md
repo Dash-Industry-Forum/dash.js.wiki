@@ -1,0 +1,1 @@
+Content moved to https://github.com/Dash-Industry-Forum/dash.js/wiki/How-to-Contribute
