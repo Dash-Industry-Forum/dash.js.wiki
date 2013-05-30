@@ -1,11 +1,15 @@
-# May 31st, 2013
+This page contains the agenda for our next meeting and the minutes for our previous meetings.
+
+# AGENDA: May 31st, 2013
 
 Present: Ross,
+## Approval of Minutes from May 17th Meeting
+Minutes of May 17th Meeting were approved with the following changes:
 
-## Agenda
+1. TBD
 
-### Status Update
-#### Actions from May 17th Meeting
+## Status Update
+### Actions from May 17th Meeting
 
 1. DONE: Add read-me for how-to run grunt and tests - **Kirk**
 1. DONE: **Ross** to add Kirk as Admin, to take role of Project Committer
@@ -22,17 +26,22 @@ Present: Ross,
 1. **Nathan** send Kirk list of test vectors that don't work in Chrome to test in IE.
 1. DONE: At SME, the general DASH session will announce the project and demo the player. Jeff goes in to deeper dive. Current status is that project is announced but we will defer 1.0 release until broader compatibility is achieved against test vectors after browser upgrades. 
 
-####  Feedback from SME
 
-### Discussion Items
+## Discussion Items
 
-#### Code Coordination Strategy
+###  Feedback from SME
+
+
+### Code Coordination Strategy
 **Bart** requested that we review a [proposed branching strategy](http://nvie.com/posts/a-successful-git-branching-model/) and consider adopting it.
 
+### Keeping the project community informed.
+**Ross** observes that bi-weekly meetings can be productive but they can also exclude community members unable to attend.
+
+**Ross** proposes that no decisions are made in meetings. Such meetings should create proposals which will be submitted to the mailing list and subject to the appropriate [decision making process](https://github.com/Dash-Industry-Forum/dash.js/wiki/governance-model) this will ensure maximum participation and oversight from project members.
 
 
-
-**May 17, 2013**
+** Minutes: May 17, 2013
 
 Present Will, Jeff, Bart, Kirk, Angelo, Nathan, Alex, Ross, Jan, Iraj, Kilroy, Beatrice
 
