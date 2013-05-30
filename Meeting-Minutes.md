@@ -1,3 +1,37 @@
+# May 31st, 2013
+
+Present: Ross,
+
+## Agenda
+
+### Status Update
+#### Actions from May 17th Meeting
+
+1. DONE: Add read-me for how-to run grunt and tests - **Kirk**
+1. DONE: **Ross** to add Kirk as Admin, to take role of Project Committer
+1. IN PROGRESS: **Ross** to mount gov doc on wiki. 
+    1. DONE: Need new page to list roles (see https://github.com/Dash-Industry-Forum/dash.js/wiki/governance-model)
+    1. DONE: Describe decision making process (see https://github.com/Dash-Industry-Forum/dash.js/wiki/governance-model)
+    1. Expand contribution process
+    1. Map GitHub roles to project roles
+1. DONE: **Bart** sends out doc for integration changes - [ http://nvie.com/posts/a-successful-git-branching-model/]( http://nvie.com/posts/a-successful-git-branching-model/)
+1. DONE: **Nathan** response to pull request from Adam and **Ross **will follow-up with him about procedure. 
+1. Send copy of any signed feedback agreements to DASH IF Exec Director for safe-keeping. **Will** to do. 
+1. DONE: Ask Google for logo to add to contributors section of player - **Will**. 
+1. DONE: **Will** to make bullet points for Jan. Jan to pimp Jeff's session at SME next week. 
+1. **Nathan** send Kirk list of test vectors that don't work in Chrome to test in IE.
+1. DONE: At SME, the general DASH session will announce the project and demo the player. Jeff goes in to deeper dive. Current status is that project is announced but we will defer 1.0 release until broader compatibility is achieved against test vectors after browser upgrades. 
+
+####  Feedback from SME
+
+### Discussion Items
+
+#### Code Coordination Strategy
+**Bart** requested that we review a [proposed branching strategy](http://nvie.com/posts/a-successful-git-branching-model/) and consider adopting it.
+
+
+
+
 **May 17, 2013**
 
 Present Will, Jeff, Bart, Kirk, Angelo, Nathan, Alex, Ross, Jan, Iraj, Kilroy, Beatrice
