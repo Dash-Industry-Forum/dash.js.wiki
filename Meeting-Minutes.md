@@ -26,11 +26,10 @@ Minutes of May 17th Meeting were approved with the following changes:
 1. **Nathan** send Kirk list of test vectors that don't work in Chrome to test in IE.
 1. DONE: At SME, the general DASH session will announce the project and demo the player. Jeff goes in to deeper dive. Current status is that project is announced but we will defer 1.0 release until broader compatibility is achieved against test vectors after browser upgrades. 
 
-
 ## Discussion Items
 
 ###  Feedback from SME
-
+**Jeff** to provide feedback from his session at Streaming Media East.
 
 ### Code Coordination Strategy
 **Bart** requested that we review a [proposed branching strategy](http://nvie.com/posts/a-successful-git-branching-model/) and consider adopting it.
@@ -38,10 +37,9 @@ Minutes of May 17th Meeting were approved with the following changes:
 ### Keeping the project community informed.
 **Ross** observes that bi-weekly meetings can be productive but they can also exclude community members unable to attend.
 
-**Ross** proposes that no decisions are made in meetings. Such meetings should create proposals which will be submitted to the mailing list and subject to the appropriate [decision making process](https://github.com/Dash-Industry-Forum/dash.js/wiki/governance-model) this will ensure maximum participation and oversight from project members.
+**Ross** proposes that no decisions are made in meetings. Such meetings should create proposals which will be submitted to the mailing list and subject to the appropriate [decision making process](https://github.com/Dash-Industry-Forum/dash.js/wiki/governance-model) this will ensure maximum participation and oversight from project members. Meeting minutes will therefore be shared via the mailing list after each minute.
 
-
-** Minutes: May 17, 2013
+# Minutes: May 17, 2013
 
 Present Will, Jeff, Bart, Kirk, Angelo, Nathan, Alex, Ross, Jan, Iraj, Kilroy, Beatrice
 
@@ -67,7 +65,7 @@ Agenda
 
 
 
-**April 26, 2013**
+# Minutes: April 26, 2013
 
 Present Will, Doug, Ross, Bart, Angelo, Yojak, Jeff, Steve, Nathan, Kirk, John, Rich, Vishal, Makoto,Charles
 
