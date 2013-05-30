@@ -39,6 +39,9 @@ Minutes of May 17th Meeting were approved with the following changes:
 
 **Ross** proposes that no decisions are made in meetings. Such meetings should create proposals which will be submitted to the mailing list and subject to the appropriate [decision making process](https://github.com/Dash-Industry-Forum/dash.js/wiki/governance-model) this will ensure maximum participation and oversight from project members. Meeting minutes will therefore be shared via the mailing list after each minute.
 
+### Proposed Decision making process
+**Ross** Shared a document on [decision making process](https://github.com/Dash-Industry-Forum/dash.js/wiki/governance-model) via the mailing list. This is under review via the lazy consensus process.
+
 # Minutes: May 17, 2013
 
 Present Will, Jeff, Bart, Kirk, Angelo, Nathan, Alex, Ross, Jan, Iraj, Kilroy, Beatrice
