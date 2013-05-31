@@ -28,11 +28,33 @@ Minutes of May 17th Meeting were approved with the following changes:
 
 ## Discussion Items
 
-###  Feedback from SME
+###  Feedback from Streaming Media East
 **Jeff** to provide feedback from his session at Streaming Media East.
 
 ### Code Coordination Strategy
 **Bart** requested that we review a [proposed branching strategy](http://nvie.com/posts/a-successful-git-branching-model/) and consider adopting it.
+
+### Better JS Library management
+**Will** observes we need all these external libraries to function. (UI excluded)
+
+    <!-- Libraries -->
+    <script src="app/lib/jquery/js/jquery-1.8.3.min.js"></script> 94KB
+    <script src="app/lib/q.js"></script> 46KB
+    <script src="app/lib/dijon.js"></script> 22KB
+    <script src="app/lib/xml2json.js"></script> 10KB
+    <script src="app/lib/objectiron.js"></script> 7KB
+    <script src="app/lib/long.js"></script> 23KB
+    <script src="app/lib/Math.js"></script> 1KB
+
+    <!-- Minified Dash -->
+    <script src="dash.min.js"></script> 72KB
+
+Do we really need all of these? Could we replace the entire library with a few functions that are actually used? Right now we have a download of 275KB to play adaptive content. The Flash code we have to do the same is 42KB. 
+
+The general goals could be expressed as:
+1. using as little of external libraries as possible 
+1. keeping the minimum code necessary for playback to < 50KB. 
+1. if having a external libraries is unavoidable, then can we aggregate while minimizing so that there is a single dash.min.js which in a single GET request delivers all the necessary code for playback. 
 
 ### Keeping the project community informed.
 **Ross** observes that bi-weekly meetings can be productive but they can also exclude community members unable to attend.
