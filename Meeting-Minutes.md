@@ -1,12 +1,11 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings.
 
-# AGENDA: May 31st, 2013
+# DRAFT MINUTES: May 31st, 2013
 
-Present: Ross,
+Present: Ross, Jeff, Will, Iraj, Kirk, Nathan, Beatrice, Kilroy, 
+
 ## Approval of Minutes from May 17th Meeting
-Minutes of May 17th Meeting were approved with the following changes:
-
-1. TBD
+Minutes of May 17th Meeting were approved with the no changes.
 
 ## Status Update
 ### Actions from May 17th Meeting
@@ -20,19 +19,28 @@ Minutes of May 17th Meeting were approved with the following changes:
     1. Map GitHub roles to project roles
 1. DONE: **Bart** sends out doc for integration changes - [ http://nvie.com/posts/a-successful-git-branching-model/]( http://nvie.com/posts/a-successful-git-branching-model/)
 1. DONE: **Nathan** response to pull request from Adam and **Ross **will follow-up with him about procedure. 
-1. Send copy of any signed feedback agreements to DASH IF Exec Director for safe-keeping. **Will** to do. 
+1. DONE Send copy of any signed feedback agreements to DASH IF Exec Director for safe-keeping. **Will** to do. 
 1. DONE: Ask Google for logo to add to contributors section of player - **Will**. 
 1. DONE: **Will** to make bullet points for Jan. Jan to pimp Jeff's session at SME next week. 
-1. **Nathan** send Kirk list of test vectors that don't work in Chrome to test in IE.
+1. DONE **Nathan** send Kirk list of test vectors that don't work in Chrome to test in IE.
 1. DONE: At SME, the general DASH session will announce the project and demo the player. Jeff goes in to deeper dive. Current status is that project is announced but we will defer 1.0 release until broader compatibility is achieved against test vectors after browser upgrades. 
 
 ## Discussion Items
 
 ###  Feedback from Streaming Media East
-**Jeff** to provide feedback from his session at Streaming Media East.
+**Jeff** provided feedback from his session at Streaming Media East.
+
+* Couple of good sessions.
+* Lots of good feedback and interest.
+* Will observed that in the demo it was hard to see debug player details, e.g. unable to see it was a 6Mb stream at 1080p, and unable to see bandwidth throttling. 
+  * Perhaps have some other items of importance, e.g. overlay advertising.
 
 ### Code Coordination Strategy
-**Bart** requested that we review a [proposed branching strategy](http://nvie.com/posts/a-successful-git-branching-model/) and consider adopting it.
+**Bart** [proposed a branching strategy](http://nvie.com/posts/a-successful-git-branching-model/) 
+
+Kirk suggests the project is not large enough yet, but Nathan recognised it as the process used internally at Digital Primates. Since the process does not add significant overhead it was agreed that the project will adopt this process of code management now so that we are ready to scale as appropriate.
+
+There is an open issue with respect to how the project agrees that branches are pushed to master. This will be addressed by active developers over the coming weeks and months.
 
 ### Better JS Library management
 **Will** observes we need all these external libraries to function. (UI excluded)
@@ -56,13 +64,36 @@ The general goals could be expressed as:
 1. keeping the minimum code necessary for playback to < 50KB. 
 1. if having a external libraries is unavoidable, then can we aggregate while minimizing so that there is a single dash.min.js which in a single GET request delivers all the necessary code for playback. 
 
+**Jeff** suggests JQuery might be removable
+**Will** requests that other files are bundled an minimized
+**Jeff** Perhaps we should to make this happen at build time
+
+It was agreed to create issues for the removal of JQuery and the automation of bundling of libraries at build time.
+
 ### Keeping the project community informed.
 **Ross** observes that bi-weekly meetings can be productive but they can also exclude community members unable to attend.
 
-**Ross** proposes that no decisions are made in meetings. Such meetings should create proposals which will be submitted to the mailing list and subject to the appropriate [decision making process](https://github.com/Dash-Industry-Forum/dash.js/wiki/governance-model) this will ensure maximum participation and oversight from project members. Meeting minutes will therefore be shared via the mailing list after each minute.
+**Ross** proposes that no decisions are made in meetings. Such meetings should create proposals which will be submitted to the mailing list and subject to the appropriate [decision making process](https://github.com/Dash-Industry-Forum/dash.js/wiki/governance-model) this will ensure maximum participation and oversight from project members. Meeting minutes will therefore be shared via the mailing list after each meeting.
+
+After we clarified that these items need not be voted upon in most cases (approved by lazy consensus) this proposal was accepted.
 
 ### Proposed Decision making process
 **Ross** Shared a document on [decision making process](https://github.com/Dash-Industry-Forum/dash.js/wiki/governance-model) via the mailing list. This is under review via the lazy consensus process.
+
+Ross encouraged attendees at the meeting to review the page and raise any issues on the mailing list.
+
+### Using mailing list
+
+The team are encouraged to use the [mailing list]( https://groups.google.com/d/forum/dashjs) as much as possible for communications as this encourages third parties to participate in the project.
+
+### Press coverage
+
+DASH-IF press conference week of June 10th plus release
+
+## ACTIONS:
+
+1. **Ross** Add issue to remove JQuery library
+1. **Ross** Add issue to add JS library concatenation and minification to build
 
 # Minutes: May 17, 2013
 
