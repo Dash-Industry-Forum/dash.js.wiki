@@ -92,8 +92,8 @@ DASH-IF press conference week of June 10th plus release
 
 ## ACTIONS:
 
-1. **Ross** Add issue to remove JQuery library
-1. **Ross** Add issue to add JS library concatenation and minification to build
+1. DONE: **Ross** Add issue to remove JQuery library
+1. DONE: **Ross** Add issue to add JS library concatenation and minification to build
 
 # Minutes: May 17, 2013
 
