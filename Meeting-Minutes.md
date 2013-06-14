@@ -17,7 +17,7 @@ Minutes of May 31st Meeting were approved with the [no changes/the following cha
     1. DONE: Describe decision making process (see https://github.com/Dash-Industry-Forum/dash.js/wiki/governance-model)
     1. Expand contribution process
     1. DONE: Define draft release process
-    1. Map GitHub roles to project roles
+    1. DONE: Map GitHub roles to project roles
 
 ### Release management
 
@@ -36,6 +36,12 @@ Questions:
     - for 0.*.0 releases?
     - for 0.2.* releases?
   - Any feedback on the proposed process?
+
+### Role identification
+
+Ross has created a new GitHub team for DASH.js committers. This allows us to map governance model roles to git roles (updated the wiki page accordingly).
+
+Should any of the current "project coordinators" be moved to the "committer" role?
 
 ### Next release
 
