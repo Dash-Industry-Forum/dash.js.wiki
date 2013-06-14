@@ -1,5 +1,63 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings.
 
+# DRAFT AGENDA: June 14th, 2013
+
+Present: Ross
+
+## Approval of Minutes from May 31st Meeting
+Minutes of May 31st Meeting were approved with the [no changes/the following changes]
+
+## Status Update
+### Outstanding Actions 
+  1. DONE: **Ross** Add issue to remove JQuery library
+  1. DONE: **Ross** Add issue to add JS library concatenation and minification to build
+  1. DONE: **Ross** To share blog post with Jeff and Iraj
+  1. IN PROGRESS: **Ross** to mount gov doc on wiki. 
+    1. DONE: Need new page to list roles (see https://github.com/Dash-Industry-Forum/dash.js/wiki/governance-model)
+    1. DONE: Describe decision making process (see https://github.com/Dash-Industry-Forum/dash.js/wiki/governance-model)
+    1. Expand contribution process
+    1. DONE: Define draft release process
+    1. Map GitHub roles to project roles
+
+### Release management
+
+We agreed to adopt a feature branch management process. It was noted that we need to also define a release management process. Since MS Open Tech is nearing completion of an important feature we would like to agree the release process now, so that we are ready to implement it when the time comes.
+
+Ross has written an outline process at https://github.com/Dash-Industry-Forum/dash.js/wiki/Release-Management and will add details to this as necessary.
+
+Questions:
+  - what is a reasonable time to allow for feature branch review?
+    - that is how long is Lazy Consensus on a pull request?
+  - how long does the IWG need to test and approve a release candidate?
+  - in what form should the release candidate be provided to the IWG?
+  - how is the website updated once a release is made?
+  - who should perform the website updates?
+  - How do we publicise releases?
+    - for 0.*.0 releases?
+    - for 0.2.* releases?
+  - Any feedback on the proposed process?
+
+### Next release
+
+Given that MS Open Tech will be creating a new release in the near future (to incorporate their recent work) we ought to set a target date and expected features.
+
+### Future Release planning
+
+What process should we adopt for release planning?
+  * Do we want to create a roadmap or be responsive to community contributions?
+  * Do we want a regular release cycle?
+
+What constitutes a 0.*.0 release and a 0.12.* release?
+
+What is our target for a 1.0 release?
+
+### Outreach activities
+  * June 13th Press event cancelled
+    * Press release scheduled June 19th
+    * Press conference scheduled June 27th
+  * MS Open Tech blog delayed at request of PWG
+    * Currently planned for June 20th
+
 # DRAFT MINUTES: May 31st, 2013
 
 Present: Ross, Jeff, Will, Iraj, Kirk, Nathan, Beatrice, Kilroy, 
@@ -9,7 +67,6 @@ Minutes of May 17th Meeting were approved with the no changes.
 
 ## Status Update
 ### Actions from May 17th Meeting
-
 1. DONE: Add read-me for how-to run grunt and tests - **Kirk**
 1. DONE: **Ross** to add Kirk as Admin, to take role of Project Committer
 1. IN PROGRESS: **Ross** to mount gov doc on wiki. 
@@ -88,7 +145,7 @@ The team are encouraged to use the [mailing list]( https://groups.google.com/d/f
 
 ### Press coverage
 
-DASH-IF press conference week of June 10th plus release
+DASH-IF press conference week of June 10th press release
 
 ## ACTIONS:
 
