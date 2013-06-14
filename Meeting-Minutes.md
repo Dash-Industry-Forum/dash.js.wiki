@@ -2,7 +2,7 @@ This page contains the agenda for our next meeting and the minutes for our previ
 
 # DRAFT AGENDA: June 14th, 2013
 
-Present: Ross
+Present: Ross, Jeff, Jan, Kirk, Iraj, Beatrice
 
 ## Approval of Minutes from May 31st Meeting
 Minutes of May 31st Meeting were approved with the [no changes/the following changes]
@@ -28,14 +28,27 @@ Ross has written an outline process at https://github.com/Dash-Industry-Forum/da
 Questions:
   - what is a reasonable time to allow for feature branch review?
     - that is how long is Lazy Consensus on a pull request?
+    - 96hrs minimum, account for long weekends etc.
   - how long does the IWG need to test and approve a release candidate?
+    - not needed for minor releases
+    - assumption is that developers have run tests
+    - 2 weeks needed for approval
+  - do we need a release branch for official releases?
+    - Kirk: to drive to discussion on the mailing list
   - in what form should the release candidate be provided to the IWG?
+    - delayed this discussion item in the interests of time
   - how is the website updated once a release is made?
+    - Jeff has access to the javascript landing page and can add a link to the latest version
+    - Will does the rest of the website
   - who should perform the website updates?
-  - How do we publicise releases?
+    - Iraj: can give appropriate people access to website 
+    - Iraj: we can have candidate releases on the website
+    - When there is an approved release main website will change to showcase the approved release
+  - How do we publicise release
+    - delayed this discussion item in the interests of time
     - for 0.*.0 releases?
     - for 0.2.* releases?
-  - Any feedback on the proposed process?
+    - for 1.0.0 release?
 
 ### Role identification
 
@@ -51,11 +64,18 @@ Given that MS Open Tech will be creating a new release in the near future (to in
 
 What process should we adopt for release planning?
   * Do we want to create a roadmap or be responsive to community contributions?
+    * DASH-IF would like a roadmap
+    * Defined by a collaboration between IOP and DASH.js
+    * Roadmap should be managed by IOP, DASH.js follow in Issue tracker
+    * DASH.js have the discussion and prioritise in issue tracker based on available resources and interest
   * Do we want a regular release cycle?
+    - delayed this discussion item in the interests of time
 
 What constitutes a 0.*.0 release and a 0.12.* release?
+    - delayed this discussion item in the interests of time
 
 What is our target for a 1.0 release?
+    - DASH-AVC/264 fully implemented
 
 ### Outreach activities
   * June 13th Press event cancelled
