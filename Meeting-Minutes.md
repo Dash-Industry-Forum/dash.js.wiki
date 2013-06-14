@@ -1,6 +1,6 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings.
 
-# DRAFT AGENDA: June 14th, 2013
+# MINUTES: June 14th, 2013
 
 Present: Ross, Jeff, Jan, Kirk, Iraj, Beatrice
 
