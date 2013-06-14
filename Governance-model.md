@@ -19,6 +19,8 @@ Having been awarded such privileges committers become responsible for all aspect
 
 Merit is not transferable between projects. That is, being made a committer on one DASH-IF project does not give the individual the same standing on other projects. Commit privileges must be earned on a per-project basis.
 
+People in this role are members of the [DASH-Industry-Forum/DASH.js Committers](https://github.com/organizations/Dash-Industry-Forum/teams/429944) team
+ 
 **Project Coordinators** – are DASH-IF Charter/Contributor Member representatives appointed by the Interoperability Working Group (IWG) chair to coordinate open source projects. The Project Coordinators are responsible for:
 -	Facilitating the creation of the open source software project and the infrastructure that it needs to operate
 -	Coordinating and running their assigned project including creation of appropriate development branches and subprojects
@@ -27,6 +29,8 @@ Merit is not transferable between projects. That is, being made a committer on o
 -	Creating Release Candidates of the project after approval of IWG.
 -	Reporting status to the IWG on a monthly basis
 This is a technical role tasked with delivering an open source solution that conforms to the specification produced by the appropriate Working Group. The project coordinator does not define the standards to be implemented, they oversee the production of open source software relating to the standards.
+
+People in this role are members of the [DASH-Industry-Forum/Owners](https://github.com/organizations/Dash-Industry-Forum/teams/280970) team
 
 **Interoperability Workgroup Chair** – this role is defined in the DASH-IF byelaws. 
 
