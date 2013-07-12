@@ -6,15 +6,15 @@ Present - Will, Beatrice, Angelo, Jan, Nathan, Iraj, Ross, Kirk,
 
 1. Approval of minutes from June 14th meeting - approved. Items marked as in-progress for Ross are complete.
 2. Review open bugs - 
-   2.1 #30 - Support for Edit List, necessary to support Universal Pictures initiative for EME playback
-   2.2 #22 - Autoplay not working correctly
-   2.1 #21 - Snowy video - test on Ubuntu be generating a progressive asset and if that is also snowy then close bug as wont-fix. 
-   2.2 #18 - playing EME content. **Kirk** to open a new branch for dev of EME features. IE11 carries EME support for playready, but not clearkey. 
-   2.2 #17 - multi-period support, Fraunhofer Fokus already have an implementation. **Will** to ask if they are interested in submitting. 
+   2. #30 - Support for Edit List, necessary to support Universal Pictures initiative for EME playback
+   2. #22 - Autoplay not working correctly
+   2. #21 - Snowy video - test on Ubuntu be generating a progressive asset and if that is also snowy then close bug as wont-fix. 
+   2. #18 - playing EME content. **Kirk** to open a new branch for dev of EME features. IE11 carries EME support for playready, but not clearkey. 
+   2. #17 - multi-period support, Fraunhofer Fokus already have an implementation. **Will** to ask if they are interested in submitting. 
 3. External contributors submitted to master. **Nathan** to merge with dev. **Will** to update read-me to make it clear that pull requests shouold be against dev. 
-4. 0.2.5 Release - voted down by Jeff/Nathan since test vector support in Chrome has regressed since 0.2.3. Issue #31 opened to address this issue. **Kirk **to take a look. 
+4. 0.2.5 Release - voted down by Jeff/Nathan since test vector support in Chrome has regressed since 0.2.3. Issue #31 opened to address this issue. **Kirk** to take a look. 
 5. DASH IF conducting tests on Tuesday morning July 16th. Jeff will manage testing against client under Chrome and Kirk under IE. Use the best version for the job if it is not 0.2.4 or 0.2.5
-6. We have a one hour section allocated to the reference client during dash.js f2f on Tuesday at 6.30pm. We'll do some demos and also discuss feature priority.  **Will **to create table
+6. We have a one hour section allocated to the reference client during dash.js f2f on Tuesday at 6.30pm. We'll do some demos and also discuss feature priority.  **Will** to create table of DASH spec requirements and dash.js capabilities. 
 7. New test vectors from Thompson causing codec errors in both IE and Chrome. Decided to track these errors as issues with a TEST_VECTOR prefix and see how that works. Push back to Waqar -  **Nathan** and **Kirk**
 8. Congrats to Ross to being elected President of the Apache Software Foundation. Appreciate you experience on this project. 
 
