@@ -1,6 +1,15 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings.
 
-# MINUTES: June 14th, 2013
+# MINUTES: July 12th, 2013
+1. Approval of minutes from June 14th meeting
+2. Review open bugs
+3. 0.2.5 Release
+4. Client testing at DASH IF f2f on Tuesday.
+
+
+***
+
+## MINUTES: June 14th, 2013
 
 Present: Ross, Jeff, Jan, Kirk, Iraj, Beatrice
 
