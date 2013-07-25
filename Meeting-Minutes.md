@@ -1,6 +1,18 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings.
 
-# MINUTES: July 12th, 2013
+# MINUTES: July 25th, 2013
+
+Present - Will, 
+
+1. Approval of minutes from July 12th meeting.
+2. Action items status
+3. Review open bugs
+4. 0.2.5 Release went out. 
+5. DASH IF test results - summary report
+6. 1.0 release milestones. 
+7. Other items
+
+## MINUTES: July 12th, 2013
 
 Present - Will, Beatrice, Angelo, Jan, Nathan, Iraj, Ross, Kirk,
 
