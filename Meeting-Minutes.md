@@ -2,19 +2,26 @@ This page contains the agenda for our next meeting and the minutes for our previ
 
 # MINUTES: July 25th, 2013
 
-Present - Will, 
+Present - Will, Rich, Dan, Nathan, Kirk, Ross, Iraj, Beatrice, 
 
-1. Approval of minutes from July 12th meeting.
-2. Action items status
-3. Review open bugs
-4. 0.2.5 Release went out. 
-5. DASH IF test results - summary report
-6. 1.0 release milestones. 
-7. Other items
+1. Approval of minutes from July 12th meeting - correction, Ross was absent. Edited to fix. 
+2. Action items status - all complete fomr last week except
+ 1. **Will** to adjust readme in master and dev to emphasize that pull requests should be against dev.
+ 2. Tim Williams has a pull request waiting. **Nathan** or **Kirk** to review. 
+3. Kaltura need to sign CFA - **Will** to contact. 
+4. Open issues
+ 1. New Thomson urls are using AVC3 codec, on the server is a duplicate version that is AVC1. **Kirk** to switch references URLs in pull-down stream
+ 2. **Dan** has issue with charts having a fixed Y-max value - he will investigate
+ 3. Akamai suggesting that index.html be modified to allow a different context (and player instance)to be used with each LOAD. **Dan** to mount prototype for comment prior to issuing pull request. 
+5. Report on the client comparison tests run by DASH IF in San Jose - competed with a Qualcomm, BuyDRM clients. Run dash.js under IE and Chrome. dash.js performed poorly in the concurrent playback tests, where multiple clients were competing for scarce bandwidth. BuyDRM client uses parallel requests to dominate bandwidth. We should implement a similar scheme - **Will** open issue to track this.  
+4. 0.2.5 Release went out. Latest player available at [http://dashif.org/reference/players/javascript/0.2.5/index.html](http://dashif.org/reference/players/javascript/0.2.5/index.html)
+5. For Milestone 1.0, EME and Multiperiod support are underway and picked up by Kirk. Captioning support: VOD only. Feature must be able to detect a cpation URL in the manifest, XHR it and then feed it in to the video.text buffer. If the browser does not support that format, then it should parse the caption file, sync it and display it in a div over the video object. 
+6. Create wiki page for users to register their players which are derivatives of dash.js. (Example: Kaltura). **Will** to make. 
+
 
 ## MINUTES: July 12th, 2013
 
-Present - Will, Beatrice, Angelo, Jan, Nathan, Iraj, Ross, Kirk,
+Present - Will, Beatrice, Angelo, Jan, Nathan, Iraj, Kirk,
 
 1. Approval of minutes from June 14th meeting - approved. Items marked as in-progress for Ross are complete.
 2. Review open bugs - 
