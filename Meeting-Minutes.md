@@ -1,4 +1,4 @@
-This page contains the agenda for our next meeting and the minutes for our previous meetings.
+This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second Friday at 10h00 PST. Dial in number is 1-888-421-0060 PIN: 482202
 
 # MINUTES: July 25th, 2013
 
