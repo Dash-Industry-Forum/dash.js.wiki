@@ -7,6 +7,7 @@ Menu
 * [Milestone 1.0 Scope](https://github.com/Dash-Industry-Forum/dash.js/wiki/Milestone-1.0-Scope)
 * [How to Contribute](https://github.com/Dash-Industry-Forum/dash.js/wiki/How-to-Contribute)
 * [Meeting Minutes](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-Minutes)
+* [Derivative Players](https://github.com/Dash-Industry-Forum/dash.js/wiki/Derivative-Players)
 
 ### Demo
 Find the latest working version of the player [here](http://dashif.org/reference/players/javascript/index.html).
