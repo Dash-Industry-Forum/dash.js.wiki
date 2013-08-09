@@ -9,7 +9,7 @@ Present:
 2. Checking of Action items
 3. Status of pulls
 4. Status of Milestone 1 issues.
-5. Adding Fork Me Ribbon
+5. Adding Fork Me Ribbon, Did you know we have a page at [http://dash-industry-forum.github.io/dash.js/](http://dash-industry-forum.github.io/dash.js/)
 6. Other items
 
 
