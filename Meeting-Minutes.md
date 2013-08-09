@@ -1,17 +1,27 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second Friday at 10h00 PST. Dial in number is 1-888-421-0060 PIN: 482202
 
 
-# MINUTES: August 8th, 2013
+## MINUTES: August 8th, 2013
 
-Present:
+Present: Will, Dan, Bart, Ross, Nathan, Kirk, Iraj, Kilroy, 
 
-1. Approval of minutes of July 25th meeting
-2. Checking of Action items
+1. Approval of minutes of July 25th meeting - Approved. 
+2. Actions items
+ 2. Need a CFA from Nate Burr  - **Will** to ask. 
+ 2. **Dan** to restructure his submission to create a new "Adaptive Buffering" branch and add the enhancements to the DashContext instead of a separate AkamaiContext. Make sure new branch is off of latest dev branch. Cancel old pull request and isue a new pull request ocne this is done. 
 3. Status of pulls
+ 3. #32 "Leading 0's in SementTemplate and IE11 meta tag" waiting on later fix by Nate Burr. **Kirk** is monitoring this. 
+ 3. #38 will should self-commit as there were no comments and it is text only. 
+ 3. #41 will be withdrawn and resubmitted (see Dan's item above). 
 4. Status of Milestone 1 issues.
-5. Adding Fork Me Ribbon, Did you know we have a page at [http://dash-industry-forum.github.io/dash.js/](http://dash-industry-forum.github.io/dash.js/)
+ 4. For captioning, **Kilroy** to ask W3C for reference TTML implementation. **Ross** to send links to OS projects that have parsers. **Dan** to see if he would be able to work on it. 
+5. Adding Fork Me Ribbon, Did you know we have a page at [http://dash-industry-forum.github.io/dash.js/](http://dash-industry-forum.github.io/dash.js/) - Action **Nathan** add to index.html. 
 6. Other items
-
+ 6. Seeking with numerical segments of variable duration. Kilroy pointed out that segmnetTimeline should be used as the adressing scheme any time there is any variability in the segment durations. 
+ 6. **Kilroy** is having someone examine the problem of figuring out the playback edge under live and VOD. ** Will** to send the document form Thomas that lays out the live use cases and the manifest @attributes to expect.  
+ 6. dash.js will particpate in the IBC virtual interop demo for both VOD and LIVE. **Will** to ask encoder particpants what segment addressing/duration they will be using. We'll get demo streams in late August and will test. Should prepare verison of player with just those streams available in the pull-down. 
+ 6. Test new mp4box demuxing capabilities for packaging content for DASH-AVC/264. 
+ 6. Handling AVC3 and HEVC init behavior - **Kilroy** to give info to **Kirk** to open up an issue to track this.  
 
 
 ## MINUTES: July 25th, 2013
