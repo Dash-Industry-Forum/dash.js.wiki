@@ -5,7 +5,7 @@ This page contains the agenda for our next meeting and the minutes for our previ
 
 Present:
 
-1. Approval of minutes of JUoly 245th meeting
+1. Approval of minutes of July 25th meeting
 2. Checking of Action items
 3. Status of pulls
 4. Status of Milestone 1 issues.
