@@ -1,5 +1,13 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second Friday at 10h00 PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+# MINUTES: August 23rd, 2013
+
+1. Review of action items from last meeting
+2. Current pulls - what's in motion, problems, questions
+3. Status on Milestone 1 and 1.0 release. 
+4. Other items.
+
+
 
 ## MINUTES: August 8th, 2013
 
