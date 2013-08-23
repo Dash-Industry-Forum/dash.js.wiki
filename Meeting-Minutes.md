@@ -1,17 +1,33 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second Friday at 10h00 PST. Dial in number is 1-888-421-0060 PIN: 482202
 
-# MINUTES: August 23rd, 2013
+## MINUTES: August 23rd, 2013
+
+Present: Will, Jeff, Kirk, Dan, Ross, Iraj, Nathan, Jan
 
 1. Review of action items from last meeting
-2. Current pulls - what's in motion, problems, questions
-3. Status on Milestone 1 and 1.0 release. 
-4. Other items.
+ 1. We need the CLA from Nate so can anybody please nudge him to send it in.
+ 1. File a bug with Chrome for handling AVC3 codecs. **Will**
 
+2. Current pulls - what's in motion, problems, questions
+ 2. **Dan** found a bug with the incorrect max index being shown. He is going to file an issue and investigate it. 
+ 2. Concerning issue #33 on out-of-band captioning support. **Dan** has investigated and will pick up this issue. VTT is supported natively by both IE11 and Chrome. A subset of TTML is supported natively by IE11. Discussed implementation options and the group decided that implementation would be broken in to 2 phases. The goal for the MIlestone1 release will be Phase1 only:
+  2.2 Phase1: take VTT urls referenced in the manifest in Chrome (and VTT/TTML in IE11) and feed their bytes directly in to a SourceBuffer, along side the audio and video SourceBuffers already being created. This should always be done if the browser can handle the caption format natively. 
+  2.2 Phase2: for incoming formats that are not supported on that browser, retrieve and parse the caption file and then use the TextTrack APIs to dynamically add a text track to the <video> element and populate it with the appropriate cues. 
+
+3. Status on Milestone 1 and 1.0 release. 
+(#22)  -  **Will** Withdraw 
+(#18) - **Kirk** - close
+(#17) - **Kirk**  multiperiod - close
+(#11) - **Will** withdraw but make make high priority for next milestone as several potential users ahve complained about the size of the library. Currently  debug.js and error.js use JQuery to implement UI features. We should refactor the solution to move these out of the core library and in to the player implementation.
+
+4. Other items.
+ 4. **Ross** - add a wiki entry for a simple process, using existing github tools, for keeping a common and accessible list of filed CLAs. 
+ 4. Normal release for snapshot  0.2.6 by Friday Sept 30th. **Nathan** will mount DASH IF. **Iraj** will send out link for DASH IF community review until Friday Sept 6.  *All** Aim for the formal 1.0 release on Monday Sept 9th just in time for IBC :) 
 
 
 ## MINUTES: August 8th, 2013
 
-Present: Will, Dan, Bart, Ross, Nathan, Kirk, Iraj, Kilroy, 
+Present: Will, Dan, Bart, Ross, Nathan, Kirk, Iraj, Kilroy, jan, 
 
 1. Approval of minutes of July 25th meeting - Approved. 
 2. Actions items
