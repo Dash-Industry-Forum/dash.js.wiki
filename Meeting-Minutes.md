@@ -27,7 +27,7 @@ Present: Dan, Jeff, Iraj, Nathan. Kilroy
 
 4. Other Topics - Should performance logic be built into dash.js or is dash.js more of a conformance tool?  How much time should be spent on trying to get performance perfect? This topic was raised based on multi-level buffer and startup times. Some proposed changes were:
 
-  4. Should we modify the rules to not switch up to the top index so quickly at startup until the buffer length is stable. This will get us a faster startup time and less buffer underrun errors.
+  4. Should we modify rules to not switch up as quickly at startup until the buffer length is stable. This will get us a faster startup time and less buffer underrun errors.
   4. Logic to start on the most suitable index based on bandwidth measurements and other intelligence. 
   4. Fragment abandonment logic that tries to prevent a buffer underrun at startup. 
 
