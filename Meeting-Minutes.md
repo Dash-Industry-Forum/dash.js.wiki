@@ -1,5 +1,38 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second Friday at 10h00 PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+## MINUTES: September 06, 2013
+
+Present: Dan, Jeff, Iraj, Nathan. Kilroy
+(My apologies, I believe I am missing one person from this list. Please email the group if you were present and not on this list.)
+
+1. Review of action items from last meeting
+
+ 1. No update yet - We need the CLA from **Nate Burr** so can anybody please nudge him to send it in.  
+ 1. No update yet - File a bug with Chrome for handling AVC3 codecs
+ 1. Bug was files for incorrect index being shown and a fix was submitted and integrated into dev branch.
+ 1. Phase one of VTT caption support was discussed, completed,  and has been integrated into dev branch.
+ 1. Jquery has been removed from dash.js - Thanks for the effort from **Nathan**. 
+
+2. Release of 1.0
+
+ 2. **Nathan** is updating the contributor list with the two that responded to his email. 	
+ 2. **Dan** create a captioning.html file with caption test MPD as src.   
+ 2. **Nathan** is preparing the build today to be voted on. Please vote. Looking to get the release out by Monday.  
+
+3. Current pulls - what's in motion, problems, questions
+
+ 3. #32 Leading 0's - **Nathan** believes that Kirk is following up on this but is not sure. Kirk is not present to confirm. 
+ 3. #65 Replace img - **Nathan** has not seen this contributor before so we need to follow up and see if CLA is signed/needed. Side note - This change is only three lines and so **Nathan** added the change to the dev branch manually.
+ 3. # 52 - Multilevel buffer - All agreed to push off the to 1.1 release since there is some question about startup on IE and **Kirk** (whom is out of the office) has not been able to confirm if the changes submitted this week by **Dan** fixed the issue.
+
+4. Other Topics - Should performance logic be built into dash.js or is it more of a conformance tool?  How much time should be spent on trying to get performance perfect? This topic was raised based on multi-level buffer and startup times. Some proposed changes were:
+
+  4. Should we modify the rules to not switch up to the top index so quickly at startup until the buffer length is stable. This will get us a faster startup time and less buffer underrun errors.
+  4. Logic to start on the most suitable index based on bandwidth measurements and other intelligence. 
+  4. Fragment abandonment logic that tries to prevent a buffer underrun at startup. 
+
+  4. **Conclusion:**  We should add performance enhancements into dash.js but do so in a very extensible way.
+
 ## MINUTES: August 23rd, 2013
 
 Present: Will, Jeff, Kirk, Dan, Ross, Iraj, Nathan, Jan
