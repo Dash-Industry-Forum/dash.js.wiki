@@ -25,7 +25,7 @@ Present: Dan, Jeff, Iraj, Nathan. Kilroy
  3. #65 Replace img - **Nathan** has not seen this contributor before so we need to follow up and see if CLA is signed/needed. Side note - This change is only three lines and so **Nathan** added the change to the dev branch manually.
  3. # 52 - Multilevel buffer - All agreed to push off the to 1.1 release since there is some question about startup on IE and **Kirk** (whom is out of the office) has not been able to confirm if the changes submitted this week by **Dan** fixed the issue.
 
-4. Other Topics - Should performance logic be built into dash.js or is it more of a conformance tool?  How much time should be spent on trying to get performance perfect? This topic was raised based on multi-level buffer and startup times. Some proposed changes were:
+4. Other Topics - Should performance logic be built into dash.js or is dash.js more of a conformance tool?  How much time should be spent on trying to get performance perfect? This topic was raised based on multi-level buffer and startup times. Some proposed changes were:
 
   4. Should we modify the rules to not switch up to the top index so quickly at startup until the buffer length is stable. This will get us a faster startup time and less buffer underrun errors.
   4. Logic to start on the most suitable index based on bandwidth measurements and other intelligence. 
