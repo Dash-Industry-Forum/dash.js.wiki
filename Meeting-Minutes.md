@@ -1,19 +1,21 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second Friday at 10h00 PST. Dial in number is 1-888-421-0060 PIN: 482202
 ## MINUTES: September 20, 2013
-Present: Will,
+Present: Will, Nathan, Jeff, Sandhin, Kirk, 
 
 
 1. Review of action items from last meeting
  1. CLA from Nate Burr has been received
- 1. Nathan - Updated contributor list
- 1. Dan - captioning html file
+ 1. Nathan - Updated contributor list - done
+ 1. Dan - captioning html file - done
 2. Discussion topics
- 2. Kirk - A player using dash.js should be notified when the manifest is updated and be able to access a subset of the data in the manifest.
- 2. Kirk - Live Streaming and Fast Segment Scheduling
- 2. Herman - Static noise while switching audio bitrates 
- 2. From last call - should performance logic be built into dash.js or is dash.js more of a conformance tool?
- 2. Next milestone, which issues should we tackle and what number will it be - 1.1 or 2?
-
+ 2. Kirk - A player using dash.js should be notified when the manifest is updated and be able to access a subset of the data in the manifest. Decision to use existing eventbus, with event 'ManifestUpdated'. Current UI only lets switch methods, method accepts value.  Make new issue  - UI to show target bandwidth. 
+ 2. Kirk - Live Streaming and Fast Segment Scheduling, in process. SegmentTemplate not working correctly.Predicts end of November to submit to dash.js. 
+ 2. Herman - Static noise while switching audio bitrates . Track as issue. On both browsers. #69
+ 2. From last call - should performance logic be built into dash.js or is dash.js more of a conformance tool? Agreed that motivation of current participants is performance over conformance. DASH IF needs to supply a contributor who can focus on conformance if that is their primary desire. 
+ 2. Next milestone, which issues should we tackle and what number will it be - 1.1 or 2? Decided on 1.1 with a primary emphasis on Live. Would like to have fewer, smaller releases. End of November to submit to dash.js repository. Issues woith live; timestamp offset on media streams to presentaiton time to video player. 
+ 2. Senthil introduced himself. Based in Bangalore, individual contributor. 
+ 2. As part of live, Kirk is looking at parallel request in live branch. Each video/audio/text segment for a given time point is requested in parallel. Akamai is interested in extending to parallel sub-segment range requests.
+ 2. Make a new issue around start-up logic and how we can optimize it. 
 
 
 # MINUTES: September 06, 2013
