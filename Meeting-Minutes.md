@@ -1,20 +1,24 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second Friday at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
-## AGENDA: October 3, 2013
-Present: Ross 
-
+## Minutes: October 3, 2013
+Present: Ross, Dan, Beatrice, Nathan, Kirk, Iraj, Senthil
 
 1. Review of action items from last meeting
- 1. Kirk - Make new issue  - UI to show target bandwidth -
- 1. Make a new issue around start-up logic and how we can optimize it.
+ 1. Kirk - Make new issue - UI to show target bandwidth #71 - DONE
+ 1. Kirk - Make a new issue around start-up logic and how we can optimize it.
 
 2. Discussion topics
  2. Kirk - Live Streaming and Fast Segment Scheduling: UPDATE? Targetting end of November to submit to dash.js. 
  2. Static noise while switching audio bitrates. Track as issue #69
- 2. DASH-IF needs to supply a contributor who can focus on conformance if that is their primary desire. UPDATE? 
+ 2. DASH-IF needs to supply a contributor who can focus on conformance if that is their primary desire. Discussed in IP meeting last Tuesday - a representative is testing conformance. We need to liaise better with IOP when major features are added. Longer term we could consider automating execution of the test vectors - how many of these don't require human observation. MS Open Tech have been working on an integration.
  2. 1.1 Milestone issue prioritization. Ross closed 1.0 Milestone. created a 1.1 Milestone (Dec 16th). Moved open 1.0 issues to it. ACTION: identify other issues for 1.1 release 
- 2. Make a new issue around start-up logic and how we can optimize it.
- 2. Seek fails on a specific Video (issue #75) - Senthil 
+  - DASH IF F2F is Nov 20th/21st - target this date for integration testing
+  - We reviewed open issues and assigned to Milestone 1.1 as appropriate
+ 2. ROSS: Need a CLA for #32
+ 2. Ross: Is #33 stale?
+ 2. Seek fails on a specific Video (issue #75) - Senthil - confirmed on Chrome - can we duplicate
+   - Nobody has attempted to reproduce yet
+ 2. Can we track usage of the tool? Ross to raise on the mailing list
 
 
 ## MINUTES: September 20, 2013
