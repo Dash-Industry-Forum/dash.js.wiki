@@ -13,7 +13,8 @@ Present: Ross
  2. Static noise while switching audio bitrates. Track as issue #69
  2. DASH-IF needs to supply a contributor who can focus on conformance if that is their primary desire. UPDATE? 
  2. 1.1 Milestone issue prioritization. Ross closed 1.0 Milestone. created a 1.1 Milestone (Dec 16th). Moved open 1.0 issues to it. ACTION: identify other issues for 1.1 release 
- 2. Make a new issue around start-up logic and how we can optimize it. 
+ 2. Make a new issue around start-up logic and how we can optimize it.
+ 2. Seek fails on a specific Video (issue #75) - Senthil 
 
 
 ## MINUTES: September 20, 2013
