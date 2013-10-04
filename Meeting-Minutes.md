@@ -1,4 +1,21 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second Friday at 10h00 PST. Dial in number is 1-888-421-0060 PIN: 482202
+
+## MINUTES: October 3, 2013
+Present: Ross 
+
+
+1. Review of action items from last meeting
+ 1. Kirk - Make new issue  - UI to show target bandwidth -
+ 1. Make a new issue around start-up logic and how we can optimize it.
+
+2. Discussion topics
+ 2. Kirk - Live Streaming and Fast Segment Scheduling: UPDATE? Targetting end of November to submit to dash.js. 
+ 2. Static noise while switching audio bitrates. Track as issue #69
+ 2. DASH-IF needs to supply a contributor who can focus on conformance if that is their primary desire. UPDATE? 
+ 2. 1.1 Milestone issue prioritization. Ross closed 1.0 Milestone. created a 1.1 Milestone (Dec 16th). Moved open 1.0 issues to it. ACTION: identify other issues for 1.1 release 
+ 2. Make a new issue around start-up logic and how we can optimize it. 
+
+
 ## MINUTES: September 20, 2013
 Present: Will, Nathan, Jeff, Sandhin, Kirk, 
 
