@@ -24,12 +24,12 @@ Action items based on discussions about the issues above:
  2. Static noise while switching audio bitrates. Track as issue #69. has anyone verified this issue? No, it is browser dependent and not reproducing with IE11. Either the developer help us with more investigations either will wait until Kirk and Nathan become available. 
  2. 1.1 Milestone issue review: see https://github.com/Dash-Industry-Forum/dash.js/issues?labels=&milestone=2&page=1&state=open
 Most of these issues are assigned to Kirk and resolved or to be resolved in the Live Streaming branch.
-One of them is the CLA for #32 
+Issue #32 CLA need
+Issue #80 Nathan could not repro, will look into it at some point
  2. Seek fails on a specific Video (issue #75) - Senthil - confirmed on Chrome - can we duplicate.
-Pull request from developer be accepted after Ross confirms CLA was signed. 
+Pull request from developer to be accepted after Ross confirms CLA was signed. 
  2. Review of new issues, do any need to go into Milestone 1.1 - see https://github.com/Dash-Industry-Forum/dash.js/issues?state=open
-Issue 79 should be closed by design 
-
+ Issue #79 Kirk will close by design Issue #78 Kirk will play with it Issue #77 is an enhancement and Kirk could look into it when he has time. 
 ## Minutes: October 3, 2013
 Present: Ross, Dan, Beatrice, Nathan, Kirk, Iraj, Senthil
 
