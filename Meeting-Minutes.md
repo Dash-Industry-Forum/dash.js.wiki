@@ -13,7 +13,7 @@ Tracking number of downloads. The measurements will not be definitive and there 
 
 2. Discussion topics
  2. Kirk - Live Streaming and Fast Segment Scheduling: UPDATE -  
-Kirk is making good progress. Most of the issues are related to: content, scheduling issues that cause spin forever or stop trying. We discussed two specific concerns
+Kirk is making good progress and most of the issues are related to: content, scheduling issues. We discussed two specific concerns
 (1)The time of the server is 30 35 seconds different from the time on the client; the first segment is not available for 30 sec.  
 
  2. Static noise while switching audio bitrates. Track as issue #69. has anyone verified this issue?
