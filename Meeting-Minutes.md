@@ -4,13 +4,18 @@ Present: Beatrice, Nathan, Kirk, Iraj, Kilroy
 
 1. Review of action items from last meeting
  1. Kirk - Make a new issue around start-up logic and how we can optimize it.
-Plan to integrate that with the Live Streaming work. Possible to split the simultaneous segment request that is available in the Live Streaming branch and push it separately before the Live Streaming. 
+Plan to integrate that with the Live Streaming work. Possible to split the simultaneous segment request that is available in the Live Streaming branch and push it separately before the Live Streaming. Kirk is working with several developers including Dan. 
  1. ROSS: Need a CLA for #32 - ongoing
+Ongoing, Ross will contact the developer and approve the CLA.
  1. ROSS: Is #33 stale? - yes issue is stale, now closed.
  1. ROSS: Can we track usage of the tool? Ross raised this on the mailing list. No feedback from community yet
+Tracking number of downloads. The measurements will not be definitive and there is no guarantee that the developers will accept to share the data.
 
 2. Discussion topics
  2. Kirk - Live Streaming and Fast Segment Scheduling: UPDATE -  
+Kirk is making good progress. Most of the issues are related to: content, scheduling issues that cause spin forever or stop trying. We discussed two specific concerns
+(1)The time of the server is 30 35 seconds different from the time on the client; the first segment is not available for 30 sec.  
+
  2. Static noise while switching audio bitrates. Track as issue #69. has anyone verified this issue?
  2. 1.1 Milestone issue review: see https://github.com/Dash-Industry-Forum/dash.js/issues?labels=&milestone=2&page=1&state=open
  2. Seek fails on a specific Video (issue #75) - Senthil - confirmed on Chrome - can we duplicate
