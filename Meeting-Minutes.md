@@ -8,23 +8,27 @@ Plan to integrate that with the Live Streaming work. Possible to split the simul
  1. ROSS: Need a CLA for #32 - ongoing
 Ongoing, Ross will contact the developer and approve the CLA.
  1. ROSS: Is #33 stale? - yes issue is stale, now closed.
- 1. ROSS: Can we track usage of the tool? Ross raised this on the mailing list. No feedback from community yet
-Tracking number of downloads. The measurements will not be definitive and there is no guarantee that the developers will accept to share the data.
+ 1. ROSS: Can we track usage of the tool? Ross raised this on the mailing list. 
+No feedback from community yet. Tracking number of downloads is a great idea. The measurements will not be definitive and there is no guarantee that the developers will accept to share the data.
 
 2. Discussion topics
  2. Kirk - Live Streaming and Fast Segment Scheduling: UPDATE -  
 Kirk is making good progress and most of the issues are related to: content, scheduling issues. 
-We discussed two specific concerns:(1)The time of the server is 30,35 seconds different from the time on the client; the first segment is not available for 30 sec.(2)availability coincides with the presentation 
+We discussed two specific concerns:(1)The time of the server is 30,35 seconds different from the time on the client; when you request the segment for the current time on the client and trying to find the live edge what you get back is that it is not available yet, the first segment is not available until the current moment 35sec later, (2)availability start time coincides with the presentation time and you cannot download it until you are supposed to display it.
 
-Two action items based on discussions about the issues above: (1) in dash.js design for the segment timeline, start with the last available listed segment in the most recently available segment and backwards from there.
-(2)MPEG spec or DASH doc update with clarification regarding the presentation delay and using 0 as a special value 
+Action items based on discussions about the issues above: 
+* Contact content provider to fix the content used for testing. The content does not show any of the segments in the time buffer window from their current time; they start describing segments at "that moment" instead of "moment-time shift buffer window"
+* in dash.js design for the segment timeline, start with the last available listed segment in the most recently available segment and backwards from there and see if it works. 
+* MPEG spec or DASH IF could add an interpretation regarding the presentation delay. The spec should not conduce to the interpretation that the presentation delay should be added to the current time of the segment and not be played until that moment. 0 should be a special value and should be defined as you do not apply the attribute.
 
- 2. Static noise while switching audio bitrates. Track as issue #69. has anyone verified this issue? No, it is browser dependent and not reproducing with IE11. Either the developer help us with more investigations either will wait. 
+ 2. Static noise while switching audio bitrates. Track as issue #69. has anyone verified this issue? No, it is browser dependent and not reproducing with IE11. Either the developer help us with more investigations either will wait until Kirk and Nathan become available. 
  2. 1.1 Milestone issue review: see https://github.com/Dash-Industry-Forum/dash.js/issues?labels=&milestone=2&page=1&state=open
- 2. Seek fails on a specific Video (issue #75) - Senthil - confirmed on Chrome - can we duplicate
-   - Has anyone attempted to reproduce yet
+Most of these issues are assigned to Kirk and resolved or to be resolved in the Live Streaming branch.
+One of them is the CLA for #32 
+ 2. Seek fails on a specific Video (issue #75) - Senthil - confirmed on Chrome - can we duplicate.
+Pull request from developer be accepted after Ross confirms CLA was signed. 
  2. Review of new issues, do any need to go into Milestone 1.1 - see https://github.com/Dash-Industry-Forum/dash.js/issues?state=open
-
+Issue 79 should be closed by design 
 
 ## Minutes: October 3, 2013
 Present: Ross, Dan, Beatrice, Nathan, Kirk, Iraj, Senthil
