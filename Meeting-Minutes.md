@@ -1,9 +1,10 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second Friday at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 ## Agenda: October 17, 2013
-Present: Beatrice
+Present: Beatrice, Nathan, Kirk, Iraj, Kilroy 
 
 1. Review of action items from last meeting
  1. Kirk - Make a new issue around start-up logic and how we can optimize it.
+Plan to integrate that with the Live Streaming work. Possible to split the simultaneous segment request that is available in the Live Streaming branch and push it separately before the Live Streaming. 
  1. ROSS: Need a CLA for #32 - ongoing
  1. ROSS: Is #33 stale? - yes issue is stale, now closed.
  1. ROSS: Can we track usage of the tool? Ross raised this on the mailing list. No feedback from community yet
