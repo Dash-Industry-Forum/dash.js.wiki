@@ -1,4 +1,21 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second Friday at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
+## Agenda: October 17, 2013
+Present: Beatrice
+
+1. Review of action items from last meeting
+ 1. Kirk - Make a new issue around start-up logic and how we can optimize it.
+ 1. ROSS: Need a CLA for #32 - ongoing
+ 1. ROSS: Is #33 stale? - yes issue is stale, now closed.
+ 1. ROSS: Can we track usage of the tool? Ross raised this on the mailing list. No feedback from community yet
+
+2. Discussion topics
+ 2. Kirk - Live Streaming and Fast Segment Scheduling: UPDATE -  
+ 2. Static noise while switching audio bitrates. Track as issue #69. has anyone verified this issue?
+ 2. 1.1 Milestone issue review: see https://github.com/Dash-Industry-Forum/dash.js/issues?labels=&milestone=2&page=1&state=open
+ 2. Seek fails on a specific Video (issue #75) - Senthil - confirmed on Chrome - can we duplicate
+   - Has anyone attempted to reproduce yet
+ 2. Review of new issues, do any need to go into Milestone 1.1 - see https://github.com/Dash-Industry-Forum/dash.js/issues?state=open
+
 
 ## Minutes: October 3, 2013
 Present: Ross, Dan, Beatrice, Nathan, Kirk, Iraj, Senthil
