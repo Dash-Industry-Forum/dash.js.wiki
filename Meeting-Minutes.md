@@ -13,10 +13,13 @@ Tracking number of downloads. The measurements will not be definitive and there 
 
 2. Discussion topics
  2. Kirk - Live Streaming and Fast Segment Scheduling: UPDATE -  
-Kirk is making good progress and most of the issues are related to: content, scheduling issues. We discussed two specific concerns
-(1)The time of the server is 30 35 seconds different from the time on the client; the first segment is not available for 30 sec.  
+Kirk is making good progress and most of the issues are related to: content, scheduling issues. 
+We discussed two specific concerns:(1)The time of the server is 30,35 seconds different from the time on the client; the first segment is not available for 30 sec.(2)availability coincides with the presentation 
 
- 2. Static noise while switching audio bitrates. Track as issue #69. has anyone verified this issue?
+Two action items based on discussions about the issues above: (1) in dash.js design for the segment timeline, start with the last available listed segment in the most recently available segment and backwards from there.
+(2)MPEG spec or DASH doc update with clarification regarding the presentation delay and using 0 as a special value 
+
+ 2. Static noise while switching audio bitrates. Track as issue #69. has anyone verified this issue? No, it is browser dependent and not reproducing with IE11. Either the developer help us with more investigations either will wait. 
  2. 1.1 Milestone issue review: see https://github.com/Dash-Industry-Forum/dash.js/issues?labels=&milestone=2&page=1&state=open
  2. Seek fails on a specific Video (issue #75) - Senthil - confirmed on Chrome - can we duplicate
    - Has anyone attempted to reproduce yet
