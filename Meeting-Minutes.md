@@ -1,4 +1,25 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second Friday at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
+
+## Agenda: Nov 1, 2013
+Present: Will, Jeff, Dave, Tim, Bart, Sandeep, Nathan, Ross, Beatrice, Kirk, 
+
+1. Review of actions items since last meeting
+ 1. Ross - Issue on CLA# 32 ongoing
+ 1. Ross - track downloads not so easy out of github. If we mount copies on a CDN, we can track those much more simply. 
+ 1. Kirk - Microsoft Open tech have to focus efforts in their live branch around scheduling of segments and concurrent requests. This is driven by customer demands on their end. This may threaten milestone 1.1 goal of mid-december . Kirk will inform us at next call in two weeks what the status is. 
+
+2. New discussion topics
+ 2. Fandor - have integrated dash.js with production web application. Clients in QA at Google. Problems playing films have unplayable sections, receiving bytes, buffer rejecting them or timestamps not in right range. Segments are being returned by the server. Nathan suggested that the timestamps on the segments may be out of the range the sourcebuffer is expecting. Fandor to examine detailed console logs and also open issue on Github with a link to the offending mpd. 
+ 2. presentationDelayOffset - this is optional, but can be specified in the manifest to help a client correct for delivery delay once a segment leaves the encoder and is propagated through a CDN. Its not required however, so if it's not present clients should take in to account that a segment may not practically be available when it says it is. 
+ 2. SMW show - Jeff/Ross/Will in session on "C203: Building an Open Source DASH-AVC/264 Player". Jeff will talk about and demo v1.0 of dash.js. Ross will follow with some new developments from the MS branch. 
+ 2. DASH IF face-to-face. Kirk will be there from the 19th and will coordinate any client testing using. Will/Jeff/Ross to present task force within interop. Items to cover: A) Road-map, including any changes to live support and B) Improvements to the DASH spec around encoder/client co-operating to sync on time.
+  2. Will to mount a universally accessible reference time service on akamai. Will distribute details once it is in place. 
+  2. Will to look in to having Akamai front github for delivery and if not feasible (due to forced SSL, or rights) then look at access rights for committers. Nathan offered a nightly build driven by Jenkins that could automatically FTP. 
+ 2. Ross- ownership of triage on issue tracker. See if carve out some time. 
+
+
+
+
 ## Agenda: October 17, 2013
 Present: Beatrice, Nathan, Kirk, Iraj, Kilroy 
 
@@ -30,6 +51,8 @@ Issue #80 Nathan could not repro, will look into it at some point
 Pull request from developer to be accepted after Ross confirms CLA was signed. 
  2. Review of new issues, do any need to go into Milestone 1.1 - see https://github.com/Dash-Industry-Forum/dash.js/issues?state=open
  Issue #79 Kirk will close by design Issue #78 Kirk will play with it Issue #77 is an enhancement and Kirk could look into it when he has time. 
+
+
 ## Minutes: October 3, 2013
 Present: Ross, Dan, Beatrice, Nathan, Kirk, Iraj, Senthil
 
