@@ -1,6 +1,25 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second Friday at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
+## Agenda: Nov 14th, 2013
 
-## Agenda: Nov 1, 2013
+Present: Will, Ross, Nathan, Kirk, Iraj, Beatrice, 
+
+1. Review of actions items since last meeting
+ 1. Ross triage and organize: low, med, high, critical. Critical should be incorporate in next release. Ad hoc, with periodic review when items grow above 5. See wiki for details - [https://github.com/Dash-Industry-Forum/dash.js/wiki/How-to-Contribute](https://github.com/Dash-Industry-Forum/dash.js/wiki/How-to-Contribute)
+ 1. Will - time service and front end - can test at http://jnc-time.edgesuite.net/ (GET or HEAD), http://jnc-time.edgesuite.net/?iso and http://jnc-time.edgesuite.net/?xml. Plan is to mount at time.akamai.com. still underway. 
+ 1. Ross - LA for issue #32 - under way. 
+
+2. Current issues: 
+ 2. Kirk - scheduling changes now include the ability to handle high latency urls. Segements are requested in parallel and the code does not wiat for the prior request to complete beforemaking the next request. Will reported video quality problems testing on Mac Air, as the aggressive preloading up to 100% of the video seemed to reduce rendering resources. Suggest we cap the max buffer that will be built. 30s for content < 10min and 300s for content > 10min. These thresholds can be set as modifiable properties versus extensions,
+ 2. Kirk - still OK right now for Mid Dec. , wrap up scheduling improvements, email on live , reach out for feedback. 
+ 2. At SMW west, we have a session on Wed 20th at 1;45 pm on the dash.js project. Ross talking about governance and openess and demo on IE 11 under Win 8.1, Jeff will talk about the code and demo on Chrome . Richard Leider from Google will talk about Youtube's use of DASH as well as EME in general. 
+2. Question asked about Mozilla supporting MSE. Heard that end of year had been a target. Decided we should reach out proactively to Mozilla to see if we can ensure that the dash.js player is compatible with their implementaiton form the beginning. Ross to look through his contact list and Will to contact Chris Blizzard. 
+2. At DASH IF face-to-face on Nov 22, Iraj asked that we come prepared to contribute to developing a plan  for 2014 dev priorities. Will to generate a features matrix. Also talk about Waqar and the compliance tests, as well as collaboration between dash.js and DASH IF. Kirk/Ross will demo some of the newer features they have added. Only have one hour allocated for demos and planning. 
+
+
+
+
+
+# Agenda: Nov 1, 2013
 Present: Will, Jeff, Dave, Tim, Bart, Sandeep, Nathan, Ross, Beatrice, Kirk, 
 
 1. Review of actions items since last meeting
