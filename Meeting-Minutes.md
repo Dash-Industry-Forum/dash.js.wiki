@@ -1,4 +1,19 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second Friday at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
+
+## Agenda: Dec 13th, 2013
+
+Present: Ross, Iraj, Beatrice, Kirk, Bart, Nathan
+
+Live - Pull request today, not a full implementation. Segment Templates without timeline does work but can be very slow to start. We need more test content for Templates. Goal is to encourage testing of the live implementation. 
+
+SMW - attendance a little lower than usual. Sessions were reasonably well attended with some very interesting discussions. General feeling was that MPEG-DASH is largely seen as a "done deal" - people were looking forward to the next stage (e.g. HEVC). DASH-IF will be less
+
+F2F - Player performed very well on stream compatibility (played more than other players) but was not doing very well under constrained network conditions. MS plan to set up some testing for this and will focus on it as they move forward. DASH.js contributors strongly encouraged to focus on this aspect of performance.
+
+Mozilla - Ross reached out to Mozilla via their public channels to offer our support in testing their MSE implementation. No significant progress as yet.
+
+Issue triage - There is a small but growing number of issues that need classifying as an initial response. Assistance welcome.
+
 ## Agenda: Nov 14th, 2013
 
 Present: Will, Ross, Nathan, Kirk, Iraj, Beatrice, 
