@@ -2,9 +2,16 @@ This page contains the agenda for our next meeting and the minutes for our previ
 
 ## Minutes: January 9th, 2014
 
-1. Actions items from last call
-1. Status of live preview player
-1. Update on 1.1 release
+Attendees: Will, Nathan, Bart, Jeff, Dan
+
+Discussion items:
+
+1. The 1.1 release is at [http://msopentech-dash-js-livestreaming.azurewebsites.net/index.html?version=all  ](http://msopentech-dash-js-livestreaming.azurewebsites.net/index.html?version=all  ) and is locking up for many users under Chrome. No errors thrown in console. Not successfully playing live samples which was its purpose. These issues need to be reported to Kirk.
+2. Bart - mentioned that Steve from Intel, interested in contributing. He will reach out and get him involved. 
+3. Nathan reported that inband messages need to be supported. Will create issue to track inband messaging. 
+4. Digital Primates are busy next 6 weeks but will be able to review code in the interim.
+5. GPAC have been contracted by DASH IF to improve mp4box and DASH Cast to enable some reference packaging of content. Will to send scope of wrok to Bart. Anyone else who wnats a copy who is a DASH IF member then contact Will. 
+6. Dan to check on his availability in next few weeks for coding. 
 
 
 ## Minutes: Dec 13th, 2013
