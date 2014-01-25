@@ -1,5 +1,18 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second Friday at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+## Minutes: January 24th, 2014
+
+Attendees: Will, Iraj, Bart, Kirk, Beatrice.
+
+Discussion items:
+
+1. Status of 1.1: For time-addressed content, working well. For numerical addressed, long time to start due to up to 30s mismatch between client and server time and having to seaarch linearly for the starting point. The search can be done at most at half the availability window, which makes it slow for streams with small or zero availability window. Additionally, some mpds have periods where the video timestamp does not match the presentation timeline and no presentationTimeOffset or periodStart was present. It was suggested that these should be flagged as invlaid manifests rather than spinning cycles trying to accommodate them in the player. 1. Long discussion on the new r=-1 parameter suggested for segment timeline. At the end of the day it still requires the client and server to be clo9sely synced in terms of time. Since servers are usually NTP synced, this means client needs a good UTC reference.
+1. Proposal in front of MPEG right now for the server to add a list of time sources to which the client can refer as a reference. UNtil this is standardized and implemnted by encoders, Will suggests using the akamai time source at http://jnc-time.edgesuite.net/ as a practical work around which can be overrideen once mpds contains other time source references. 
+1. Will to start a list of live streams which the current 1.1 dev rbanch should play. We can work through this list and either fix the mpd or fix the player. Currently the Unified Streaming time addressed live stream works the best. 
+2. Input from Mozilla around Air Mozilla - there is a bug ([https://bugzilla.mozilla.org/show_bug.cgi?id=881512](https://bugzilla.mozilla.org/show_bug.cgi?id=881512)) titled "Implement enough of MSE to run the YT demo player" that has no blocking bugs at the moment.
+3. Orange Networks (former France Telecom) also interested in participating - let's help out both of these organizations if they choose to participate. 
+
+
 ## Minutes: January 9th, 2014
 
 Attendees: Will, Nathan, Bart, Jeff, Dan
