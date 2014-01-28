@@ -73,9 +73,9 @@ Different actions require different types of approval:
 
 **Consensus approval** -  Consensus approval requires at least 3 binding +1 votes and no binding vetoes.  
 
-**Lazy majority (majority consensus)**  A lazy majority vote requires at least 3 binding +1 votes and more binding +1 votes than -1 votes.
+**Lazy majority (majority consensus)**  A lazy majority vote requires at least 3 binding +1 votes and more binding +1 votes than binding -1 votes.
   
-**Lazy approval** -  An action with lazy approval is implicitly allowed unless any -1 vote is received, at which time, depending on the type of action, either lazy majority or consensus approval must be obtained.  
+**Lazy approval** -  An action with lazy approval is implicitly allowed unless any binding -1 vote is received, at which time, depending on the type of action, either lazy majority or consensus approval must be obtained.  
 
 **2/3 majority** -  Some actions require a 2/3 majority of PMC members. Such actions typically affect the foundation of the project (e.g. adopting a new codebase to replace an existing product). The higher threshold is designed to ensure such changes are strongly supported. To pass this vote requires at least 2/3 of the binding votes that are cast to be +1.  
 
