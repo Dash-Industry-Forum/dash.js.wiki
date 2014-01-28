@@ -71,14 +71,15 @@ If a veto is not withdrawn, the action that has been vetoed must be reversed in 
 ### Types of Approval
 Different actions require different types of approval: 
 
-**Consensus approval** -  Consensus approval requires 3 binding +1 votes and no binding vetoes.  
-Lazy majority (majority consensus)  A lazy majority vote requires 3 binding +1 votes and more binding +1 votes than -1 votes.
+**Consensus approval** -  Consensus approval requires at least 3 binding +1 votes and no binding vetoes.  
+
+**Lazy majority (majority consensus)**  A lazy majority vote requires at least 3 binding +1 votes and more binding +1 votes than -1 votes.
   
-**Lazy approval** -  An action with lazy approval is implicitly allowed unless a -1 vote is received, at which time, depending on the type of action, either lazy majority or consensus approval must be obtained.  
+**Lazy approval** -  An action with lazy approval is implicitly allowed unless any -1 vote is received, at which time, depending on the type of action, either lazy majority or consensus approval must be obtained.  
 
-**2/3 majority** -  Some actions require a 2/3 majority of PMC members. Such actions typically affect the foundation of the project (e.g. adopting a new codebase to replace an existing product). The higher threshold is designed to ensure such changes are strongly supported. To pass this vote requires at least 2/3 of the votes that are cast to be +1.  
+**2/3 majority** -  Some actions require a 2/3 majority of PMC members. Such actions typically affect the foundation of the project (e.g. adopting a new codebase to replace an existing product). The higher threshold is designed to ensure such changes are strongly supported. To pass this vote requires at least 2/3 of the binding votes that are cast to be +1.  
 
-**Unanimous consensus** -  All of the votes that are cast are to be +1 and there can be no binding vetoes (-1).  
+**Unanimous consensus** -  All of the binding votes that are cast are to be +1 and there can be no binding vetoes (-1).  
 
 ### Actions requiring votes
 
