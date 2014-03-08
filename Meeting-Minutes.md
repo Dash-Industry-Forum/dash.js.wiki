@@ -1,5 +1,35 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second Friday at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+## Minutes: February 21st, 2014
+
+Attendees: Will, Rich, Jeff, Nathan, Kirk, Iraj, Ross, 
+
+Discussion items
+
+1. Rich reports users of 33.0.1750 Chrome have decode issues on certain codecs. Disabled GPU acceleration seemed to fix it. If possible, he will distribute a URL so that others can verify. Nathan suggested ot file a Chromium bug as Google are reactive at fixing. 
+2. Multiperiod support discussed at length.  Current solution is that player will instantiate a new videoElement for the new period and overlay it on the primary videoElement. Nathan suggested there is a new append mode for source buffers that is not well supported in browsers yet, where the browser does not try to interpret the media time, but simply plays the content it is given. The code that is appending must manage appending the content in the correct order. Will suggested testing if a sourceBuffer can be created and media added without that source buffer being attached to a videoElement. If so, the new source buffer could be queued up and added very quickly. 
+3. Iraj - noted that MPEG committee is considering adding support for constant periods. This might address period switch problems by essentially avoiding it. It will be a wehile until this mode is supported in brtowsers however. 
+4. Discussion of how far back from live player should choose to sit. Will suggested that rather than trying to pick one number for everyone, that instead the player operate in two live modes - low latency and stable playback. Could be set by properties or context selection. Jeff commented that the switching rules would need to understand which mode it was operating in, which is true. 
+5. Kirk made note that the requirement to establish time synchronization and find the live edge carries a lot of complexity in the client. SegmentTimeline avoids any requirement of time. Adding r=-1 to SegmentTimeline or using segment template adds in this complexity. Suggestion that we simplify things by restricting usage to segmentTimeline and having a reasonable (30s?) manifest refresh period. Decision to bring this point up at the face-to-face meeting in Geneva. 
+4. Kirk has pushed latest changes to dev branch and stood up a 1.1.1 candidate for release. The code is here:
+
+[https://github.com/Dash-Industry-Forum/dash.js/tree/development](https://github.com/Dash-Industry-Forum/dash.js/tree/development)
+
+The player can be tested here:
+
+[http://msopentech-dash-js-1-1-1.azurewebsites.net/index.html?version=all](http://msopentech-dash-js-1-1-1.azurewebsites.net/index.html?version=all)
+
+Release Notes:
+* Improved support for dynamic mpd type
+* 	Added search for live edge.
+* 	Added support for overlapped segment requests.
+* 	Added support for multiple buffer levels.
+* 	Refined error type on the eventbus to be more uniform.
+* 	Added manifestLoaded type on the eventbus
+* 	Add reset() to MediaPlayer.
+* 	Added ScheduleWhilePaused property to MediaPlayer.
+* 	Added BufferMax property to MediaPlayer.
+
 
 ## Minutes: February 21st, 2014
 
