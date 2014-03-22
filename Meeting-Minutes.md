@@ -1,5 +1,28 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second Friday at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+## Minutes: March 21st, 2014
+
+Attendees: Will, Jeff, Kirk, Nathan, Iraj, Kilroy, Ross, 
+
+1. Will also sees issues with 33.0.1750 on Macbook Air. Problem seems specific to hardware acceleration on certain GPUs. Problem seemed resolved in Chrome Canary. @Kirk - add to release notes for 1.1.2
+2. Multiperiod - is it possible to create a sourceBuffer and add video without appending to a videoElement? No results yet. 
+3. Voting and 1.1.2 release - multiple live streams that work in player, template and timeline, improvements in how may segments are requested. Reduced logging. Eventing for metrics, gets events. Note that any math in javascript that produces a result > 2^53 math results in a RTE.  Kilroy - other precision limits? Plan to vote and release today. @Kirk to push to /master and @Will to copy to dashif.org.
+3. Refactoring on scheduling - summary feedback. Player getting complex due to many factors including promise architecture.  Kirk suggested reduce complexity to make scenarios rule-specific. More straightforward compositional sets of rules for each scenario. Scenarios include features such as buffer length, live vs VO. Iraj requested that parameters can be set simply on each rule set. 
+4. Daniel Silhavy (Fraunhofer) - discussion #114. Agreed opn approach but it requires changes almost every class. Invite him to create fork, communicate that community . Let's encourage him to start putting his time in to it. Thanks. 
+5. Orange email - declaration of intent to add smooth streaming support.  Welcome them to fork the code to create a smooth-enabled implementation, and then make pull requests for changes against the main dash.js master branch.  @Kirk - don't diverge from our current agenda of providing great quality DASH playback. Kilroy anticipates proprietary ad systems will cause similar splits. Suggest send events for ads and then handle them in external packages. 
+3. Get list of 1.2 features at the dash IF face-to-face. Timeline, suggest for 3 months, align with each successive face-to-face meeting. 
+
+* refactoring sets of rules. 
+* low latency mode for live 
+* basic TTML support (same pattern)
+* Event message handling (SCTE-35 hand-off) segment parsing. (client side. 
+* multiperiod support (fixing). 
+
+
+
+
+
+
 ## Minutes: March 7th, 2014
 
 Attendees: Will, Rich, Jeff, Nathan, Kirk, Iraj, Ross, 
