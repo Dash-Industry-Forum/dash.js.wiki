@@ -1,5 +1,17 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second Friday at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+## Minutes: April 4th 2014
+
+Attendees: Will, Ross, Jeff, Kirk, 
+
+1. The DASH IF voted in Geneva last week on the features they would like to see in the next sprint 1.2. The 3 highest ranked features were TTML support, Event message handling, both at manifest and segment level
+and Multi-period support. 
+1. Microsoft would like to take on TTML and refactoring scheduler. Fraunhofer had expressed a prior interest in picking up event messaging and mulit-period. Digital Primates might be able to contribute a developer's time too. 
+1. Ross to contact Fraunhofer about contributing to 1.2. 
+1. BBC have signed the CLA. Welcome abord!
+1. Current email thread with Elemental and Mikhail/Kirk around dash.js support for manifests which update availabnilityStartTime. Hope to get this resolved soon. 
+1. Will and Jeff will give a talk about dash.js at the DASH TALKS seminar at NAB next Tuesday April 8th. 
+
 ## Minutes: March 21st, 2014
 
 Attendees: Will, Jeff, Kirk, Nathan, Iraj, Kilroy, Ross, 
