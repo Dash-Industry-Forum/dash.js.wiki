@@ -1,5 +1,18 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second Friday at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+## Minutes: April 18th 2014
+
+Attendees: Dan, Jeff, Ross, Iraj, Nathan
+
+1. Dan is back and able to contribute to the project again!
+1. Fraunhofer Update - Ross has emailed Fraunhofer - Responded with they are at NAB. Ross to follow up with them after todays meeting. 
+1. Jeff- Talks at NAB went well and looks like there is a lot of interest in DASH.js.  Group out of Paris is interested in contributing.  Follow up in next meeting to see where we are with this topic.
+1. Ross - Kirk not on call today but does know that TTML is being worked on - not sure about the progress without consulting Kirk. 
+1. Dan - Follow up on public page listing players using Dash.js to make sure it is up to date. Dan will add the Akamai support player and will start a thread to group asking for URLs to players that are not listed. 
+1. Ross - Going to talk with Kirk to see if he can take some time to get Dan caught up on live and align efforts for live playback going forward. 
+1. No update on this topic - Elemental and Mikhail/Kirk around dash.js support for manifests which update availabnilityStartTime.
+
+
 ## Minutes: April 4th 2014
 
 Attendees: Will, Ross, Jeff, Kirk, 
