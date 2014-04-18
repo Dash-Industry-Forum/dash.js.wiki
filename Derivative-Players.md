@@ -3,3 +3,5 @@ This page lists players which are derived from this project. Use them for inspir
 1. Kaltura - [http://kgit.html5video.org/pulls/442/modules/Dash/tests/Dash.qunit.html](http://kgit.html5video.org/pulls/442/modules/Dash/tests/Dash.qunit.html)
 
 2. Fraunhofer Fokus - [http://se-mashup.fokus.fraunhofer.de/dash/ad-insertion/index.html](http://se-mashup.fokus.fraunhofer.de/dash/ad-insertion/index.html)
+
+3. Akamai - [http://mediapm.edgesuite.net/dash/public/support-player/current/index.html](http://mediapm.edgesuite.net/dash/public/support-player/current/index.html)
