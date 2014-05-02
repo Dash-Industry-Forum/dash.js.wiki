@@ -1,5 +1,21 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second Friday at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+
+## Minutes: April 18th 2014
+
+Attendees: Will, Dan, Jeff, Kirk, Kilroy, Beatrice, 
+
+1. Video.js: Steve had written interface between dash.js and video.js. General consensus that this is great. Code should be placed in contrib directory. Dan has reached out, working with Steve about player UI and will also reach out to JWPLayer to see if they have a interest in integrating. Kirk also noted that there is a real advantage in simplicity to have a player directly using DASH.js. even if the native HTML5 UI lacks features such as live DVR support. Dan to ask Frank@Akamai if they will contribute some base control UI that is capable of handling live DVR.
+1. Will suggested that the default index.html page not be a single player but instead be a launch page to several players, such as native, native+basic UI, wrapped with video.js, wrapped with jw etc. Kirk would like the ability to select a sample file from a pulldown and then launch it in any one of these players. Jeff/Will would also like a common set of test links to be available in each player. Each project could source this list from dash.js so that we can manage the sample links and keep them current. 
+1. Items for 1.2 release: multi-period support (Digital Primates might look if they have time), events handling (Frauenhofer), TTML (Microsoft), live improvements  + bug fixes (Microsoft)- documents, Token support for content protection (Akamai). Agree on a two month target sprint, which puts us around 15th July. 
+1. Kilroy  - feedback that its hard on how code works. Mikhail is looking at how to split out the buffer controller so that it can be rule-based.  This is separate from the object model changes requested from the project which should still be considered. 
+1. Live compatibility with Elemental - issue with buffer empty under Chrome, also reloading of init segments. Kirk - HEAD requests still failing against Akamai - Will to get investigation going.Will also repoted an issue with the buffer emtpying after the first 15s of the live stream and will open a issue on the site around this. Also a bug around repeated reloading of the init segments after a manifest refresh. 
+1. Kirk - has a version of TTML working using the same pattern of pushing raw events to the videoElement , as was done for WebVTT support. THis means only simple TTML support with no support for styling or verification of the xml. It does check to see if the browser supports the mime-type first and only uses the manual approach if native support for TTML is not present.
+1. Kilroy has seen some open source test vectors for TTML and will get that info to Waqar and also the dash.js group. 
+1. Update on other browser support. Will to ask Mozilla about Firefox. 
+
+
+
 ## Minutes: April 18th 2014
 
 Attendees: Dan, Jeff, Ross, Iraj, Nathan
