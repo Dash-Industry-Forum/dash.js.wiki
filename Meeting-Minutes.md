@@ -1,7 +1,7 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second Friday at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
 
-## Minutes: April 18th 2014
+## Minutes: May 2nd 2014
 
 Attendees: Will, Dan, Jeff, Kirk, Kilroy, Beatrice, 
 
