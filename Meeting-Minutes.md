@@ -1,5 +1,15 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second Friday at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+## Minutes: May 16th 2014
+
+Attendees: Will, Jeff, Iraj, Kilroy, 
+
+1. Mozilla - EME announcement, using Adobe DRM, let's ask Streeter for clarification. MSE implementation using VP9 for Youtube. Please vote on this bug for MSE: https://bugzilla.mozilla.org/show_bug.cgi?id=778617 . Will ask Google to address next DASH IF meeting in SF.
+2. Kirk working on live improvements and TTML. Kilroy - keep core API consistent in player.
+3. Will to start writing new index page, others can improve. 
+4. Clearkey support ? - is there a standard for MSE or for DASH? Not for DASH-AVC/264. Need to add clearkey to DRM descriptor. We should push this within DASH IF IOP. DRM task force - make new addition. Kilroy will add to action items. 
+5. Box parsing for event message? MS have developers who would like to contribute, but have to get open source license stuff out the way first.
+6. SCTE-35 messaging, agreements between major companies by Kilroy. Looking positive. 
 
 ## Minutes: May 2nd 2014
 
