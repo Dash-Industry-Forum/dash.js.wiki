@@ -1,5 +1,19 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second Friday at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+
+## Minutes: May 30th 2014
+
+Attendees: Will, Jeff, Dan, Iraj, Kilroy, Kirk
+
+1. Live stream set up Akamai - 24x7 stream with DVR window. Should be available soon along with an alternate debug player. Investigate DVR UI behavior with video.js once it is available. 
+2. Testing http://54.201.151.65/livesim/tfdt_32/testpic_2s/Manifest.mpd with current 1.1.2 reveals bug in scrubbing in to 5 minute DVR window. Jeff to file an issue.
+3. Dan has token auth code to push. Maybe look at DVR hooks next? 
+4. Kirk - API need to be surfaced.?
+5. Kirk - improvements in how transition form one quality level to another. Reject late coming segments that no longer match . No notion of buffer replacement but could be done. Working on proposal for refactored player. Also bug fixes. 
+6. Kilroy - add Clearkey to DRM task force. Did do some work on W3C. 
+7. Microsoft - do some legal review for box parsing. Can we get this in before spring completes? Fokus were also going to contribute box parser and event handling. Will to write to Fokus and ash what their contribution status is. 
+
+
 ## Minutes: May 16th 2014
 
 Attendees: Will, Jeff, Iraj, Kilroy, 
