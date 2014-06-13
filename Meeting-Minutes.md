@@ -1,6 +1,23 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second Friday at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
 
+## Minutes: June 13th 2014
+
+Attendees: Will, Kirk, Dan, Steve, 
+
+1. Akamai live stream available at http://24x7dash-i.akamaihd.net/dash/live/900080/elemental/dash.mpd. Report any issues to Dan or Will.
+2. Fruanhofer Fokus submission for ad insertion - thanks! Sample site + pull request. Manifest and segment parsing. Kirk is looking at the code. It would be better of there was a generic mp4 box parser so that common code can be used to exztract SIDX, message and TTML boxes. However, better to get code in and then improve it later. 
+3. Dan working on switching rules, will communicate with Mikhail who is doing the refactoring. 
+4. Dan to Steve - video.js integrated support for simple live UI. NO support yet for DVR scrubbing, but video.js is working. Look at Akamai UI solution first as interim solution? 
+5. Kirk - working on merging token auth , refactor branch, adding rules, scheduling, input needed at this point. Scheduling is about which segments to request when, bitrates rules are about which representation you are scheduling. 
+6. Multiperiod - need to improve. Current switch is low. Second element needs to be used. 
+7. Create test to see if we can queue up mediaSources and then attach them dynamically to videoElements. 
+8. Steve - video.js dash interface, will add to CONTRIB branch. 
+9. Refresh test content. Sources.json  holds current sources
+10. Build a new index.html as a launch page for the various players which we now have. 
+
+
+
 ## Minutes: May 30th 2014
 
 Attendees: Will, Jeff, Dan, Iraj, Kilroy, Kirk
