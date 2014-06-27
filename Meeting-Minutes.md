@@ -1,5 +1,21 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second Friday at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+## Minutes: June 27th 2014
+
+Attendees: Will, Dan, Kirk, Nathan, Steve, 
+
+1. Dan met with Kirk - implement DVR metrics (relative time) for seek within DVR. Create VO to hold values. Can also do UTC seeks with this. 
+2. Steve - video.js cannot currently support DVR windows. Dan going to test it with Akamai internally, then release so that video.js can look at it. 
+3. Dan, had to pull video.js out of Akamai debug player, race conditions between sources. Dummy sources necessary at start? Steve will take a look. 
+4. Multiperiod test vectors are now available. Will to add to github. 
+5. Chrome updated and Canary stopped playing some H.264 content. Activity on bug.
+6. Put out Doodle - to change time to day other than Friday at request of Fraunhofer to make it easier for Europeans to join. 
+7. Akamai live stream not too stable - Elemental have been notified. 
+
+
+
+
+10. Change call time to Tuesday 10am? 
 
 ## Minutes: June 13th 2014
 
