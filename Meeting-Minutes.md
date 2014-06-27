@@ -2,7 +2,7 @@ This page contains the agenda for our next meeting and the minutes for our previ
 
 ## Minutes: June 27th 2014
 
-Attendees: Will, Dan, Kirk, Nathan, Steve, 
+Attendees: Will, Dan, Nathan, Steve, 
 
 1. Dan met with Kirk - implement DVR metrics (relative time) for seek within DVR. Create VO to hold values. Can also do UTC seeks with this. 
 2. Steve - video.js cannot currently support DVR windows. Dan going to test it with Akamai internally, then release so that video.js can look at it. 
