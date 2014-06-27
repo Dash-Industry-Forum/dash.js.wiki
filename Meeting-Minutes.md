@@ -11,7 +11,6 @@ Attendees: Will, Dan, Kirk, Nathan, Steve,
 5. Chrome updated and Canary stopped playing some H.264 content. Activity on bug.
 6. Put out Doodle - to change time to day other than Friday at request of Fraunhofer to make it easier for Europeans to join.
 7. Akamai live stream not too stable - Elemental have been notified.
-10. Change call time to Tuesday 10am? 
 
 ## Minutes: June 13th 2014
 
