@@ -1,5 +1,19 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second Friday at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+## Minutes: July 11th 2014
+
+Attendees: Will, Bart, Dan, Nathan, Steve, 
+
+1. Please fill out Doodle poll at http://doodle.com/vb87rdpv8ix535866wwkw9qf to pick a time slot for this call. 
+2. Dan - created an API for DVR streams to drive a UI returning relative and UTC time for DVR , also total length of DVR window. Singleton class, source for playhead time. 
+3. Bart offers live stream for reference. 
+4. Steve - tried out Dan's API for scrub bar. Working on it with video.js
+5. Orange issues on segments being returned out of order after bitrate switch. 
+6. Orange request around sequential segment loading - group agrees that baseline should be sequential requests with extension to allow for parallel requests. 
+7. MinBufferTime - minimum player delay at startup is interpreting minBufferTime literally as a starting buffer delay. It should really be the target stable buffer. Revisit buffer controller. Current streams take a long time to 
+8. Motion to make Dan a contributor - approved. 
+9. One month to release of 1.2 - need verification from Kirk, Mikhail and Dan on what changes will make it in. 
+
 ## Minutes: June 27th 2014
 
 Attendees: Will, Dan, Nathan, Steve, 
