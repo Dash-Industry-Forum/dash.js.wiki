@@ -2,6 +2,17 @@ This page contains the agenda for our next meeting and the minutes for our previ
 
 ## Minutes: July 11th 2014
 
+Attendees: Will, Dan, Steve, Tom
+
+1. Brightcove built a nice integration between dash.as and dash.js to provide flash fallback in non-MSE enabled browsers. http://blog.videojs.com/post/92536319027/dash-everywhere-ish-hack-project 
+2. Consider re-org of project, as player elements including CSS and UI libraries are mixed up with the core dash.js code. Suggest an index page which can launch several different player examples, including the current default player. Dan to look in to this and suggest layout to list. 
+3. Kirk - Microsoft are getting the refactor branch ready to propose. It is pretty stable and provides an easier way way to configure rules. Will not be ready for 1.2 release but perhaps release after that. 
+4. The doodle poll results http://doodle.com/vb87rdpv8ix53586 are in. To accommodate a better time for Europe, we will shift this call to Tuesday at 10am PDT. Next meeting 10.am. PDT on Oct 5th. Kirk has said he can make every second call at this time. 
+5. Dan  - DVR API for control bar in live streams, time conversion. Will look at adding an api for non-zero start time for streams and hook that in to a query arg in the default player. 
+6. Dan  - suggest to support subclipping. Will add an enhancement bug but not in current sprint. 
+
+## Minutes: July 11th 2014
+
 Attendees: Will, Bart, Dan, Nathan, Steve, 
 
 1. Please fill out Doodle poll at http://doodle.com/vb87rdpv8ix535866wwkw9qf to pick a time slot for this call. 
