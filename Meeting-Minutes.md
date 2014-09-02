@@ -1,5 +1,17 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second **Tuesday** from August 5th 2014 at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+## Minutes: Sept 2nd 2014
+
+Attendees: Will, Dan, Parash (MOT), Kirk, Jeff, Tom, iraj, 
+
+1. Box parsing - Will to ask Cyril for LOE to parse boxes which Kilroy specified
+2. 1.2 got released!! Many thanks to Kirk for marshaling and to all the contributors - largest contribution pool we have had for any release. Tagged and master branch. New functionality, lots of contribution. Major issues not to fix translating indexes in to times and reverse. Pull request pending on this. Another issue reported with SegmentList off by one. Conceptually easy  - continuing cost in supporting SegmentList. Iraj/Will - see if SegmentList support will be added back to DASH-AVC/264
+3. 1.3  - push in to refactoring, push in to new branch within /dev. Request for webex session to go over major chnages in refactor branch. Put out email to see who is interested. Akamai offered to set up webex bridges etc or use Lync call. Dan to set up call. 
+4. Docs - we need a better readme as well as API documentation. Tom/Dan/Will sugest jsdocs, grunt tasks remove docs, Parash to make some suggestions too and send them out.  Jeff to look through what we have and make new readme.  Github wiki and webasite can be used - repository not only interface. 
+5. Dan - switching rules after refactor, MediaAnalytics, QA string of metrics. Kirk wants to make sure these are not carried in core code when they are not needed.
+6. Will - suggested having several dash.min files, one of which is mots inclousive for simple users, the other of which is a core base min which more sophisticated developers can use to construct an implementation. 
+7. Next meeting on Sept 16th Kirk will run. Jeff/Will/Dan will be out due to IBC. 
+
 ## Minutes: August 19th 2014
 
 Attendees: Will, Nathan, Bart, Jeff, Iraj, Kirk, Kilroy, 
