@@ -1,8 +1,35 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second **Tuesday** from August 5th 2014 at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+## Minutes: Sept 16th 2014
+
+Attendees: Parashuram (MOT), Kirk, Jeff 
+
+Kirk was running the meeting this week. Due to IBC, participation was light. 
+
+1. There is a pull request to add a 'getting started' section to the readme. Jeff will take a look when he has a chance.
+2. Kirk has pushed a new branch 'refactoring' to the repo.
+3. Kirk created a pull request for the refactoring changes. This is the place to discuss the refactor.
+4. Mikhail has prepared a meeting to discuss the refactoring changes. The poll results indicated that the meeting will be 9AM Friday 19th, 2014, everyone is welcome!
+
+***
+
+>  [Join Lync Meeting](https://join.microsoft.com/meet/kshoop/QCVZP5HC)
+> 
+>  Join by phone
+> 
+>  +14257063500 (USA - Redmond Campus)              English (United States)
+> 
+>  +18883203585 (USA - Redmond Campus)              English (United States)
+> 
+>  [Find a local number](https://join.microsoft.com/dialin)
+> 
+>  Conference ID: 915701095
+
+***
+
 ## Minutes: Sept 2nd 2014
 
-Attendees: Will, Dan, Parash (MOT), Kirk, Jeff, Tom, iraj, 
+Attendees: Will, Dan, Parashuram (MOT), Kirk, Jeff, Tom, iraj, 
 
 1. Box parsing - Will to ask Cyril for LOE to parse boxes which Kilroy specified
 2. 1.2 got released!! Many thanks to Kirk for marshaling and to all the contributors - largest contribution pool we have had for any release. Tagged and master branch. New functionality, lots of contribution. Major issues not to fix translating indexes in to times and reverse. Pull request pending on this. Another issue reported with SegmentList off by one. Conceptually easy  - continuing cost in supporting SegmentList. Iraj/Will - see if SegmentList support will be added back to DASH-AVC/264
