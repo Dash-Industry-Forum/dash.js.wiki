@@ -1,6 +1,7 @@
 Menu
 
 * [Asynchronous Decisions](https://github.com/Dash-Industry-Forum/dash.js/wiki/Asynchronous-Decisions)
+* [Recording of talk about the refactor](http://dashif.org/reference/players/javascript/1.2.0/index.html?version=all&mpd=http://msopentechdashmedia.streaming.mediaservices.windows.net/c41e1b4e-3b83-4ab0-8c2e-6d478fc470de/Dash.js%20refactor%20tech%20talk%20-%20Mikhail%20.%20.%20.%20-%20Friday,%20September%2019,%202014%209.27.04%20AM.ism/Manifest(format=mpd-time-csf))
 * [Extending the Player](https://github.com/Dash-Industry-Forum/dash.js/wiki/Extending-the-Player)
 * [JSLint Compliance](https://github.com/Dash-Industry-Forum/dash.js/wiki/JSLint-Compliance)
 * [Grunt tasks](https://github.com/Dash-Industry-Forum/dash.js/wiki/Grunt-tasks)
