@@ -1,5 +1,17 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second **Tuesday** from August 5th 2014 at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+## Minutes: Sept 30th 2014
+
+Attendees: Will, Bart, Jeff, Kirk, 
+
+1. Thanks to Kirk for running the last meeting. 
+2. Kirk will make call for refactoring move to /dev/ today. Please vote it up.  
+3. Invite went out for f2f meeting. Better to have major contributors. Extend dates to end of November to try and find a common day. 
+4. Bart - validator synced with Dash.js? - no. Separate project. If there are differences, then flag DASH IF (Waqar) and also dash.js. But please document so we have something to track. 
+5. Add MS live stream to pull-down options in default player - Kirk to check. 
+6. We have two contributions around box parsing - GPAC and Orange. Orange provides read and write capability. We need write for constructing PSSH boxes for EME appications. Tie breaker - who will dactually help with the integration?
+7. Read blog http://azure.microsoft.com/blog/2014/09/13/dash-live-streaming-with-azure-media-service/ 
+
 ## Minutes: Sept 16th 2014
 
 Attendees: Parashuram (MOT), Kirk, Jeff 
