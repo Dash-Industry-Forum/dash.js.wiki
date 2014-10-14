@@ -1,6 +1,22 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second **Tuesday** from August 5th 2014 at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+## Minutes: Oct 14th 2014
+
+Attendees: Will, Jeff, Dan, Iraj, Kirk, Bart, 
+
+1. Refactor moving to dev - actively working on merging in to dev. Send notification to group. 
+2. Pending pull requests - Dan, Torbjorn, webm minified. Few character change to readme - asked for CLA, #243, Deminimus exception for CLA - decided  ot to pursue. 
+3. Automated CLA - wanted to set up own instance - node.js, c#, longevity in question. https://github.com/clabot/clabot, https://github.com/SharpCLABot/SharpCLABot, or hosted service. 
+4. Mikhail as direct committer - no objections. Kirk will add, and remove Ross, Bart (at his request). 
+5. Dan, bug fixed bug where video stopped playing in Chrome 37+, Chromium had changed API response. Allow "probably and "maybe" for codec acceptance. Captioning duplication. Kirk - issue with playing new mpd through same videoElement, may need to always request a new one. 
+6. Torbjorn - Fix of MSETimeOffset when period.start != 0  - Kirk will open debate via email. 
+7. Meeting - best date looks like Nov 7th or 21st,both Fridays. Difference is Jeff. Voted for Fri 21st. 10am - 5pm. Conclude dinner,  8pm. Akamai office. Book. Promote to DASH of IOP, attend. Productive and useful agenda. 
+8. New FF released today? Jeff cannot see it playing. Will expects by end of year. 
+
+
+
 ## Minutes: Sept 30th 2014
+
 
 Attendees: Will, Bart, Jeff, Kirk, 
 
