@@ -1,5 +1,20 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second **Tuesday** from August 5th 2014 at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+
+## Minutes: Oct 28th 2014
+
+Attendees: Will, Jeff, Kirk, Dan, Iraj, 
+
+1. Kirk - Mikhail closing several bugs, highest priority is stabilizing 1.30 for release. After that, box parsing libraries - GPAC and Orange. Will says we need a rule (or simple mediapLAyer properties) for startup time.   to 3 variations for startup - faster versus stable, live startup much faster, . Valve want an API. Need two type of output from. Discussion as to whether these media Player properties should have tight bindings with rules, which are meant to be cleanly encapsulated. Will discuss at f2f. 
+2. Dan - closed some DVR bugs, working on switching rules, pushed change that prevented switching to upper bitrate. New rule around buffer-occupancy switching. Download-throughoput rule may work with it. PresentationStartTime can be off half second. Dash.js fix works in IE but not in Chrome. 
+3. Castlabs looking to contribute some cool features around DRM (Widevine and PlayReady) support on all platforms, using EME v1 and v2, optimized Chromecast support. Smooth Streaming support, support of multiple audio tracks and dynamic track switching and support of multiple subtitle tracks and dynamic track switching. Will be present at the face-to-face meeting to present their work and discuss collaboration. 
+4. Release 1.3 after Face-to-face, aiming for mid January 2015. Kirk has made a milestone. 
+5. Will to open issue on media player API - what do we want it to include. 
+7. F2F fixed for November 21st , 10:00-17:00 at 799 Market Street, San Francisco. Registration link is at  http://www.eventbrite.com/e/dashjs-face-to-face-meeting-2014-tickets-13800845701. Will put up wiki pages to collect agenda items. 
+
+
+
+
 ## Minutes: Oct 14th 2014
 
 Attendees: Will, Jeff, Dan, Iraj, Kirk, Bart, 
