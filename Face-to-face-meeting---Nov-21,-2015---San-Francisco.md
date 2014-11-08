@@ -1,0 +1,30 @@
+### Requested agenda items
+Please add items you would like to discuss to this list:
+
+* Project source clean-up - organize root, split out code dash.js code from player code. Add sample players and derivative players. 
+* Develop a light-weight player as well as a Reference Player
+* Plugin/extension architecture - how to add support for features so that basic player doesn't carry baggage
+* How to support multi-period - current problems, potential solutions, multi-videoElement approach. 
+* EventBus vs Publish/Subscribe - why two systems? Can we make events easier to understand?
+* Castlabs  - show us new features they have developed.
+* Documentation - JSdocs + usage examples
+* CLA automation. 
+* Bug management - who can triage, order and manage opened issues?
+* Hiring a developer for DASH IF projects
+* Strategy for adoption - what can do to make dash.js user-friendly and widely adopted. 
+
+
+###Logistics
+
+The meeting will take place from 10h00 - 17h00 on Friday 21st November at
+
+Akamai - 6th floor
+799 Market Street
+San Francisco
+tel: 415-638-4100
+
+We're adjacent to the Powell St BART station. The nearest parking is at 5th & Mission parking lot.
+
+You will need to sign-in as a visitor in the building entrance in order to get up to the 6th floor. You are welcome to come up any time from 09h00 onwards to get settled. We'll have light breakfast snacks between 9-10, and a catered working lunch between 12h30 - 13h30. We'll stop at 17h00, take a beer/wine break until 18h00 and then head out for a group dinner. Dress is casual.
+
+Any questions, contact Will on the dashjs@googlegroups.com list.
