@@ -5,7 +5,6 @@ Please add items you would like to discuss to this list:
 * Develop a light-weight player as well as a Reference Player
 * Plugin/extension architecture - how to add support for features so that basic player doesn't carry baggage
 * How to support multi-period - current problems, potential solutions, multi-videoElement approach. 
-* EventBus vs Publish/Subscribe - why two systems? Can we make events easier to understand?
 * Castlabs  - show us new features they have developed.
 * Documentation - JSdocs + usage examples
 * CLA automation. 
