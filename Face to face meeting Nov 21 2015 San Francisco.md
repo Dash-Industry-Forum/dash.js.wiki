@@ -14,6 +14,7 @@ Please add items you would like to discuss to this list:
 * Using CommonJS, npm, and browserify for dependency management and modularization
 * Bug management - big pull requests. Process, procedure? 
 * Unit tests and automated build. Also human QA before large releases? Switching behavior testing? Local playback testing via node. 
+* Why have EventBus as well as Publish/Subscribe ?
 
 
 ###Logistics
