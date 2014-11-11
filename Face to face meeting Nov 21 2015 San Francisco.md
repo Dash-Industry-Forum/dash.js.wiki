@@ -12,6 +12,8 @@ Please add items you would like to discuss to this list:
 * Hiring a developer for DASH IF projects
 * Strategy for adoption - what can do to make dash.js user-friendly and widely adopted. 
 * Using CommonJS, npm, and browserify for dependency management and modularization
+* Bug management - big pull requests. Process, procedure? 
+* Unit tests and automated build. Also human QA before large releases? Switching behavior testing? Local playback testing via node. 
 
 
 ###Logistics
