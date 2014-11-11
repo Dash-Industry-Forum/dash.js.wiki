@@ -1,5 +1,15 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second **Tuesday** from August 5th 2014 at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+## Minutes: Oct 28th 2014
+
+Attendees: Will, Dan, Bart, Iraj, kilroy, Kirk, 
+
+1. Kirk - responding to issues around multi-period, live . Discussion about start time, currently at middle. Kilroy suggests video segment start with an overlapping audio segment. If not possible, then start with video and muted audio. 
+2. Current agenda items for f2f meeting: https://github.com/Dash-Industry-Forum/dash.js/wiki/Face-to-face-meeting-Nov-21-2015-San-Francisco 
+3. Ipfw script, or local http server running via node/grunt. Connect package in node. Automated way. Repeatable. Microsoft has a reference live stream. 
+4. Dan - stripped down rules, fixed bugs around buffer limit switch, buffering rules. 
+5. Question around why we have two notification/event systems? Will discuss at f2f. 
+
 
 ## Minutes: Oct 28th 2014
 
