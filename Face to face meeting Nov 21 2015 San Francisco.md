@@ -1,8 +1,9 @@
 ### Requested agenda items
 Please add items you would like to discuss to this list:
 
-* Project source clean-up - organize root, split out code dash.js code from player code. Add sample players and derivative players. 
-* Develop a light-weight player as well as a Reference Player
+* Project source clean-up - organize root, split out dash.js code from player code. Add sample players and derivative players. 
+* Develop a Production player as well as a Reference player
+* Define functional scope (DASH264?) and performance goals for Production player 
 * Plugin/extension architecture - how to add support for features so that basic player doesn't carry baggage
 * How to support multi-period - current problems, potential solutions, multi-videoElement approach. 
 * Castlabs  - show us new features they have developed.
