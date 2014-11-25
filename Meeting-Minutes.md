@@ -4,13 +4,8 @@ This page contains the agenda for our next meeting and the minutes for our previ
 
 Attendees: Will,
 
-1. Face-to-face meeting held in San Francisco on Nov 21st. 20 attendees. 7hrs of great discussions. Thanks to all who made it. The notes are public and are copied below:
-
-
-
-
-
-Attendees: Will, Dan, Bart, Iraj, kilroy, Kirk, 
+1. Face-to-face meeting held in San Francisco on Nov 21st. 20 attendees. 7hrs of great discussions. Thanks to all who made it. The notes are public and are archived at [https://github.com/Dash-Industry-Forum/dash.js/wiki/Face-to-face-meeting-Nov-21-2015-San-Francisco](https://github.com/Dash-Industry-Forum/dash.js/wiki/Face-to-face-meeting-Nov-21-2015-San-Francisco)
+2. 
 
 
 ## Minutes: Oct 28th 2014
