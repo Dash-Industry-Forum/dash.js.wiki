@@ -2,10 +2,15 @@ This page contains the agenda for our next meeting and the minutes for our previ
 
 ## Minutes: Nov 25th, 2014
 
-Attendees: Will,
+Attendees: Will, Dan, Steve, Iraj, 
 
 1. Face-to-face meeting held in San Francisco on Nov 21st. 20 attendees. 7hrs of great discussions. Thanks to all who made it. The notes are public and are archived at [https://github.com/Dash-Industry-Forum/dash.js/wiki/Face-to-face-meeting-Nov-21-2015-San-Francisco](https://github.com/Dash-Industry-Forum/dash.js/wiki/Face-to-face-meeting-Nov-21-2015-San-Francisco)
-2. 
+2. Widevine support - need new meeting. Suggest get Loke, Daniel, Greg, Kirk, Michael, Dan,Tobias. Dan to organize. 
+3. Digital Primates, looking to modulearize MSE components, using CommonJS, using dependency management. More community acceptable codebase. Easier to include external dependencies. 
+4. Dan looking at long.js (23KB)and if we can reduce its size. 
+5. Dan debugging live switching rules. Low latency on live. 
+6. European meeting doodlew: http://doodle.com/yq2s6qqcdswzdx8h64qr253z/ . Primarily developers. Iraj suggests separate meeting during Media Web Symposium with a how-to session. 
+7. Dan runs next call on Tue 9th December. 
 
 
 ## Minutes: Oct 28th 2014
