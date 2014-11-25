@@ -1,5 +1,18 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second **Tuesday** from August 5th 2014 at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+## Minutes: Nov 25th, 2014
+
+Attendees: Will,
+
+1. Face-to-face meeting held in San Francisco on Nov 21st. 20 attendees. 7hrs of great discussions. Thanks to all who made it. The notes are public and are copied below:
+
+
+
+
+
+Attendees: Will, Dan, Bart, Iraj, kilroy, Kirk, 
+
+
 ## Minutes: Oct 28th 2014
 
 Attendees: Will, Dan, Bart, Iraj, kilroy, Kirk, 
