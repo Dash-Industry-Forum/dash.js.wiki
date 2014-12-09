@@ -5,10 +5,10 @@ This page contains the agenda for our next meeting and the minutes for our previ
 Attendees: Dan, Kirk, Steve. Iraj
 
 1. 1.3 Release is scheduled for mid January 2015.  Need to pick a release date and a final submit date for all pull request so there is time to review and merge into release if applicable. 
-2. Should we allow for DI injection into custom rules so that rule can have access to all metrics as need OR should all of this be part of the RuleContext. Since all other rules use Dijon’s injection the consensus is to stay consistent.  
+2. Should we allow for dependency injection into custom rules so that rule can have access to all metrics as needed OR should all of this be part of the RuleContext? Since all other rules use Dijon’s injection the consensus is to stay consistent. Simple one line fix to inject custom rule into system so DI works in rule.   
 3. Dash IF Face 2 Face last week in Denver.  List of features discussed.  Coordinate features between Dash.js and Dash IF. 
 4. Request Modifier Ext added and TokenAuthentication removed from core.  Header info now stored in HTTPRequest VO
-5. Can we read the buffer i.e. to extract the current bit rate at any given time to know if we should flush buffer for higher quality.  Answer is no, so can we pursue  getting and API like this added to the MSE spec. Alternate solution would be to track this info as we append and on a seek to reference the stored info to make a flush decision. 
+5. Can we read the buffer i.e. to extract the current bit rate at any given time to know if we should flush buffer for higher quality.  Answer is no, so can we pursue getting and API like this added to the MSE spec. Alternate solution would be to track this info in metric as we append. Then on a seek, reference the stored info to make a flush decision? 
 6. Widevine pull request call scheduled for Wednesday Dec 10th at 9 am PST.
 
 
