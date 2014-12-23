@@ -1,5 +1,18 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second **Tuesday** from August 5th 2014 at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+
+
+## Minutes: Dec 23rd, 2014
+
+Attendees: Will, Dan, Steve, 
+
+1. Dan - re-org of folder structure, as per layout agreed at f2f. Clean structure with folders and readme. Debug player does not use minified files. Welcome page with derived players. Pushing to restructure branch. Merge may be difficult. 
+2. Dan - released version, new rules . Open for testing. http://mediapm.edgesuite.net/flash-client-dev-builds/nightly/dash/v1.3/dash-support-player/index.html?playlist=akamai/media/test-sources.json . New tasks - fragment abandonment highest priority. 
+3. Steve - looking for way to encapsulate MSE work. Abstraction layer around different versions of media source, all recent versions use non-webkit. Suggest removing webkit prefix support. Question around Android - check version. Will look at PR over break. 
+4. Had a good call with Greg from CableLabs - proposed abstraction layer for EME. He is currently preparing a PR. 
+5. BBC released new H2 server for public testing 
+6. Date of 1.3 release - Final pull date  - 9th, release candidate by 17th, release by 23rd Jan. Will to check check with Kirk and Michael if this is good for them. 
+
 ## Minutes: Dec 9th, 2014
 
 Attendees: Dan, Kirk, Steve. Iraj
