@@ -1,5 +1,23 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second **Tuesday** from August 5th 2014 at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+
+## Minutes: Jan 20th, 2015
+
+Attendees: Will, Dan, Jeff, Steve, Kirk, Iraj, Kilroy
+
+1. 1.3 release - put out release candidate 1.3. #303, #314, de-minimus contribution from Eric Larsen, single line change. Push change now and ask Eric for CLA. 
+2. PR#355 - simplified embed will go in as it is additive and does not effect core performance.  
+3. Legal question - how to maintain license headers with multiple authors.Single copyright, or multiple? Iraj and Will to find out. 
+4. Root license will point at DASH IF. 
+5. New folder structure - Dan will push today. Issue reports 1.30 , explicitly 1.3 milestone. Stick on target for Friday. 
+6. VideoJS - strategy, example workflow, like small core player. 
+7. Componentization - list of features that could be dropped out? Start thread for 1.4. 
+8. VideoJS uses comment counts. Github way is comment counts. New issue after voting. 
+6. Jerome grouping feature requests by company - roadmapping. Make spreadsheet available to video.js and Digital primates. 
+7. Dan - dash.min.js - need to remove Objectiron, Dijon etc. Intent was it to be the code written by dash.js project and include no third party libraries. So dash.min.js - only dash.js code, dash.all.js - everything you need to run dash.js player, dash.debug.js - the non-uglified version of dash.all.js. 
+
+
+
 ## Minutes: Jan 6th, 2015
 
 Attendees: Will, Kirk, Dan, 
