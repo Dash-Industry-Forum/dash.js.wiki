@@ -1,5 +1,21 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second **Tuesday** from August 5th 2014 at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+## Minutes: Feb 4th, 2015
+
+Attendees: Will, Dan, Galan, Greg, John, Jeroen, Kirk, Kilroy, 
+
+1. 1.3 released - thanks to all the contributors! Tagged as 1.3 in /master branch. Continue to use /dev for all development work. 
+2. Documentation - @Dan - add doc link to wiki. @John - tutorial on using it. Guide for web developers. Getting started. Readme limited to project development, if you are a web developer, redirect to website. @Will to email out to @John about website that we get with github. 
+2. QA process - Akamai has internal resource, can do some work for 1.4. Needs defined tasks for milestones. Simple RTC (recommended test case) - test URLs. @Jeroen suggested preparding web pages that hold player + urls, test instructions for each test. 
+6. 1.4 Polling to gather community interest. @Will @Jeroen to make public poll using https://survey.zoho.com by Frtiday. Open for comment for one week, then organize call to pick priorities for 1.4 sprint. 
+7. Contrib - Akamai Media Analytics. , Google analytics, - make sure APIs support measurement solutions. 
+8. MediaPlayer API - Jeroen getting baseline on API with Kaltura, Videojs, Akamai requirements. 
+9. dash.js for MPEG-DASH playback. originally authored for any adaptive streaming format but we would like to focus on DASH. Code benefits - reduction in complexity, abstraction and size. @Will to email group and se if there are any opposers to this position. 
+10. Iraj - talked to lawyers. No simple way to manage few line contributions - so a CLA is always required.  License to display in jsdocs and add authors. @Will to send to @Iraj proposal for simplified license. 
+11. Firefox, bug for dash.js  - promote. 
+12. Greg - player does not do prefetching for DMR , not proactive for encrypted, download. He is working on new pull request. Desire among group to have dash.js be excellent at implementing EME. 
+
+
 
 ## Minutes: Jan 20th, 2015
 
