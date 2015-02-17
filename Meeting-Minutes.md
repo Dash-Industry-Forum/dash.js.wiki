@@ -1,5 +1,22 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second **Tuesday** from August 5th 2014 at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+## Minutes: Feb 17th, 2015
+
+Attendees: Will, Dan, Michael, Cablelabs (Greg, Eric), Steve, Galan, Jeroen, Kevin (Adobe), Kirk, 
+
+1. Survey results: 10 questions, 40 results. [http://mediapm.edgesuite.net/will/temp/Reports_Dash.js_Project_Priorities_Survey.pdf](http://mediapm.edgesuite.net/will/temp/Reports_Dash.js_Project_Priorities_Survey.pdf). Each result was reviweed. Decision to bias 1.4 sprint to address highest priority items defined by this survey. 
+2. Subject of whether dash.js framework should accommodate other adaptive formats. In survey 85% said no, but 15% said that those other formats need to be supported somewhewre. Asked the various player providers how they intended to support HLS/Smooth: Video.js  - handle HLS elsewhere already; JWplayer - have framework for HLS, use cases are different enough. Hard to be good everywhere. Many decisions tied to format; Adobe - have own framework already, want a core piece smart about DASH. 
+3. Codebase size - ~250KB, agreed by all as too large. Asked MS how much do we gain by removing format abstration -  only 10% was estimated.  Also suggested to remove all external libraries - dijon, xml2json, long.js. Michael also suggested much of code could be re-written to make it smaller and more compact.  
+2. Plans for next sprint - 1) create issues to mirror survey results 2) assign to 1.4 milestone 3) have bug scrub call (@Dan to organise) 4) have milestone call @Dan to organize. Then publicize issues on list and encourage developers to pick them up. 
+3. @Will asked for a flowchart on current rule logic - @Michale @Dan to provide. 3 types of users identified for switching rules 1) just want to consume default rules 2) would like to make some high level swettings at media Player level (like starting buffer) 3) Would like to replace rule sets entirely. 
+4. Adobe - introduced themselves, been in DASH IF for a while, looking at dash.js for MSE/EME support as part of their PrimeTime opffering. Adobe are focused on their own switching logic, advertising support (server and client side). They have some bug fixes to submit now. @kevin to introduce their developer 
+5. Logo - submit your best designs - [https://github.com/Dash-Industry-Forum/dash.js/issues/408](https://github.com/Dash-Industry-Forum/dash.js/issues/408)
+6. European face-to-face meeting confirmed for May 20th in Berlin. @Will to organize and send out save the date. 
+
+New issues
+1. 
+
+
 ## Minutes: Feb 4th, 2015
 
 Attendees: Will, Dan, Galan, Greg, John, Jeroen, Kirk, Kilroy, 
