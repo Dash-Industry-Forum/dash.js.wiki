@@ -13,8 +13,6 @@ Attendees: Will, Dan, Michael, Cablelabs (Greg, Eric), Steve, Galan, Jeroen, Kev
 5. Logo - submit your best designs - [https://github.com/Dash-Industry-Forum/dash.js/issues/408](https://github.com/Dash-Industry-Forum/dash.js/issues/408)
 6. European face-to-face meeting confirmed for May 20th in Berlin. @Will to organize and send out save the date. 
 
-New issues
-1. 
 
 
 ## Minutes: Feb 4th, 2015
