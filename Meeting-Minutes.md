@@ -12,7 +12,7 @@ Attendees: Dan, Michael, Greg, Galan, John, Kirk, Kilroy, Iraj, Loke
         * Scheduling Simplifications. (If possible and mutually agreeable)
     * EME-DRM
         * Bug Fixes
-        * Design and implementation 
+        * Design and implementation that extends on what we currently support. 
     * Multiperiod 
         * Design and implementation that extends on what we currently support.
         * See if video.js wants to work on custom UI for multiperiod?
