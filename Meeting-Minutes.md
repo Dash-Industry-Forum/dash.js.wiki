@@ -27,7 +27,11 @@ Attendees: Dan, Michael, Greg, Galan, John, Kirk, Kilroy, Iraj, Loke
         * Distribution Solution for Min file and JSDocs.
     * General Bug Fixes.
        
+Label Info:
+Backlog labels have been applied to nice to have items but are not obligated to make 1.4 release. 
+Bug, Enhancement, and Documentation lables will have a Priority Label as well to rank them.  
 
+Please make sure you assign yourself to the issue if you are working on it! 
 
 
 ## Minutes: Feb 17th, 2015
