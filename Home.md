@@ -6,7 +6,7 @@ Menu
 * [Extending the Player](https://github.com/Dash-Industry-Forum/dash.js/wiki/Extending-the-Player)
 * [JSLint Compliance](https://github.com/Dash-Industry-Forum/dash.js/wiki/JSLint-Compliance)
 * [Grunt tasks](https://github.com/Dash-Industry-Forum/dash.js/wiki/Grunt-tasks)
-* [Milestone 1.0 Scope](https://github.com/Dash-Industry-Forum/dash.js/wiki/Milestone-1.0-Scope)
+* [Milestone Scope](https://github.com/Dash-Industry-Forum/dash.js/wiki/Milestone-Scope)
 * [How to Contribute](https://github.com/Dash-Industry-Forum/dash.js/wiki/How-to-Contribute)
 * [Meeting Minutes](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-Minutes)
 * [Derivative Players](https://github.com/Dash-Industry-Forum/dash.js/wiki/Derivative-Players)
