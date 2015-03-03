@@ -1,5 +1,35 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second **Tuesday** from Feb 17th 2015 at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+## Minutes: March 03, 2015
+
+Attendees: Dan, Michael, Greg, Galan, John, Kirk, Kilroy, Iraj, Loke 
+
+1. Milestone 1.4 Planning
+    * Performance
+        * Optimize Starting bit rate selection
+        * Startup and Post seek buffer profiles, fast start vs stable. settable properties.
+        * Live edge detection 
+        * Scheduling Simplifications. (If possible and mutually agreeable)
+    * EME-DRM
+        * Bug Fixes
+        * Design and implementation 
+    * Multiperiod 
+        * Design and implementation that extends on what we currently support.
+        * See if video.js wants to work on custom UI for multiperiod?
+    * API & Documentation
+        * MediaPlayer and Child Object Public API (ie video model etc.)
+        * Events
+        * Metrics API
+        * Value Object Properties.
+        * Header License Consistency and Wiki Docs.
+    * Project Structure
+        * Node compliance (package.json at root.)   
+        * Distribution Solution for Min file and JSDocs.
+    * General Bug Fixes.
+       
+
+
+
 ## Minutes: Feb 17th, 2015
 
 Attendees: Will, Dan, Michael, Cablelabs (Greg, Eric), Steve, Galan, Jeroen, Kevin (Adobe), Kirk, 
