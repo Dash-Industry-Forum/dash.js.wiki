@@ -4,7 +4,7 @@ This page contains the agenda for our next meeting and the minutes for our previ
 
 Attendees: Dan, Michael, Greg, Galan, John, Kirk, Kilroy, Iraj, Loke 
 
-1. Milestone 1.4 Planning
+1. [Milestone 1.4 ](https://github.com/Dash-Industry-Forum/dash.js/milestones/1.4%20Release) Planning:
     * Performance
         * Optimize Starting bit rate selection
         * Startup and Post seek buffer profiles, fast start vs stable. settable properties.
