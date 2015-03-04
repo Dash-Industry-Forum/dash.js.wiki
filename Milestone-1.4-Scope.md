@@ -28,6 +28,9 @@
     * General Bug Fixes.
        
 [Bugs](https://github.com/Dash-Industry-Forum/dash.js/issues?q=is%3Aopen+milestone%3A%221.4+Release%22+label%3Abug)
+
 [Enhancements](https://github.com/Dash-Industry-Forum/dash.js/issues?q=is%3Aopen+milestone%3A%221.4+Release%22+label%3AEnhancement)
+
 [Documentation](https://github.com/Dash-Industry-Forum/dash.js/issues?q=is%3Aopen+milestone%3A%221.4+Release%22+label%3ADocumentation)
+
 [Backlog](https://github.com/Dash-Industry-Forum/dash.js/issues?q=is%3Aopen+milestone%3A%221.4+Release%22+sort%3Aupdated-desc+label%3A%220+-+Backlog%22)
