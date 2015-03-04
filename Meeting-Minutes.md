@@ -6,24 +6,24 @@ Attendees: Dan, Michael, Greg, Galan, John, Kirk, Kilroy, Iraj, Loke
 
 1. [Milestone 1.4 ](https://github.com/Dash-Industry-Forum/dash.js/milestones/1.4%20Release) Planning:
     * Performance
-        * Optimize Starting bit rate selection
-        * Startup and Post seek buffer profiles, fast start vs stable. settable properties.
-        * Live edge detection 
-        * Scheduling Simplifications. (If possible and mutually agreeable)
+        * Optimize starting bit rate selection.
+        * Startup and post seek buffer, fast start vs stable. settable properties.
+        * Live edge detection optimizations? 
+        * Scheduling Simplifications? (If possible and mutually agreeable)
     * EME-DRM
-        * Bug Fixes
+        * Bug Fixes.
         * Design and implementation that extends on what we currently support. 
     * Multiperiod 
         * Design and implementation that extends on what we currently support.
         * See if video.js wants to work on custom UI for multiperiod?
     * API & Documentation
-        * MediaPlayer and Child Object Public API (ie video model etc.)
-        * Events
-        * Metrics API
+        * MediaPlayer and Child Object Public API (ie video model etc.).
+        * Events.
+        * Metrics API.
         * Value Object Properties.
         * Header License Consistency and Wiki Docs.
     * Project Structure
-        * Node compliance (package.json at root.)   
+        * Node compliance (package.json at root).   
         * Distribution Solution for Min file and JSDocs.
     * General Bug Fixes.
        
@@ -31,7 +31,7 @@ Attendees: Dan, Michael, Greg, Galan, John, Kirk, Kilroy, Iraj, Loke
 * Backlog labels have been applied to "nice to have items" but are not obligated to make 1.4 release.   
 * Bug, Enhancement, and Documentation labels will have a Priority Label as well to rank them.  
 
-**Please make sure you assign yourself to the issue if you are working on it!**
+**Please make sure to assign yourself to the issue if you are working on it!**
 
 
 ## Minutes: Feb 17th, 2015
