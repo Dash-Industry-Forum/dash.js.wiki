@@ -1,5 +1,23 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second **Tuesday** from Feb 17th 2015 at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+## Minutes: March 17, 2015 (Happy St. Patricks Day!)
+
+Attendees: Michael, Will, John, Jeroen, Jeff, Greg, Kirk, Dan
+
+1. Michael is working on Multi-Period Design.  Focus on using one video element and reattaching source buffer.
+    * Kirk brought up the React library/Virtual DOM for handling Multi-Period as a possibility and it may offer some other benefits. 
+    * Greg is interested in Multi-Period regarding the topic of DRM and would like to work on it after Michael is completed his tasks. 
+2. Will gave DASH-IF f2f update.
+    * Task to identify what boxes need to be parsed to support inband messages etc. 
+3. John and Jeroen are working on Documentation.  Wiki Docs for getting started.  
+    * Will asked for clarity and separation of docs for Users VS Developers
+4. Dan is working on Startup Optimizations and scheduling logic at startup. 
+5. Greg has cleared all the bugs related to DRM assigned to 1.4 (Great Job!).  Also working on compartmentalize some Key retrieval logic so it can be used as a utility. (Did I get that correct Greg?)
+6. Dan to add AUTHORS.md file to root of project based on the current contributors list.  
+    * (Required) Git Name, (Optional) Real Name, (Optional) Company Name
+
+
+
 ## Minutes: March 03, 2015
 
 Attendees: Dan, Michael, Greg, Galan, John, Kirk, Kilroy, Iraj, Loke 
