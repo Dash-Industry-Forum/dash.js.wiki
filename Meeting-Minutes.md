@@ -12,7 +12,7 @@ Attendees: Michael, Will, John, Jeroen, Jeff, Greg, Kirk, Dan
 3. John and Jeroen are working on Documentation.  Wiki Docs for getting started.  
     * Will asked for clarity and separation of docs for Users VS Developers
 4. Dan is working on Startup Optimizations and scheduling logic at startup. 
-5. Greg has cleared all the bugs related to DRM assigned to 1.4 (Great Job!).  Also working on compartmentalize some Key retrieval logic so it can be used as a utility. (Did I get that correct Greg?)
+5. Greg has cleared all the bugs related to DRM assigned to 1.4 (Great Job!).  Also working on compartmentalize some Key retrieval logic so it can be used as a utility (Did I get that correct Greg).
 6. Dan to add AUTHORS.md file to root of project based on the current contributors list.  
     * (Required) Git Name, (Optional) Real Name, (Optional) Company Name
 
