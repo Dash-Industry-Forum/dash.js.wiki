@@ -1,5 +1,22 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second **Tuesday** from Feb 17th 2015 at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+
+## Minutes: March 31, 2015 
+
+Attendees: Will, David, Dan, Jeff, Rashmi (Adobe), Gaylin, Kirk, Iraj, Kilroy, 
+
+1. Dan - worked with Michael, initial bitrate APIs, starts at representation closest to 1000kbps, new DOM storage for caching of info in client. Now holds last known good bitrate played. Max bitrate capping API - can apply dynamically, will probably add in bitrate cap too. 
+2. Dan - new feature will be segment abandonment. Will present a design to group. Perhaps add as new ABR switching rule. Kirk suggests two rules - one to abandon, another to schedule. Lots of dicussions here. Suggested that Dan release design and then we can talk over that in detail. 
+3. Kirk - <baseURL> switching support not in place yet. Do you switch to a lower bitrate on the same source, or switch sources? . 
+4. Mikhail, has produced multi-period refactor. Dan will review. Others please review too. 
+3. Daniel Silhavy - Added Xlink support for “actuate=onLoad” in Periods, AdaptationSets and Eventstreams
+Added a sample site including test vectors for multiple scenarios (http://se-mashup.fokus.fraunhofer.de:8080/tests/dsi/feature-xlink/samples/ad-insertion/xlink.html). Issues:  a) The Xlink response e.g http://se-mashup.fokus.fraunhofer.de:8080/xlink/period_sommerevent_lakecomo contains a surrounding <response> Tag. This is because multiple Period elements are returned and need to be placed inside a parent element. For the purpose of consistency the <response> Tag is also present for single elements. Is there any specification regarding the surrounding tag for multiple remote elements? Kilroy/Iraj suggest node being replaced is highest level. b) The sample site works in Chrome and IE right now. It looks like Safari has some general problems with the playback of dash content in the current dev branch. Can anyone confirm that? Dan has tested, will reply. c) There is currently no function implemented to check whether the remote element is valid or not. This is still to be done. OK. 
+4. European face-to-face meeting - Berlin May 20th - 19 people signed up. Limit of 25 so register quickly if you would like to attend. [https://dashjs-f2f-europe-2015.eventbrite.com/](https://dashjs-f2f-europe-2015.eventbrite.com/).
+5. Rashmi - multiperiod, seen performance issues? Currently always tear down. If period-continuity signalled, would not need to. Will asked Rashmi to reivew the multi-period work by Michael and give any feedback now. 
+6. Kilroy - progress on box parsing? Kirk - working on multi-period first. Michael to pick up. CableLabs have locked down SCTE-35 definitions. DASH IF v3 spec should be released soon. 
+7. Dan  - filed a bug for test vectors page. Will - has been fixed for new website. Has a varibale-based launcher which is easier to update. 
+
+
 ## Minutes: March 17, 2015 (Happy St. Patrick's Day!)
 
 Attendees: Michael, Will, John, Jeroen, Jeff, Greg, Kirk, Dan
