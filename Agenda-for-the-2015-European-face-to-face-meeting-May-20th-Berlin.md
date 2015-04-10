@@ -3,6 +3,8 @@ Please edit this page to add the agenda items you would like to be covered. I wi
 1. Review of adaption logic - what is there today, how can it be improved
 2. Documentation - what is needed, who will create it, who will maintain it.
 3. CDN hosting of minified files
+4. Current Xlink implementation, possible improvements and changes.
+5. Multiperiod playback of test vectors with PTO in the first period.
 
 
 Cheers
