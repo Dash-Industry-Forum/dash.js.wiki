@@ -2,7 +2,7 @@ This page contains the agenda for our next meeting and the minutes for our previ
 
 ## Minutes: April 14th, 2015 
 
-Attendees: Michael, Dan, Karishna (First meeting - Adobe), Galan, Jeff, Greg, Kirk
+Attendees: Michael, Dan, Karishma, Galan, Jeff, Greg, Kirk
 
 1. Michael - multi-period refactor work reviewed and merged.  
     * New issue(s) found with dynamic stream. Michael is working this out.
