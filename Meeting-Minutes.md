@@ -1,5 +1,22 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second **Tuesday** from Feb 17th 2015 at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+## Minutes: April 14th, 2015 
+
+Attendees: Michael, Dan, Karishna (First meeting - Adobe), Galan, Jeff, Greg, Kirk
+
+1. Michael - multi-period refactor work reviewed and merged.  
+    * New issue(s) found with dynamic stream. Michael is working this out.
+2. Dan - Segment Abandonment work in progress. Meeting after the bi-weekly call to discuss the design.
+3. Karishna found issue with seeking into new period after multi-period code was merged, stream is not resuming.  Believes the seek offset is incorrect.  She will file an issue with the exact reproduction steps.  Michael will follow up.
+    * Question from Karishna - Can there be different codec types within adaptation set?  What does the spec say about this?
+4. Greg Submitted PR and review request for
+    * DRM Demo page 
+    * EME objects usable outside or player. 
+        * What is the best way to get dijon objects externally?  (Greg asked for input from the group) 
+    * Can we get the demo page showcased?
+        * How to share assets used by the reference player instead of pure duplication?
+5. Are we on schedule with the release - Most feel comfortable but revisit on next call. 
+
 
 ## Minutes: March 31, 2015 
 
