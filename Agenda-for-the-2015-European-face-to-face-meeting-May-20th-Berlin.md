@@ -5,6 +5,7 @@ Please edit this page to add the agenda items you would like to be covered. I wi
 3. CDN hosting of minified files
 4. Current Xlink implementation, possible improvements and changes.
 5. Multiperiod playback of test vectors with PTO in the first period.
+6. Simplifying segment scheduling, pending queues to a just-in-time decision model. 
 
 
 Cheers
