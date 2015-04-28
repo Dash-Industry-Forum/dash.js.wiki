@@ -1,6 +1,21 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second **Tuesday** from Feb 17th 2015 at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+
+## Minutes: April 28th, 2015 
+
+Attendees: Will, Michael, Greg, Dan, Bart, Jeff, Karishma, Kilroy, Kirk, 
+
+1. Michael - fixing issues related to multi-period and livestreaming. 
+3. Greg - host version of player available at https://html5.cablelabs.com/dashjs/samples/dash-if-reference-player/eme.html , major work for testing environment . EME demo player, located with dashif reference player called eme.html. IN industry, EME APIs stablizing between browsers. Debate about http vs https. Chrome up to date. Firefox behind. DRM still tied to browsers. Safari Mac - netflix only. CDMi from MS use by Opera. RDK want to support more than one brand of DRM
+4. Dan - working on segment abandonment rule, trying to measure accurately measure bandwidth across multiple downloads, have idea that may make throughput rule more accurate. Also add logic around whether abandoning and reloading. New API for setting starting buffer. Question on whether push/promise will modify bandwidth estimates. 
+5. Karishma - bug fixes. 
+5. Issue about scheduling  - a way to turn off parallel requests (not possible at the moment). 
+6. Segment parsing - segment parsing needed for event support. 
+7. Release date: live edge calculation to be added. Check Date header for start. Add to scope of work for 1.4. Dan to investigate. 
+8. Greg - how handle multiple adaption sets? Today implementation is naive - takes first video and audio adaption sets that it finds. Greg to create issue to 1) Handle multiple audio and multiple video and 2) Default selection logic for player 3)  API for MediaPLayer to set selection logic around size, bitrate, codec, language etc. 
+
 ## Minutes: April 14th, 2015 
+
 
 Attendees: Michael, Dan, Karishma, Galan, Jeff, Greg, Kirk
 
