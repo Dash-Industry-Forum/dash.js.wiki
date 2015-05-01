@@ -10,6 +10,7 @@ Please edit this page to add the agenda items you would like to be covered. I wi
 8. EBU presentation and discussion around EBU-TT-D support for captioning. 
 9. Live start up logic and finding the edge
 10. Proposal to rewrite dash.js in ES6 for clarity and extensibility (compiling out using babel to ES5 compliant code until all browsers support ES6 robustly)
+11. Should we remove Dijon as a framework and use another? What would you suggest to make dash.js a first class, future proof, JS implementation?
 
 Cheers
 
