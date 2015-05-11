@@ -1,3 +1,5 @@
+<img src="https://cloud.githubusercontent.com/assets/7049474/6138495/99534942-b14f-11e4-9f4e-02cbd157d503.png" width="500">
+
 Menu
 
 * [DASH.js API Docs](http://mediapm.edgesuite.net/dash/public/docs/current/index.html)
