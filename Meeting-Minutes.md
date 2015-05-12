@@ -1,5 +1,22 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second **Tuesday** from Feb 17th 2015 at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+## Minutes: May 12th, 2015 
+Attendees: Dan, Kilroy, John
+
+1. Dan will add  Segment Abandonment PR after meeting
+2. Dan added new live edge detection to dev.
+3. We spoke on the common theme about code complexity as more people are looking at Google’s Shaka player.   
+    * One common theme is that dash.js has more functionality but Shaka player is easier to read and use.  This brings up the point that we may be able to freeze feature dev for a code refactor and still stay ahead on features while solving this ongoing issue. 
+4. Greg - Email Status Update:
+    * I was asked to prepare some test content for the DASH-IF Content Protection task force.  We all agreed that it would be better to have 2 “real” DRMs (not ClearKey) used in the content with Common Encryption.  In order to support this, I have integrated support for CastLabs DRMToday (www.drmtoday.com) license servers into my content creation tools.  We also must integrate support for this new licensing system into dash.js.  DRMToday returns a very different package for the license message that must be passed to the CDM than our existing code can handle.
+    * In order to make the player more extensible in this area, I am moving the license request operations out of the KeySystem classes and into ProtectionExtensions.js  and moving all of our previous license request code to new classes that be switched in/out using the Context.  Along with these, I am creating an additional class that will support making license requests to DRMToday.  I expect that someone who develops a commercial client based on our player will override ProtectionExtensions and our license request code to work with their own license servers (unless of course their server is compatible with any of our existing license request code).  Content that uses the DRMToday license server will be identified by a new field in the ProtectionData specified in sources.json (along with some custom HTTP headers that are required for DRMToday).  Pull request should be coming in the next day or so.
+
+5. Michael - Email Status Update:
+    * Completed fixing multi-period and live streaming issues (still tracking if new ones come up).
+    * Started working on box parsing. Trying composing a complete list of the necessary box types (thanks Will for help). Still waiting for a response from Kilroy about this.
+    * Also I reviewed mp4box lib again, since they added new features like SIDX support. Seems like it now has what we need.
+    * Started implementing an abstraction level for box parsing - SegmentParser class that encapsulates parsing logic to allow painlessly replace any parsing lib.
+
 
 ## Minutes: April 28th, 2015 
 
