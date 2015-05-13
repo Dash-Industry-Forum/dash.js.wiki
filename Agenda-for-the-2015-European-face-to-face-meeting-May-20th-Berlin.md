@@ -12,6 +12,7 @@ Please edit this page to add the agenda items you would like to be covered. I wi
 10. Proposal to rewrite dash.js in ES6 for clarity and extensibility (compiling out using babel to ES5 compliant code until all browsers support ES6 robustly)
 11. Should we remove Dijon as a framework and use another? What would you suggest to make dash.js a first class, future proof, JS implementation?
 12. StreamRoot will demo WebRTC/p2p media delivery integration with dash.js and also discuss changes/enhancements to dash.js to better facilitate p2p integration. 
+13. Testing - what do we have? Do we need more?
 
 Cheers
 
