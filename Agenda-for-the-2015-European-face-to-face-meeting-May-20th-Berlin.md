@@ -10,6 +10,7 @@ Agenda Wednesday May 20th.
 4. StreamRoot will demo WebRTC/p2p media delivery integration with dash.js and also discuss changes/enhancements to dash.js to better facilitate p2p integration. 
 7. Current Xlink implementation, possible improvements and changes.
 8. EME support by Greg
+9. MP4box parsing by Cyril
 8. Complexity - where does it lie - how to reduce? 
 
 **12:30 - 13:30 - Lunch, demos, exhibition**  
