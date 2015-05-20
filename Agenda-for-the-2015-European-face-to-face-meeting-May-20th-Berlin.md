@@ -24,6 +24,7 @@ Agenda Wednesday May 20th.
 8. 16:00 (Webex join from San Francisco by Brightcove/video.js) Proposal to rewrite dash.js in ES6 for clarity and extensibility (compiling out using babel to ES5 compliant code until all browsers support ES6 robustly). Brightcove to present on benefits. 
 9. Should we remove Dijon as a framework and use another? What would you suggest to make dash.js a first class, future proof, JS implementation?
 10. Open sessions from attendees and overflow from prior agenda items. 
+11. Features for current releases, compliance against test vectors - Thomas slides. 
 
 **18:00 - 19:30 - Get together, NETWORKING, DEMOS & EXHIBITION**  
 
