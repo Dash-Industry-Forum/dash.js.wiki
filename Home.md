@@ -1,4 +1,4 @@
-<img src="https://cloud.githubusercontent.com/assets/7049474/6138495/99534942-b14f-11e4-9f4e-02cbd157d503.png" width="500">
+<img src="https://cloud.githubusercontent.com/assets/2762250/7824984/985c3e76-03bc-11e5-807b-1402bde4fe56.png" width="400">
 
 Menu
 
