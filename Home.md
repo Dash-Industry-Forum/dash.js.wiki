@@ -14,7 +14,10 @@ Menu
 * [Derivative Players](https://github.com/Dash-Industry-Forum/dash.js/wiki/Derivative-Players)
 
 ### Demo
-Find the latest working version of the player [here](http://dashif.org/reference/players/javascript/index.html).
+Find the latest tagged release of the player [here](http://dashif.org/reference/players/javascript/index.html).
+
+Find regular nightly builds of the development branch [here](http://vm2.dashif.org/dash.js/samples/)</br>
+The nightly builds are likely to contain the latest bug fixes and improved performance, but may be unstable as they are in mid-development. 
 
 ### What
 dash.js is an initiative to establish a production quality framework for building video and audio players that play back MPEG-DASH content using client-side JavaScript libraries leveraging the [Media Source Extensions](https://dvcs.w3.org/hg/html-media/raw-file/tip/media-source/media-source.html) API set as defined by the W3C. The core objectives of this project are to build an open source Javascript library which
