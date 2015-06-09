@@ -1,5 +1,18 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second **Tuesday** from Feb 17th 2015 at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+## Minutes: June 9th, 2015 
+Attendees: Michael, Dan, Karishma, Greg, Gaylin
+1. Set v1.4 release date for EOD Friday June 12th 2015 (PDT) 
+2. Dan to create official changelist for v1.4
+3. Dan will create a step by step release procedure document.
+    1. https://help.github.com/articles/creating-releases/
+4. Michael has two branches for box parsing isoboxer and mp4box - Please review now so we can prep for 1.5 merge into dev.
+    1. codem-isoboxer version: https://github.com/MSOpenTech/dash.js/tree/box-parsing-codem-isoboxer
+    2. mp4box version https://github.com/MSOpenTech/dash.js/tree/box-parsing-mp4box
+5. Karisma want to test AAC content in chrome. Greg mentioned he has content and will point Her in that direction.
+
+
+
 ## Minutes: May 26th, 2015 
 Attendees: Will, Dan, Michael, Jeff, Gaylin, Greg, John, Kilroy, Iraj, Kirk.  
 
