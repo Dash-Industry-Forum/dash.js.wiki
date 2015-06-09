@@ -2,6 +2,7 @@ This page contains the agenda for our next meeting and the minutes for our previ
 
 ## Minutes: June 9th, 2015 
 Attendees: Michael, Dan, Karishma, Greg, Gaylin
+
 1. Set v1.4 release date for EOD Friday June 12th 2015 (PDT) 
 2. Dan to create official changelist for v1.4
 3. Dan will create a step by step release procedure document.
