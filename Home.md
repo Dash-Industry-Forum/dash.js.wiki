@@ -29,7 +29,7 @@ dash.js is an initiative to establish a production quality framework for buildin
 The initial implementation will build upon this flexibility to produce a player which matches the [DASH264](http://dashif.org/guidelines/DASH264-base-v09.pdf) recommendation of the DASH-IF, namely:
 * Uses H.264 for video and HE-AAC for audio
 * Base Media File Format segments
-* urn:mpeg:dash:profile:isoff-on-demand:2011 and urn:mpeg:dash:profile:isoff-live2011 profile support
+* `urn:mpeg:dash:profile:isoff-on-demand:2011` and `urn:mpeg:dash:profile:isoff-live2011` profile support
 * time-aligned, closed-GOP segments whose duration does not vary more than 25% from the mean
 * SMPTE-TT captioning
 * CENC DRM support
