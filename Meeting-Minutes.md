@@ -1,5 +1,26 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second **Tuesday** from Feb 17th 2015 at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+
+## Minutes: June 23rd, 2015 
+Attendees: Will, Michael, Jeff, JWplayer (Donato/John), Gaylin,  
+
+1. V1.4 was released on schedule on June 12th. The release data can be found here: https://github.com/Dash-Industry-Forum/dash.js/releases/tag/v1.4. Thanks to Dan for managing release process. 
+2. Sprint planning for 1.5 took place. 
+    * BaseURL (Dan / David ) - how many retries? First failure, switch. API for number of retries to make? David replied. Donato/Joh  to comment. 
+    * Box Parser - (Michael)  - most work done.Implementing unified parser via abstraction layer. Events are parsed. Manifest refresh event. Public listeners should be enabled. 
+    * Multiple Adaptation Support API  - multi-audio. API to start with particular. 
+    * Multiple Audio Track (Michael / Dan)
+    * Multiple Lang Support (Dan)
+    * TrickPlay/modes  (Karishma / Dan) - additional track with iframes. Fast-forward scrubbing. 
+    * Multiperiod DRM/EME Protection (Greg) - My main work item is to be able to create multi-period, encrypted content.  I have done this and have found several problems with the DRM system in the player.  However, I am now stuck because the player will not transition to playing the next period.  I’ll need some help from Michael and Dan, but I haven’t had time to work on this.  Hopefully, later this week. @Michael to help. 
+    * xlink onrequest (Daniel) - 
+    * Safari Support (Dan) - Michael/Karishma - 3 issues found - 2 for Safari, one for dash.js.
+    * Firefox - not production ready. All live streams currently fail. File issue Firefox. 
+
+3. Update on https of minified - still being processed. 
+4. Jeff - where is 1.4 release notes. 
+5. Donato - github issues, using dijon, global scope, talking to Sebastion from Babel. ES6 => ES2015. Rather than making it a common.js or amd, . Donato will reply to thread about ES6. 
+
 ## Minutes: June 9th, 2015 
 Attendees: Michael, Dan, Karishma, Greg, Gaylin
 
