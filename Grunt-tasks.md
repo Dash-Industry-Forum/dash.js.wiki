@@ -1,7 +1,7 @@
 grunt is a task runner for node.js. 
 # Install steps
 1. Ensure that you have nodejs installed from http://nodejs.org/ 
-1. Install grunt using > `npm install –g grunt-cli`
+1. Install grunt using > `npm install grunt-cli -g`
 1. Ensure that you are in the build directory of the project.
 1. Install the dependencies listed in package.json using > `npm install`
 1. Run all tasks using > `grunt`
