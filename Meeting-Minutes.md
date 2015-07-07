@@ -4,7 +4,7 @@ This page contains the agenda for our next meeting and the minutes for our previ
 Attendees: Will, Michael, Dan, Kevin, Karishma, Greg, Gaylan, Jeff, Kilroy,
 
 1. Live stream with SegmentTimeline stops playing  - safest edge detection is to use latest listed and ignore all time sync. Dan will investigate and create issues so we can track. 
-2. Use segment duration to extend timeline forward and request next segment. Fetch mpd for seek. @Michael can look at extending after multi-track switching work is done. Torbjkon's live stream does embed manifest update events and can be used as a test case. @Will asked if this mode needs to be signalled @Will will look in to that.
+2. Use segment duration to extend timeline forward and request next segment. Fetch mpd for seek. @Michael can look at extending after multi-track switching work is done. Torbjorn's live stream does embed manifest update events and can be used as a test case. @Will asked if this mode needs to be signalled @Will will look in to that. *Comment by Torbjörn: The live simulator does not embed manifest update events at present, but relies solely on client pulling.*
 3. Dan - time server request happening on on non-dynamic streams where it is not needed.
 3. Buffer pruning on Chrome  - will reopen old issue #240
 4. Greg confirmed that current EME implementation does not use user agent string. 
