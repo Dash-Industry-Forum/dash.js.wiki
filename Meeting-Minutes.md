@@ -1,5 +1,23 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second **Tuesday** from Feb 17th 2015 at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+## Minutes: July 21, 2015 
+Attendees: Dan, Kevin, Greg, Jeff, Michael(email)
+
+1. Michael continue working on multiple audio/video adaptation support. Progress is approximately 70%-75%.
+2, Michael implemented functionality to track the data appended to the SourceBuffer (exact segment duration, position etc.)
+3. Michael also partially renamed  "track" into "representation" to avoid confusing with audio and video track naming convention.
+4. Michael is Working on buffer handling during the switch.
+5. Greg - Big changes to DRM teardown playing multiple streams without reload of page. 
+6. Greg - Updates to EME index.html to make it more clear which content is playing
+7. Greg - Move protection controller over to use eventBus.
+8. Greg - JSDoc for all protection system dependent on newer version so update to package.json.
+9.  Dan - Fixed bugs reported in last meeting and pushed to dev.
+10. Dan - Fully implemented multiple text tracks for external captions.    
+11. Dan - Partial support for fragmented text but dependent on Michael’s work to change the current adaptation.  
+12. Dan - will rebase and work on top of Michael's work to finish the implementation. 
+13. Dan - Going to start looking at EBU-TT.
+14. Kevin - has working buffer occupancy rule in player outside of dash.js.  Rejected fragments in current scheduling causes undesired jumps in buffer level when a fragment is rejected. Making it difficult to create heuristics in dash.js based on buffer occupancy vs throughput.
+
 ## Minutes: July 7, 2015 
 Attendees: Will, Michael, Dan, Kevin, Karishma, Greg, Gaylan, Jeff, Kilroy,
 
