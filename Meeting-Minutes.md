@@ -1,5 +1,27 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second **Tuesday** from Feb 17th 2015 at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+## Minutes: August 4th, 2015 
+Attendees: Karishma, Will, Jeff, Greg, Dan, Kevin, Dave, Michael(email)
+
+1. Greg submitted a fix for bug regarding license server, moved code in protection ext for loading license.  
+2. Greg found Chrome bug with video only media (no audio) causes an issue with DRM.  
+   * This bug is impeding work for persistent key sessions.
+3. Karishma is working an getting dahs.js working well on Android chrome 43 and firefox
+4. Karishma is working on Trick mode and may need some changes to Michael's Multi Adaptation work.
+5. Dan has implemented Multi Text Support over Michael's work and will merge with dev this week.
+6. Dan wants to know how to mark a specific adaptation for Text as the default Lang.... Already using Role attribute as method to set caption KIND.... subtitles, captions etc....
+7. Dan will create a simple sample on how to read available tracks and create a UI..  Need to add UI to ref player index.html as well. 
+8. Dan has branched dev and did a refactor of the scheduling and buffer logic to simplify.  (Parallel request are not implemented in this new refactor) Will create a new flow chart to show this work and share.
+9. Dan will start to look at EBU-TT 
+10. Dave Submitted some changes for Firefox and safari issues. 
+11. Dave Looking at BaseURL support but most likely will not be able to commit to 1.5 
+12. Will Noted that HTTPS support is "almost" complete.  He is resolving the HTTPS time.akamai cert issue and the Min files cert. 
+13. Michael completed the work on multiple audio/video adaptation support. Sent PR. Already addressed some comments and add the others to todo list (will be addressed as soon as Michael is back).
+14. Michael addressed a couple issues related to Safari and live streams.
+15. Michael, together with Karishma, investigated Android + Chrome 43 live playback issue. 
+16. Release Tentative for mid-late August.  Review the release on the next call.
+
+
 ## Minutes: July 21, 2015 
 Attendees: Dan, Kevin, Greg, Jeff, Michael(email)
 
