@@ -1,5 +1,20 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second **Tuesday** from Feb 17th 2015 at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+USA Toll Free 1-888-421-0060
+USA / International 1-617-444-4901
+Germany +49 89 940 06131
+France +33 1 566 96931
+UK +44 1784 22 5406
+Spain +34 91 79 33 221
+Japan +81 3 4589 6521
+Singapore +65 6593 8798
+Italy +39 02 00621421
+Australia +61 2 90089621
+Switzerland +41 43 21091 21
+Korea +82 2 2193 7221
+India Local +91 80 66251711
+India Toll Free 18004191191
+
 ## Minutes: August 18th, 2015 
 Attendees: Will, Dan, Kevin, Michael, Torbjorn, Ben (on24), David, Greg, JWPlayer, 
 
