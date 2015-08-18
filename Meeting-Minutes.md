@@ -1,5 +1,29 @@
 This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second **Tuesday** from Feb 17th 2015 at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
 
+## Minutes: August 18th, 2015 
+Attendees: Will, Dan, Kevin, Michael, Torbjorn, Ben (on24), David, Greg, JWPlayer, 
+
+1. Dan - multiple text tracks, bug with IE11, bug is being addressed but we need to support IE11 in the interim. Older method adds residual tracks. Add support specific for IE then remove when bug is addressed. Another push today, made sameTimeRule not stop playback if text segment is working. 
+2. Torbjorn - EBU-TT-D - Solene has done work, demo'd in Berlin, does rendering, but Torbjorn is reworking to move in to textcues and use existing xml parser (updated to maintain order of nodes). MPD parsing was stalling at ironing, integrated with Dan's multitrack support. Some issues rendering with Chrome, shows empty subtitle element with narrow black line. Getting mature, supporting resizing, works in full-screen. Ready for PR. Add API to add DIV for captions. Add sample for VOD and LIVE. 
+3. David - source buffer PR, avoid Safari. Trying to get multi-browser support. BASEURL perhaps in the future. Firefox 42 is nightly, everything works, 3 months away, whitelist removed, Safari does not support avc3 content, (filed  bugs against). Michael to ask inside Microsoft about IE11 future vs Edge. 
+2. Michael - fix some issues. Sample for playback, otherwise ready.
+4. JWplayer - framework for bundling - need to see Dijon replaced by  -> ES6 or common.js. 
+5. 1.5 go/no-go
+    Box Parser – support for mp4 box parsing and event extraction -  sidx, emsg, moov, trun, traf, tfdt – used ISOBOXER
+    Multiple Adaptation Support API 
+    Multiple Audio Track 
+    Multiple Lang Support
+    Multiple text track
+    EBU-TT support - help on injection of DIV from outside. Start thread. 
+    BaseURL support – most likely at highest level first (not adaption or representation). In next sprint. 
+    TrickPlay/modes  - additional track with iframes. Fast-forward scrubbing only - Kirshna, 
+    Multiperiod DRM/EME Protection – improvements - greg - EME clean-ups in sprint. Android support - Chrome on Android. Chromecast. 
+    xlink onRequest - Daniel Fraunhofer.
+Lastcall by August 25th, RC candiate out for testing, release on 1st Sept. 
+6. 1.6 needs to be a refactor - target release would be Mid Dec. 
+7. Reference player - adding UI for text tracks. Difficult for Dan angular.js, select audio tracks. Dan/Michael. I'll look at it. Akamai will contribute simple UI scrub-bar to support live streams and DVR. 
+
+
 ## Minutes: August 4th, 2015 
 Attendees: Karishma, Will, Jeff, Greg, Dan, Kevin, Dave, Michael(email)
 
