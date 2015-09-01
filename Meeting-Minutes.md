@@ -31,7 +31,8 @@ Attendees: Michael, Tobbe, Greg, Ben, Donato, Dan
 8. Ben - How to use Emsg in Dash.js.  He will work on this and report back in two weeks.
 9. Open talk about the refactor 
   * Once 1.5 is bagged and tagged Dan will push up the refactored buffer/schedule changes and we can start from there.  
-  * We need to decide on framework and code style.  We need to decide if we should remove the abstraction layer between streaming and dash folders.
+  * We need to decide on framework and code style. 
+  * We need to decide if we should remove the abstraction layer between streaming and dash folders.
   * Donato and Ben have experience with:
     * http://browserify.org/
     * http://requirejs.org/
