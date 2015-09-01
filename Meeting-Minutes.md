@@ -15,6 +15,35 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes: September 1st, 2015 
+Attendees: Michael, Tobbe, Greg, Ben, Donato, Dan  
+
+1. Michael - Multiple Adaptation support improvements based on feedback and some critical bug fixes.   
+2. Dan - Added control bar to project and is working issues reported. Text Tracks working in IE… finally.
+3. Dan will create a RC at today after we have merged PR 633, 732, 740.
+4. Tobbe - Will test IE HTML Rendering and would like to add the HTML div to the Ref player.   
+5. Tobbe - Discussion on Min file - Conclusion: No min file checked in to dev branch ever. Must build to use samples.  
+  * I mentioned to change samples to use absolute path of nightly build min file - not sure if this was OK. 
+6. Tobbe - Minor/point releases should be considered going forward.
+7. Greg - Feel good about DRM changes and is ready for 1.5 RC.
+  * Disagrees with PR 728  for UTF8, closing .  Decided we are not going to pull this PR into 1.5 at this time. 
+  * There is a complex issue for Azure media DRM PlayReady that will not be fixed for 1.5 
+8. Ben - How to use Emsg in Dash.js.  He will work on this and report back in two weeks.
+9. Open talk about the refactor 
+  * Once 1.5 is bagged and tagged Dan will push up the refactored buffer/schedule changes and we can start from there.  
+  * We need to decide on framework and code style.  We need to decide if we should remove the abstraction layer between streaming and dash folders.
+  * Donato and Ben have experience with:
+    * http://browserify.org/
+    * http://requirejs.org/
+    * http://webpack.github.io/
+    * http://bower.io/
+
+
+
+
+
+
+
 ## Minutes: August 18th, 2015 
 Attendees: Will, Dan, Kevin, Michael, Torbjorn, Ben (on24), David, Greg, JWPlayer, 
 
