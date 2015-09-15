@@ -15,6 +15,23 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+
+## Minutes: September 15th, 2015 
+Attendees: Michael, Will, Jeff, Torbjorn, Ben, Donato, Greg. 
+
+1. Michael - fixing issue to live streaming, 
+2. Torbjorn - minor things with reference player, clearing subtitles, Content menu, multi-period, seeking across the boundary. 
+3. Request for multi-track test content on live simulator. Ideally would have at least two adaption sets for video, audio and captions. JW players have a multiple audio for Elephants dream that we could use. @Will to put out a call on thread asking for content that can be used publicly. 
+4. Ben - took look at bower, found instructions. Using Wowza -  wants suggestions for how to inject emsg events in to a live stream.  Greg playing around with emsg, used binary editor and built his own boxes ;) . Also suggested on posting to GPAC forums to ask about mp4box.  Second question - how figure live latency. Will suggested looking at Torbjorn's live simulator which shows UTC time in video window. 
+5. Will to post sample of live streams for bug filed about delay being excessive.  
+6. Greg - some issues azure/playready boxes due to open questions in EME spec. Once we undertstand correct implementation from spec we can get it in. 
+7. Can now have https://cdn.dashjs.org/ with valid cert. Open issue around whether time check to time.akamai.com is handled. Decision that time source protocl should match manifest protocol (not page). @Greg will check code. 
+8. Sugegsiton to standup our demosunder  https to flag issues earlier around protocls. 
+2. Save the date Dec 9th for face-to-face. 
+10. Torbjorn - change versioning of reference player. How do we get string to say /dev/ ?. @Dan on next call. Should play latest commit date - branch/ commit-date. Also decided to remove Remove build files from /dev/ branch but this has not been done??. Release script would do builds. 
+11. Plan sprint 1.6 - Will@ to put out meeting for tuessday 22nd 10Am pacific. 
+
+
 ## Minutes: September 1st, 2015 
 Attendees: Michael, Tobbe, Greg, Ben, Donato, Dan  
 
