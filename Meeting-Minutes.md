@@ -17,6 +17,53 @@ India Toll Free 18004191191
 
 
 ## Minutes: September 15th, 2015 
+Attendees: Michael, Will, Dave, Nicolas, Jeff, Nathan, Christian, Waqar, Iraj, Dan, Torbjorn, Greg, Ben,
+
+1. Sprint planning meeting. 
+2. 1.5.1 release  - short term features, 
+3. 1.6  - scheduling and buffering optimization, development in separate branch, merge to /dev on Oct 15th.
+4. Releases after 2016, bi-monthly.
+5. Torbjorn - 1.5.2 bugs. 
+6. 1.5.1 - 
+Nicolas - retry logic , baseURL, 
+Waqar - 
+Dan - https: manifest protocol issue matching #777
+Torbjorn - releated to texttrack subtitles, issue numbers. #787
+Will - #787. AppendChildTextNode.
+greg - nothing
+Waqar - PR#773 1.5.1 precision for 1.6. Time comparison, floating point error. Different means of addressing, instead need uniform approach. 
+Oct 6th, Oct 13th release. Wiki page for how to release dash.js -> Dan. 
+1.6 Oct 15th. 4 hrs, webex. 3 areas
+Optimization scheduling and buffering - 
+How to handle depdencies, what framework, modulariazation, How to work with bower,npm. What is right solution and why? 
+Christina - DigitalPrimates - extensibility, modularitay, include in other frameworks, 
+1. Exstensibility of features  - even with DI framework, reaching out to other objects, event dispatching, 
+2. Included in projects - JWPlayer, videoJS, AMP - 
+Ben  - Bower is offer dash.js from terminal, 3rd party library,  npm. 
+Common.js/browserfiy/ES6/Dijion - dependency management rather than injection. 
+Test ability - unit text level testing. Start with Dash level, defining a bunch of micro-libraries. Dependenices should be passed in. 
+Dijion - particular DI framework. Do we need a DI framework? Infrastructure, pass in what I need. Move to 
+Adscript/Typescript - moves code base to another language. Remove DI if we architect correctly. 
+Project - not an application, it's a component. 
+Volunteers:
+Christian/Nathan - 
+Dan
+Ben
+VideoJs/JWplayer/AMP - 
+Michael - join. Early time. 
+
+
+
+Streaming folder, DASH layer, Smooth/HLS,  - remove complexities. 
+
+
+
+
+
+
+
+
+## Minutes: September 15th, 2015 
 Attendees: Michael, Will, Jeff, Torbjorn, Ben, Donato, Greg. 
 
 1. Michael - fixing issue to live streaming, 
