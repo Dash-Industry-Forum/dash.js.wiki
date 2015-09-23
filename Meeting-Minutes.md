@@ -36,6 +36,7 @@ Attendees: Michael, Will, Dave, Nicolas, Jeff, Nathan, Christian, Waqar, Iraj, D
     10. Removal of abstraction layer for DASH and making player focused on playing DASH rather than providing a generic segmented streaming project. 
     11. Retry logic around <baseURL>
     12. Refactor the Dash event handling process (EventController).
+    13. Improved adaption logic
 13. On OCt 15th we plan a 4hr architectural meeting to dicuss 1.6. Will include Christian, Nathan, Michael, Dan, Ben, representatives from VideoJS and JWPlayer, as well as anyone else from the project who is interested. Will to organize. 
 
 
