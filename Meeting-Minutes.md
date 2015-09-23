@@ -27,42 +27,16 @@ Attendees: Michael, Will, Dave, Nicolas, Jeff, Nathan, Christian, Waqar, Iraj, D
     6. Torbjorn - fix for text track subtitles, #787
     7. Torbjorn - look at #787 and add filter for innerHTML use
     7. Dan - https protocol matching issues #777
+    7. Waqar - PR#773 1.5.1 Time comparison, floating point error. Different means of addressing, 
 6. 1.6.0 - will include
-Nicolas - retry logic , baseURL, 
-Waqar - 
-Dan - https: manifest protocol issue matching #777
-Will - #787. AppendChildTextNode.
-greg - nothing
-Waqar - PR#773 1.5.1 precision for 1.6. Time comparison, floating point error. Different means of addressing, instead need uniform approach. 
-
-1.6 Oct 15th. 4 hrs, webex. 3 areas
-Optimization scheduling and buffering - 
-How to handle depdencies, what framework, modulariazation, How to work with bower,npm. What is right solution and why? 
-Christina - DigitalPrimates - extensibility, modularitay, include in other frameworks, 
-1. Exstensibility of features  - even with DI framework, reaching out to other objects, event dispatching, 
-2. Included in projects - JWPlayer, videoJS, AMP - 
-Ben  - Bower is offer dash.js from terminal, 3rd party library,  npm. 
-Common.js/browserfiy/ES6/Dijion - dependency management rather than injection. 
-Test ability - unit text level testing. Start with Dash level, defining a bunch of micro-libraries. Dependenices should be passed in. 
-Dijion - particular DI framework. Do we need a DI framework? Infrastructure, pass in what I need. Move to 
-Adscript/Typescript - moves code base to another language. Remove DI if we architect correctly. 
-Project - not an application, it's a component. 
-Volunteers:
-Christian/Nathan - 
-Dan
-Ben
-VideoJs/JWplayer/AMP - 
-Michael - join. Early time. 
-
-
-
-Streaming folder, DASH layer, Smooth/HLS,  - remove complexities. 
-
-
-
-
-
-
+    7. Scheduling & Buffering Optimization - a simplification and rewrite of all the scheduling logic
+    8. A refactor looking at modularization - common.js, ES6, which direction to go in. Refactor should allow unit text level testing by defining a bunch of micro-libraries. 
+    10. Dependency management - do we need it? Can it be removed? Dependenices should be passed in to functions, instead of having functions reach out. 
+    9. Support for bower and npm
+    10. Removal of abstraction layer for DASH and making player focused on playing DASH rather than providing a generic segmented streaming project. 
+    11. Retry logic around <baseURL>
+    12. Refactor the Dash event handling process (EventController).
+13. On OCt 15th we plan a 4hr architectural meeting to dicuss 1.6. Will include Christian, Nathan, Michael, Dan, Ben, representatives from VideoJS and JWPlayer, as well as anyone else from the project who is interested. Will to organize. 
 
 
 ## Minutes: September 15th, 2015 
