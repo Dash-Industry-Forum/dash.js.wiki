@@ -19,20 +19,22 @@ India Toll Free 18004191191
 ## Minutes: September 15th, 2015 
 Attendees: Michael, Will, Dave, Nicolas, Jeff, Nathan, Christian, Waqar, Iraj, Dan, Torbjorn, Greg, Ben,
 
-1. Sprint planning meeting. 
-2. 1.5.1 release  - short term features, 
-3. 1.6  - scheduling and buffering optimization, development in separate branch, merge to /dev on Oct 15th.
-4. Releases after 2016, bi-monthly.
-5. Torbjorn - 1.5.2 bugs. 
-6. 1.5.1 - 
+1. Sprint planning meeting. At a high level we are planning two releases before the end of year
+2. 1.5.1 release  - short term features and bugs fixes that cannot wait until Dec 20th to be released. Code freeze on OCt 6th and release on Oct 13th
+3. 1.6  - a larger release scheduling and buffering optimization, development in separate branch, merge to /dev on Oct 15th, release on Dec 15th. 
+4. Suggestion that in 2016, switch to a fixed cadence of a bi-monthly release. 
+5. 1.5.1 - will include
+    6. Torbjorn - fix for text track subtitles, #787
+    7. Torbjorn - look at #787 and add filter for innerHTML use
+    7. Dan - https protocol matching issues #777
+6. 1.6.0 - will include
 Nicolas - retry logic , baseURL, 
 Waqar - 
 Dan - https: manifest protocol issue matching #777
-Torbjorn - releated to texttrack subtitles, issue numbers. #787
 Will - #787. AppendChildTextNode.
 greg - nothing
 Waqar - PR#773 1.5.1 precision for 1.6. Time comparison, floating point error. Different means of addressing, instead need uniform approach. 
-Oct 6th, Oct 13th release. Wiki page for how to release dash.js -> Dan. 
+
 1.6 Oct 15th. 4 hrs, webex. 3 areas
 Optimization scheduling and buffering - 
 How to handle depdencies, what framework, modulariazation, How to work with bower,npm. What is right solution and why? 
