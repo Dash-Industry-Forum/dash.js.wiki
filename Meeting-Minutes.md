@@ -15,6 +15,23 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes: September 15th, 2015 
+Attendees: Will, Bart, Dan, JWplayer, Ben, Tobjorn, Kilroy, 
+
+1. Michael - status: Bugfixing and some feature additions:
+    2. fixed issues with displaying control bar in full screen mode in IE11/Edge;
+    3. fixed DVR window calculations
+    4. fixed playback startup when #s=x is used to set initial playback time.
+    5. Added API to display subtitles over the other html elements.
+    6. Added dash.js version and manifest fetch time to logging.
+    7. Added a default period id value to avoid using null.
+2. Dan - not completed 1.5.1 items, worked on 1.5.1 code to optimized refactor branch (scheduling and buffer controller, make synchronous, simpler workflow), needs help with some issues, by 6th have 1.5.1 PRs in,  and then merge to /dev on oct 15th. 
+3. Torbjorn - remove this innerHTML, unsafe contructor, PR was included. Filtered out unallowed characters, replaced innerHTML with Text Rendering, for subtitles and control bar. Also made some fixes to caption rendering, turning on for IE11/Edge, improved scaling. #804 - turn off captions, not cleaned properly. 
+4. Ben - documentation - @Will to contact. Bower registration, 
+3. Reminder  - face-to-face Dec 9th - Bay Area. 
+4. 1.5.1 Milestone - assign. Assigned. 
+5. Azure live streams - stop playback after 15s. Push fix for 1.5.1. Start-up time from live simulator - 5s - too long. 
+
 
 ## Minutes: September 15th, 2015 
 Attendees: Michael, Will, Dave, Nicolas, Jeff, Nathan, Christian, Waqar, Iraj, Dan, Torbjorn, Greg, Ben,
