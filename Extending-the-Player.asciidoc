@@ -5,6 +5,8 @@ After identifying which decision you would like to change you should first imple
 For example, here's how you might override the decision 'shouldBufferMore' (which decides whether or not more data should be loaded into the buffer).
 [source,javascript]
 ----
+var MyPackage = MyPackage || {};
+MyPackage.classes = {};
 MyPackage.classes.SuperBufferDecisions = function () {
      return {
           shouldBufferMore: function (bufferLength) {
@@ -14,7 +16,7 @@ MyPackage.classes.SuperBufferDecisions = function () {
      };
 }
 
-MyPackage.classes.SuperBufferDecisions.prototype = new MediaPlayer.dependencies.BufferExtensions();
+MyPackage.classes.SuperBufferDecisions.prototype = new MediaPlayer.dependencies.SourceBufferExtensions();
 MyPackage.classes.SuperBufferDecisions.prototype.constructor = MyPackage.classes.SuperBufferDecisions;
 ----
 
