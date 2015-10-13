@@ -2,7 +2,7 @@
 ##### **Pre-release: (Post Code Freeze Date)**
 * Create a new release candidate for all changes pulled into development (even if they are minor).  
 * The release candidate should be a branch named RC_vX.X.X not a tag.  
-* Create Release Notes and share on mailing list for feedback.  Better to do this early so get accurate info. 
+* Create Release Notes and share on mailing list for feedback.
 
 ##### **Release** 
 * Merge Development into master.  Developement should be the same exact state as the Latest RC Branch. 
