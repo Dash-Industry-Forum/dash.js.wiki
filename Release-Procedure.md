@@ -21,6 +21,7 @@
 
 ##### Email Template 
 
+<pre>
 Hello All, 
 
 We are pleased to announce that a new version of Dash.js has been released!  
@@ -51,3 +52,5 @@ http://dashif.org/reference/players/javascript/v<VERSION HERE>/samples/dash-if-r
 
 Release Notes <VERSION HERE>
 <ADD NOTES HERE>  
+
+</pre>
