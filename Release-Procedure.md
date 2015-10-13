@@ -5,7 +5,7 @@
 * Create Release Notes and share on mailing list for feedback.
 
 ##### **Release** 
-* Merge Development into master.  Developement should be the same exact state as the Latest RC Branch. 
+* Merge Development into master.  Development should be the same exact state as the Latest RC Branch. 
 * Once Master is merged pull it locally and build DIST files. 
 * Push DIST Files to master. 
 * Use GIT Release UI to draft a release. 
@@ -15,7 +15,7 @@
 * Ask Will Law to pull master and run grunt to build JSDocs with cmd "grunt jsdoc"
   * Ask Will to upload JSDoc and Min files to cdn.dashif.org under vx.x.x
 * Publish Release by going to saved draft and clicking publish. 
-* Get Tag release URL and Send out officail Dash.js Release Email (Template Below)
+* Get Tag release URL and Send out official Dash.js Release Email (Template Below)
 * Delete All RC Branches for cleanup
 
 
