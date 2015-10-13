@@ -15,6 +15,25 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+
+## Minutes: September 15th, 2015 
+Attendees: Will, Michael, Dan, Kilroy, Dave, Torbjorn,
+
+1. Karishma - sent status update
+    1. I bumped into exceptions in Live streams in the customer streams I have. Those don’t have segments aligned across representations. I have discussed this with Michael and will continue looking into some fix around this.
+    2. I am late on trick play but most probably I will start working around it next week. So if we have plans for 1.5.2 or something we can merge it there. Else I can have it in my branch and open a PR once we are done with 1.6. @karishma - what type of trick play are looking a supporting? Can you provide some clarification? 
+2. Michael - helping Dan with refactor branch, plus fixed issues for /dev. Put a quick fix in for live streams from Azure. 
+3. Dan - 1.5.1 - release candidate r3 put out yesterday. TTML fixes, bug fixes, https delivery, update on livesim. and BaseURL. Vote up and release. Vote it up. Release tomorrow. C@Dan to do release and @Will to mount. Live strteams will work in FF42 in Nov and we will wait for that versus implementing some type of polyfill. 
+4. Torbjorn - changing value of timer from 1000ms to 50ms. Is this safe? Speed up start-up of live streams. No objections heard. 
+5. Dan - look at refactor branch, will merge in after 1.5.1 goes out. Please test to make sure features are maintained. Github under /scheduleBufferRelease. 
+3. Samples page from Ben: where to mount? Both options, update wiki, Automate SFTP to site. Add it to documentation. /Docs/root. index.html. /dev. Does not have to be part of repo. DASH IF repository. Not tied to version  of player software. @Dave - have in independent repo? 
+4. Thursday architecture. 2.0 - ? If you are not on call, let Will know. Dan - not necessary that 2.0 has no features. Can encapsulate features as much as possible. Modularization of code should allow features to be added to 2.0. 
+2. Google - summary. Had an outreach last week to see if they were interested in combining the dash.js and Shaka projects, to create a single MSE code base. Google is focused on making Shaka a common player for DASH/HLS/Smooth. They offered that a new videoSource plug-in architecture would be available and that dash.js might want to interface in that regard. Feeling was that this would not be flexible enough for what we need. Shaka also supports a subset of DASH (no emsg support, no multi-period). We will review their new architecture when it comes out but current trajectory is to proceed as planned with new refactor and remain and independent project. 
+4. Face-to-face Dec9th - Santa Clara, CA, USA. Eventbrite - @Will to send out. 
+5. Kilroy - coordination between dash-if and DRM specs, instigated by non-prefixed EME APIs and ATSC use, player expected to inspect all the license info and make decisions about whether to put in EME or not. Problem for key rotation. How does player inspect XMl pssh or pssh boxes in segments and decide when equivalent. People doing binary compares, lots of overhead, on spec side should make easy by exposing keyID. Some DRMs will handle in-band segments. @Will  - intro to Kilroy. Greg@Cablelabs. @Ask author of parsing library to extract pssh. 
+
+
+
 ## Minutes: September 15th, 2015 
 Attendees: Will, Bart, Dan, JWplayer, Ben, Tobjorn, Kilroy, 
 
