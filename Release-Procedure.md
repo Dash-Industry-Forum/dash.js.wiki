@@ -28,7 +28,7 @@ We are pleased to announce that a new version of Dash.js has been released!
 A big thank you to all the contributors that made this release possible!
   
 Release Info Here:
-https://github.com/Dash-Industry-Forum/dash.js/releases/tag/v<VERSION HERE>
+https://github.com/Dash-Industry-Forum/dash.js/releases/tag/v[VERSION HERE]
 
 The latest minified files have been hosted on a global CDN and are free to use in production. 
 The “latest” branch will be updated with each release to point to the latest content. 
@@ -39,18 +39,17 @@ http://cdn.dashjs.org/latest/dash.all.js
 http://cdn.dashjs.org/latest/dash.debug.js
 http://cdn.dashjs.org/latest/dash.min.js
 
-v<VERSION HERE>
-http://cdn.dashjs.org/v<VERSION HERE>/dash.all.js
-http://cdn.dashjs.org/v<VERSION HERE>/dash.debug.js
-http://cdn.dashjs.org/v<VERSION HERE>/dash.min.js
+v[VERSION HERE]
+http://cdn.dashjs.org/v[VERSION HERE]/dash.all.js
+http://cdn.dashjs.org/v[VERSION HERE]/dash.debug.js
+http://cdn.dashjs.org/v[VERSION HERE]/dash.min.js
 
 The latest docs are also available here:
 http://cdn.dashjs.org/latest/jsdocs/MediaPlayer.html
 
 DASH-IF Hosted Player:
-http://dashif.org/reference/players/javascript/v<VERSION HERE>/samples/dash-if-reference-player/index.html
+http://dashif.org/reference/players/javascript/v[VERSION HERE]/samples/dash-if-reference-player/index.html
 
-Release Notes <VERSION HERE>
-<ADD NOTES HERE>  
-
+Release Notes [VERSION HERE]
+[ADD NOTES HERE]
 </pre>
