@@ -6,6 +6,7 @@
 * Can not start a live stream after vod stream or second live stream but vod to vod is fine.
 * Issue with changing tracks for fragmented text tracks.
 * eme.html can not be run due to reference to MediaPlayer.dependencies..etc. 
+* Multiperiod seeking seems to have issues.
 
 #####Challenges, Changes, and Considerations
 * need to convert all EventBus.dispatchEvents over?
