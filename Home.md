@@ -12,6 +12,7 @@ Menu
 * [Meeting Minutes](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-Minutes)
 * [Derivative Players](https://github.com/Dash-Industry-Forum/dash.js/wiki/Derivative-Players)
 * [How to Release Dash.js](https://github.com/Dash-Industry-Forum/dash.js/wiki/release-procedure)
+* [ES6 Refactor](https://github.com/Dash-Industry-Forum/dash.js/wiki/ES6-Refactor)
 
 ### Demo
 Find the latest tagged release of the player [here](http://dashif.org/reference/players/javascript/index.html).
