@@ -10,6 +10,7 @@
 
 #####Challenges, Changes, and Considerations
 * Dependency Management. 
+* Extensible code where needed. Class Extends Es6? 
 * need to convert all EventBus.dispatchEvents over?
 * How do we want to handle externally exposed event references.  Events.js,  Think about Protection and MediaPlayer...How do we reference them externally. Issue in eme-main.js good example. Avoiding duplication and fragmented event name locations would be ideal. 
 
