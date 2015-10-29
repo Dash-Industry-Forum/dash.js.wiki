@@ -4,6 +4,7 @@
 #####Known Bugs
 * EventBus.trigger calls the listener of the old BufferController, the one that was already reset. A listener for a new BufferController is not called.
 * Can not start a live stream after vod stream or second live stream but vod to vod is fine.
+* Issue with changing tracks for fragmented text tracks.
 
 #####Challenges, Changes, and Considerations
 * need to convert all EventBus.dispatchEvents over?
