@@ -20,6 +20,8 @@ Find the latest tagged release of the player [here](http://dashif.org/reference/
 Find regular nightly builds of the development branch [here](http://vm2.dashif.org/dash.js/samples/)</br>
 The nightly builds are likely to contain the latest bug fixes and improved performance, but may be unstable as they are in mid-development. 
 
+**Note: Oct 30 2105 - dash.js is in the middle of a significant refactor to the 2.0 version.** This will bring a host of new features and a more scalable and modular architecture, with significant changes coming to scheduling, events and dependency injection. While this transition is happening, new PR’s issued against Dev branch will most likely not be pulled in. We encourage you to hold off your PR's until the new architecture has been merged with /dev/ and then to rebase your PRs against that branch before re-submitting them. The /dev/ branch should be ready again by mid to late November. We'll notify everyone via the list server and this wiki when it's time.
+
 ### What
 dash.js is an initiative to establish a production quality framework for building video and audio players that play back MPEG-DASH content using client-side JavaScript libraries leveraging the [Media Source Extensions](https://dvcs.w3.org/hg/html-media/raw-file/tip/media-source/media-source.html) API set as defined by the W3C. The core objectives of this project are to build an open source Javascript library which
 * Is codec agnostic
