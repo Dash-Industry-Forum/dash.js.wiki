@@ -1,7 +1,7 @@
 #####TODO
 
 #####Known Bugs
-* Multiple DRM Session broken. Not getting reset properly. 
+* Multiple DRM Session broken. Not getting reset properly? Looks like prtoectionModel is undefined when this happens even though it is getting created in setup.  
 * Can not start a live stream after vod stream or second live stream but vod to vod is fine.
 * Issue with changing tracks for fragmented text tracks.
 * Multiperiod seeking seems to have issues.
