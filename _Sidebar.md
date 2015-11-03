@@ -1,5 +1,5 @@
 ### [Questions](https://groups.google.com/forum/#!forum/dashjs)
-[Please post to dash.js Google Group](https://groups.google.com/forum/#!forum/dashjs)
+[Please post questions to dash.js Google Group](https://groups.google.com/forum/#!forum/dashjs)
 
 ### Tutorials
 * [Hello World](#)
