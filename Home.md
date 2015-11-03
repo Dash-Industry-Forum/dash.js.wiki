@@ -45,25 +45,7 @@ All code in the dash.js project is covered by the BSD-3 license. This permissive
 
 - grunt jsdoc
 
-- grunt jshint
-
-
-***
-
-## Installing dash.js
-### With Bower
-You can [download](https://github.com/Dash-Industry-Forum/dash.js/archive/development.zip) the zip file or install dash.js via [Bower](http://bower.io/#install-bower):
-
-`$ bower install dashjs --save`
-
-To use dash.js in your project, you need to include the following files in your HTML:
-
-`<script src="bower_components/dashjs/dash.all.js"></script>`
-
-### With NPM
-
-`$ npm install dashjs`
-
+- grunt 
 
 ***
 
