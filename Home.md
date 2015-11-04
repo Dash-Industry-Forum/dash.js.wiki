@@ -83,7 +83,7 @@ View the /samples folder for many other examples of embedding and using the play
 
 Create a video element somewhere in your html. For our purposes, make sure to set the controls property to true.
 
-`<video id="videoPlayer" controls="true></video>`
+`<video id="videoPlayer" controls="true"></video>`
 
 Now comes the good stuff. We need to create a dash context. Then from that context we create a media player, initialize it, attach it to our "videoPlayer" and then tell it where to get the video from. We will do this in an anonymous self executing function, that way it will run as soon as the page loads. So, here is how we do it:
 
