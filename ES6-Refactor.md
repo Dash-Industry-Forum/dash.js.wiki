@@ -11,3 +11,4 @@ Convert all objects to new DI
 * Extensible code where needed. Class Extends Es6? 
 
 #####Build/Unit Tests
+ASAP stand up current test in new environment and add to test coverage. 
