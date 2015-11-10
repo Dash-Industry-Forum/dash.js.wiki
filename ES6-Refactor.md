@@ -9,7 +9,8 @@ Convert all objects to new DI
 * Dependency Management. 
 * Extensible code where needed. Class Extends Es6? 
 
-#####Build/Unit Tests
-* Grunt exorcise source map generation not currently working.  using cmd line script to do step until resolved. 
-    browserify ./src/Dash.js --debug -t babelify | exorcist ./dist/dash.debug.js.map > ./dist/dash.debug.js'
+#####Build/Unit Tests 
 * ASAP stand up current test in new environment and add to test coverage. 
+* Grunt exorcise source map generation not currently working.  using cmd line script to do step until resolved. 
+         
+        browserify ./src/Dash.js --debug -t babelify | exorcist ./dist/dash.debug.js.map > ./dist/dash.debug.js
