@@ -11,4 +11,5 @@ Convert all objects to new DI
 
 #####Build/Unit Tests
 * Grunt exorcise source map generation not currently working.  using cmd line script to do step until resolved. 
+    browserify ./src/Dash.js --debug -t babelify | exorcist ./dist/dash.debug.js.map > ./dist/dash.debug.js'
 * ASAP stand up current test in new environment and add to test coverage. 
