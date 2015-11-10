@@ -2,7 +2,7 @@
 [Please post questions to dash.js Google Group](https://groups.google.com/forum/#!forum/dashjs)
 
 ### Refactor
-[Wiki](https://github.com/Dash-Industry-Forum/dash.js/wiki/ES6-Refactor)
+* [Wiki](https://github.com/Dash-Industry-Forum/dash.js/wiki/ES6-Refactor)
 
 ### Tutorials
 * [.mpd File](https://www.brendanlong.com/the-structure-of-an-mpeg-dash-mpd.html)
