@@ -15,6 +15,18 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes: November 10th, 2015 
+Attendees: Will, Dan, Greg, Torbjorn, 
+
+1. Jim - sent email - would like to fix issues with 1.5.1 to make a 1.5.2 release before 2.0. @Dan - will respond. Also noted that reduction of playbackcontroller interval has impact on buffer pruning. 
+2. Dan - expect to have 2.0 ready to accept new features around Dec 1st. Middle of everything - Michael leaving project  - Nov 13th his last day at current contractor. New notify event structure established. Replacing Dijon with own DI framework. All public API at top, along with constants, cleaner structure, now an ES6 module. /ES6-refactor/branch on github - send feedback to Dan. ABRController is a good example of the new architecture. 
+3. Dan - ABR rules 1.5.1 are broken, due to trying to merge in new features. Communication is clear here. Group can help by letting people know. 
+3. Torbjorn - implement embedded captioning in 608/708. Will be signaled in manifest. From Dan, think about new code base. 
+4. Greg - checked out 2.0 branch. Will then step in advice/changes for protection system. 
+2. New wiki page from Ben. 
+5. Reminder - register for f2f - https://dashjs-santaclara-2015.eventbrite.com 
+6. Greg - ATSC support - implementation for non-connected devices. EME supports pre-caching of a license, but not complete offline playback. 
+
 
 ## Minutes: September 15th, 2015 
 Attendees: Will, Michael, Dan, Kilroy, Dave, Torbjorn,
