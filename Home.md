@@ -1,5 +1,11 @@
 <img src="https://cloud.githubusercontent.com/assets/2762250/7824984/985c3e76-03bc-11e5-807b-1402bde4fe56.png" width="400">
 
+
+<b>Note Nov 10th 2015</b> - Dev branch should not be used to make changes against or test.  ABR in Dev is disabled right now due to the ongoing refactor.  
+
+<b>Note: Oct 30 2105</b> - dash.js is in the middle of a significant refactor to the 2.0 version. This will bring a host of new features and a more scalable and modular architecture, with significant changes coming to scheduling, events and dependency injection. While this transition is happening, new PR’s issued against Dev branch will most likely not be pulled in. We encourage you to hold off your PR's until the new architecture has been merged with /dev/ and then to rebase your PRs against that branch before re-submitting them. The /dev/ branch should be ready again by mid to late November. We'll notify everyone via the list server and this readme when it's time.
+
+
 **dash.js** is an initiative of the DASH Industry Forum to establish a production quality framework for building video and audio players that play back MPEG-DASH content using client-side JavaScript libraries leveraging the Media Source Extensions API set as defined by the W3C. The core objectives of this project are to build an open source JavaScript library for the playback of DASH which:
 
 * Is robust in a real-world production environment
