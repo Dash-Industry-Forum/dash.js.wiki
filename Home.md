@@ -15,7 +15,7 @@
 * Implements best practices in the playback of MPEG DASH
 * Supports a wide array of features including in-band events, multiple-periods and cross-browser DRM.
 
-For an up-to-date view as to the state of MSE support in browsers,look [here](http://caniuse.com/#search=mse).
+For an up-to-date view as to the state of MSE support in browsers, look [here](http://caniuse.com/#search=mse).
 
 ***
 
