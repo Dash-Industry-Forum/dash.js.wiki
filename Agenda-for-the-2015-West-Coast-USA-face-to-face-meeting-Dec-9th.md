@@ -15,3 +15,8 @@ Agenda items: (let's collect items now and I will organize in to an agenda close
 2. EME support - status, feature.
 3. Demo of new adaption logic 
 3. Documentation updates - what's new, what is needed. 
+4. Dash.js and broadcast - Waqar - main aspects:
+    1. Background
+    1. Current demo/prototype setup
+    1. Modifications/Extensions to dash.js
+    1. Discussion on how to keep this in the main branch
