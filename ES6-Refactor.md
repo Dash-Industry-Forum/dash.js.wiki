@@ -2,6 +2,8 @@
 Convert all objects to new DI 
 
 #####Known Bugs
+* External text tracks are not initializing properly. Fragmented is fine.  easy.
+* Live dvr time is not returning at the moment. 
 * Multiperiod seeking seems to have issues..
 * Persistent Keys in EME player does not work anymore but per Greg it should not and needs work.
 
