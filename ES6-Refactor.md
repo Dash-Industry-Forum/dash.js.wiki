@@ -3,13 +3,12 @@ Convert all objects to new DI
 
 #####Known Bugs
 * External text tracks are not initializing properly. Fragmented is fine.  easy.
-* Live dvr time is not returning at the moment. 
 * Multiperiod seeking seems to have issues..
 * Persistent Keys in EME player does not work anymore but per Greg it should not and needs work.
 
 #####Challenges, Changes, and Considerations
-* Dependency Management. 
-* Extensible code where needed. Class Extends Es6? 
+* Dependency Management. Imports.  Need allow config. path for imports on exchangeable items. 
+* Extensible code where needed. We can use the new extend method to override methods in any class or singleton like we did with context but even more useful as you can partial. But not true extensibility.  We could also use imports and abstraction to replace whole objects. 
 
 #####Build/Unit Tests 
 * ASAP stand up current test in new environment and add to test coverage. 
