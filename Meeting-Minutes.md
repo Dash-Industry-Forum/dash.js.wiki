@@ -15,6 +15,20 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+
+## Minutes: November 24th, 2015 
+Attendees: Will, Dan, Dimitry, Lloyd, Jim, Jeff, Torbjorn, 
+1. Lloyd, Jim - 1.5.1 found seeking issues, especially after complete, plays better, significantly better now. Change in ABR rules, more reliable, only tested against internal content. Procedure - Lloyd will submit another PR tomorrow, Dan, will pull in and open voting on 1.5.2. 
+2. Dan - pulled out Dijon entirely. New issue - singletons getting shared across multiple instances of mediaplayer. Jeff- Nathan and Christian could help next week. 
+2. Intro Dimitry - joined last week, replacement for Michael, working for Microsoft. 
+3. Torbjorn - atob polyfill, will resolve. 
+3. Frame-accurate seeking - underlying videoElement doesn't support frame-by-frame. Lloyd and Will to respond. 
+4. Picture for seek while paused.  - use scheduleWhilePaused, default is off, 
+5. Will to distribute Shaka v2 design doc to list as a comparison with what they are doing. 
+5. Dan - unit tests for v2, jasmine not working well with ES6, mocha working better, looking at changing to mocha.
+6. Face-to-face meeting only 4 spots left. Please register now if you plan on attending [https://dashjs-santaclara-2015.eventbrite.com](https://dashjs-santaclara-2015.eventbrite.com)
+
+
 ## Minutes: November 10th, 2015 
 Attendees: Will, Dan, Greg, Torbjorn, 
 
