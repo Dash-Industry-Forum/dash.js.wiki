@@ -8,6 +8,9 @@
 * [.mpd File](https://www.brendanlong.com/the-structure-of-an-mpeg-dash-mpd.html)
 * [Extending the Player](https://github.com/Dash-Industry-Forum/dash.js/wiki/Extending-the-Player)
 
+### Meeting Minutes
+* [Archives of our bi-weekly calls](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-Minutes)
+
 ### Sample Player
 * [Latest dash.js Release](http://dashif.org/reference/players/javascript/v1.5.0/samples/dash-if-reference-player/index.html)
 * [Auto-load Single Video Src](http://vm2.dashif.org/dash.js/samples/getting-started-basic-embed/auto-load-single-video-src.html)
