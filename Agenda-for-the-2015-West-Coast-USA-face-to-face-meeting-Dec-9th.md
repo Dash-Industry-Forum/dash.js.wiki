@@ -20,3 +20,4 @@ Agenda items: (let's collect items now and I will organize in to an agenda close
     1. Current demo/prototype setup
     1. Modifications/Extensions to dash.js
     1. Discussion on how to keep this in the main branch
+5. Audio/video adaptation track switch speed - should offer mode for instant change, not requiring playout of existing buffer. 
