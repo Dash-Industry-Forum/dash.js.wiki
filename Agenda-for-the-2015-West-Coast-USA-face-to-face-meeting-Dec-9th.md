@@ -42,3 +42,4 @@ Overview of the newly refactored code and project structure.
     1. Modifications/Extensions to dash.js
     1. Discussion on how to keep this in the main branch
 5. Audio/video adaptation track switch speed - should offer mode for instant change, not requiring playout of existing buffer. 
+6. European face-to-face meeting - 2016 - when and where to schedule? Fraunhofer are holding MWS16 June 15-16 in Berlin and have offered to host. Also have an offer from ACM Multimedia Systems 2016 Conference – May 10-13, 2016, Klagenfurt am Wörthersee, Austria.
