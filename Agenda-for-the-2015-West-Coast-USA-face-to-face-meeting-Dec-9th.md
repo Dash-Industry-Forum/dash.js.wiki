@@ -13,26 +13,26 @@ Agenda items: (let's collect items now and I will organize in to an agenda close
 
 1. Review of new ES6 architecture and 2.0 build - structure, build environment changes, dependency framework, scheduling.
 Overview of the newly refactored code and project structure.
-    MediaPlayer
-        Implicit vs. Explicit context.
-        Create vs. New
-        Initialize call vs. Separate calls.
-        Public Events.
-    FactoryMaker
-        getClassFactory vs getSingletonFactory.
-        What can we extend.  What do we need to be able to extend.  Do demo of extending with external es5 object.
-        Do we like the instance API at top?
-    Optional Components
-        Protection: Do we like the design and is it worth it. ~30k saved once minified.  But less advantage when gzipped.
-        Which other systems can we do this with?  Timed Text is an obvious one.
-    Unit testing with Mocha and Dependencies
-        Switched to Mocha as it was much faster running test and has better es6 support.
-        We need to identify in each module which dependencies we want to pass in vs. what is baked in.  Log, EventBus etc.
-    Road Map
-        What is left/When can we merge to Dev Branch.
-        How much do we want to add regarding features and bug fixes before we release.  Need to figure out 1.5.2 conflicts.
-        Now is the time to set up a regression test list with content /defined usecases so we can test new code and again with each release.
-        When should target the 2.0 release date
+    1. MediaPlayer
+        1. Implicit vs. Explicit context.
+        1. Create vs. New
+        1. Initialize call vs. Separate calls.
+        1. Public Events.
+    1. FactoryMaker
+        1. getClassFactory vs getSingletonFactory.
+        1. What can we extend.  What do we need to be able to extend.  Do demo of extending with external es5 object.
+        1. Do we like the instance API at top?
+    1. Optional Components
+        1. Protection: Do we like the design and is it worth it. ~30k saved once minified.  But less advantage when gzipped.
+        1. Which other systems can we do this with?  Timed Text is an obvious one.
+    1. Unit testing with Mocha and Dependencies
+        1. Switched to Mocha as it was much faster running test and has better es6 support.
+        1. We need to identify in each module which dependencies we want to pass in vs. what is baked in.  Log, EventBus etc.
+    1. Road Map
+        1. What is left/When can we merge to Dev Branch.
+        1. How much do we want to add regarding features and bug fixes before we release.  Need to figure out 1.5.2 conflicts.
+        1. Now is the time to set up a regression test list with content /defined usecases so we can test new code and again with each release.
+        1. When should target the 2.0 release date
 2. EME support - status, feature.
 3. Demo of new adaption logic 
 3. Documentation updates - what's new, what is needed. 
