@@ -20,8 +20,8 @@ Attendees: Will, Dimitry, Lloyd, Torbjorn,
 
 1. Status 1.5.2 - new issue around fragmented text, fix for #917 - issue. Eurosport change in #918, outstanding. RC1, merge #924, #925 minor fixes, then RC2, then quickly vote and release. Target is Fri 11th. 
 2. v2.0 - changes, issue with multiple instances solved. Unit tests - moved to Mocha, rewrite tests in progress. 
-3. Modules - we can preconfigure a bunch of minified versiojns, including options such as content protection, captions etc. Each must be distributed in 3 flavors - all, min and debug. proposal that the only one we need to distribute and put on CDN is the version with everything - everyone else will be a developer and can compile out the comnbination of features that they want.  
-4. Email items around false MEDIASOURCE _ERROR when srouce set to "" on certain browsers. BBC resiolved by not setting the srouce - raises question as to whether we need this on other browsers or we could just avoid setting the src across the board? 
+3. Modules - we can preconfigure a bunch of minified versions, including options such as content protection, captions etc. Each must be distributed in 3 flavors - all, min and debug. proposal that the only one we need to distribute and put on CDN is the version with everything - everyone else will be a developer and can compile out the combination of features that they want.  
+4. Email items around false MEDIASOURCE _ERROR when source set to "" on certain browsers. BBC resolved by not setting the source - raises question as to whether we need this on other browsers or we could just avoid setting the src across the board? 
 3. Face-to-face meeting tomorrow - 9am start. Request to set up a phone for Dimitry. @Will to do. 
 4. Timing of f2f in Europe - June 15/16  - Berlin? Good time and location ? 
 
