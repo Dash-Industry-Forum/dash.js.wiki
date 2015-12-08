@@ -9,7 +9,6 @@ This meeting is being co-located with the Dash Industry Forum's Face-to-Face mee
 * 17:30 - 18:30 – BEER and WINE
 * 19:00 – 21:00  - GROUP DINNER
 
-Agenda items: (let's collect items now and I will organize in to an agenda closer to the time. Please edit this page to add you own items to this list)
 
 1. Welcome and Introductions
 1. Review of new ES6 architecture and 2.0 build - structure, build environment changes, dependency framework, scheduling.
