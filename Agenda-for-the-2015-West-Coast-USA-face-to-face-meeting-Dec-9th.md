@@ -38,12 +38,13 @@ Overview of the newly refactored code and project structure.
 3. Demo of new adaption logic being proposed by Akamai. 
 3. Documentation updates - what's new, what is needed. 
 4. Should we maintain the abstraction layer for streaming format and allow people to contribute HLS support to master rleease? Present arguments for and against this. 
+6. Do we want to do anything with Google's Shaka project? They are working on v2.0 and will have a new architecture - https://github.com/google/shaka-player/blob/preview/REDESIGN.md. Are there lessons learned here we should embrace? 
+5. Audio/video adaptation track switch speed - should offer mode for instant change, not requiring playout of existing buffer, even if this causes a discontinuity. 
 4. Dash.js and broadcast - Waqar - main aspects:
     1. Background
     1. Current demo/prototype setup
     1. Modifications/Extensions to dash.js
     1. Discussion on how to keep this in the main branch
-5. Audio/video adaptation track switch speed - should offer mode for instant change, not requiring playout of existing buffer, even if this causes a discontinuity. 
 6. DASH IF interface details (4:15pm - 5:00pm)
     1. Establishing and maintaining a matrix of which IOP features each dash.js version supports.
     2. Implementing a decision tree for how a player should choose content when faced with multiple adaption sets. 
