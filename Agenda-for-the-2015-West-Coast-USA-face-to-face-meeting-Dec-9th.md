@@ -47,5 +47,5 @@ Overview of the newly refactored code and project structure.
 6. DASH IF interface details (4:15pm - 5:00pm)
     1. Establishing and maintaining a matrix of which IOP features each dash.js version supports.
     2. Implementing a decision tree for how a player should choose content when faced with multiple adaption sets. 
-6. European face-to-face meeting - 2016 - when and where to schedule? Fraunhofer are holding MWS16 June 15-16 in Berlin and have offered to host. 
+6. European face-to-face meeting - 2016 - when and where to schedule? Fraunhofer are holding MWS16 June 15-16 in Berlin and have offered to host. Should we co-locate again with DASH IF f2f ? 
 7. Open items & Wrap-up. 
