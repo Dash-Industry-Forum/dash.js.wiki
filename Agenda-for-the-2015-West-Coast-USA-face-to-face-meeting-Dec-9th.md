@@ -11,6 +11,7 @@ This meeting is being co-located with the Dash Industry Forum's Face-to-Face mee
 
 Agenda items: (let's collect items now and I will organize in to an agenda closer to the time. Please edit this page to add you own items to this list)
 
+1. Welcome and Introductions
 1. Review of new ES6 architecture and 2.0 build - structure, build environment changes, dependency framework, scheduling.
 Overview of the newly refactored code and project structure.
     1. MediaPlayer
@@ -33,13 +34,18 @@ Overview of the newly refactored code and project structure.
         1. How much do we want to add regarding features and bug fixes before we release.  Need to figure out 1.5.2 conflicts.
         1. Now is the time to set up a regression test list with content /defined usecases so we can test new code and again with each release.
         1. When should target the 2.0 release date
-2. EME support - status, feature.
-3. Demo of new adaption logic 
+2. EME support - status, features. 
+3. Demo of new adaption logic being proposed by Akamai. 
 3. Documentation updates - what's new, what is needed. 
+4. Should we maintain the abstraction layer for streaming format and allow people to contribute HLS support to master rleease? Present arguments for and against this. 
 4. Dash.js and broadcast - Waqar - main aspects:
     1. Background
     1. Current demo/prototype setup
     1. Modifications/Extensions to dash.js
     1. Discussion on how to keep this in the main branch
-5. Audio/video adaptation track switch speed - should offer mode for instant change, not requiring playout of existing buffer. 
+5. Audio/video adaptation track switch speed - should offer mode for instant change, not requiring playout of existing buffer, even if this causes a discontinuity. 
+6. DASH IF interface details (4:15pm - 5:00pm)
+    1. Establishing and maintaining a matrix of which IOP features each dash.js version supports.
+    2. Implementing a decision tree for how a player should choose content when faced with multiple adaption sets. 
 6. European face-to-face meeting - 2016 - when and where to schedule? Fraunhofer are holding MWS16 June 15-16 in Berlin and have offered to host. 
+7. Open items & Wrap-up. 
