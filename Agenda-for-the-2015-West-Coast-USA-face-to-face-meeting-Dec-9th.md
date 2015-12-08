@@ -7,7 +7,8 @@ This meeting is being co-located with the Dash Industry Forum's Face-to-Face mee
 * 12:30 - 13:30 – LUNCH, NETWORKING
 * 13:30 - 17:30 – AFTERNOON SESSION
 * 17:30 - 18:30 – BEER and WINE
-* 19:00 – 21:00  - GROUP DINNER
+* 19:00 – 21:00 - GROUP DINNER at PF CHANGS, 390 W El Camino Blvd, Sunnyvale
+
 
 
 1. Welcome and Introductions
