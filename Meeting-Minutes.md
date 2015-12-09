@@ -29,6 +29,7 @@ Attendees: Will, Dimitry, Lloyd, Torbjorn,
 
 ## Minutes: November 24th, 2015 
 Attendees: Will, Dan, Dimitry, Lloyd, Jim, Jeff, Torbjorn, 
+
 1. Lloyd, Jim - 1.5.1 found seeking issues, especially after complete, plays better, significantly better now. Change in ABR rules, more reliable, only tested against internal content. Procedure - Lloyd will submit another PR tomorrow, Dan, will pull in and open voting on 1.5.2. 
 2. Dan - pulled out Dijon entirely. New issue - singletons getting shared across multiple instances of mediaplayer. Jeff- Nathan and Christian could help next week. 
 2. Intro Dimitry - joined last week, replacement for Michael, working for Microsoft. 
