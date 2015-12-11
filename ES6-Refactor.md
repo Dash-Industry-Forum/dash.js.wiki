@@ -12,7 +12,7 @@
 * Sort out unit test runner for mocha
 * Need more advance way to extend objects instead of brut force merge. 
 * Make sure there are no unused imports in any class. 
-* **DOCUMENTATION** 
+* **DOCUMENTATION!!!** 
 
 #####Known Bugs
 * External text tracks are not initializing properly. Fragmented is fine.
