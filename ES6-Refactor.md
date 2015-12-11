@@ -1,7 +1,6 @@
 #####TODO
 * Fix Known Issues.
 * Restore/Fix Frag Abandonment
-* Get BOLA integrated
 * Need ProtectionModel Detect system
 * Add back in object name and media type for log system. 
 * Add API to set buffer pruning at MediaPlayer level. Can not directly assign to const value anymore.  Make sure we expose all static const values that we may need access externally.
@@ -13,6 +12,7 @@
 * Need more advance way to extend objects instead of brut force merge. 
 * Make sure there are no unused imports in any class. 
 * **DOCUMENTATION!!!** 
+* Get BOLA integrated
 
 #####Known Bugs
 * External text tracks are not initializing properly. Fragmented is fine.
