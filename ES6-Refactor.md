@@ -1,5 +1,6 @@
 #####TODO
 * Fix Known Issues.
+* Map all video element events to dispatch from mediaplayer instance.
 * Restore/Fix Frag Abandonment
 * Need ProtectionModel Detect system
 * Add back in object name and media type for log system. 
