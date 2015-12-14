@@ -15,6 +15,7 @@
 * Get BOLA integrated
 
 #####Known Bugs
+* http://vm2.dashif.org/livesim-dev/periods_20/testpic_2s/Manifest.mpd Live MP does not init and start properly. 
 * addBufferMetrics buffer target and virtual buffer level needs to be looked at. 
 
 #####Challenges, Changes, and Considerations
