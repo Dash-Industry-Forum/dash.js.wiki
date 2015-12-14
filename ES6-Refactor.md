@@ -15,7 +15,6 @@
 * Get BOLA integrated
 
 #####Known Bugs
-* External text tracks are not initializing properly. Fragmented is fine.
 * addBufferMetrics buffer target and virtual buffer level needs to be looked at. 
 
 #####Challenges, Changes, and Considerations
