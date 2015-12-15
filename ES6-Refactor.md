@@ -1,16 +1,16 @@
 #####TODO
-* Fix Known Issues.
-* Map all video element events to dispatch from mediaplayer instance.
-* Restore/Fix Frag Abandonment
-* Need ProtectionModel Detect system
+* **Fix Known Issues.**
+* ~~Map all video element events to dispatch from mediaplayer instance.~~
+* **Restore/Fix Frag Abandonment**
+* **Need ProtectionModel Detect system**
 * Add back in object name and media type for log system. 
-* Add API to set buffer pruning at MediaPlayer level. Can not directly assign to const value anymore.  Make sure we expose all static const values that we may need access externally.
+* **Add API to set buffer pruning at MediaPlayer level. Can not directly assign to const value anymore.  Make sure we expose all static const values that we may need access externally.**
 * Make sure all var list are unchained when there is any assignment for consistency. 
 * Add setInstance to add flexibility to Factory E.g Unit test
-* Change Unit test folder structure to confirm to mocha test/unit.....
+* ~~Change Unit test folder structure to confirm to mocha test/unit.~~
 * Clean up the unit test helpers folder 
-* Sort out unit test runner for mocha
-* Need more advance way to extend objects instead of brut force merge. 
+* ~~Sort out unit test runner for mocha~~
+* **Need more advance way to extend objects instead of brut force merge.** 
 * Make sure there are no unused imports in any class. 
 * **DOCUMENTATION!!!** 
 * Get BOLA integrated
