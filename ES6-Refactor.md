@@ -16,6 +16,8 @@
 * Get BOLA integrated
 
 #####Known Bugs
+* ended event not firing for MultiPeriod Content as of commit 28b1d2f 11/12/15 - this breaks the streamSwitch as it is not called from ended handler. Seeking into next period fires event to switch just fine.
+* Seeking back into Previous Period and them seeking or allowing the stream to playing back into next period fails.    
 * http://vm2.dashif.org/livesim-dev/periods_20/testpic_2s/Manifest.mpd Live MP does not init and start properly. 
 * addBufferMetrics buffer target and virtual buffer level needs to be looked at. 
 
