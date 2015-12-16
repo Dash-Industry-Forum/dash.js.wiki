@@ -3,6 +3,7 @@
 * ~~Map all video element events to dispatch from mediaplayer instance.~~
 * ~~Restore/Fix Frag Abandonment~~
 * ~~Need ProtectionModel Detect system~~
+* **Inject Instance of Logger into all objects and stop passing as deps?**
 * Add back in object name and media type for log system. 
 * **Add API to set buffer pruning at MediaPlayer level. Can not directly assign to const value anymore.  Make sure we expose all static const values that we may need access externally.**
 * Make sure all var list are unchained when there is any assignment for consistency. 
