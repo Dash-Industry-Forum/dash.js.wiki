@@ -22,9 +22,9 @@
 #####Known Bugs
 * ~~ended event not firing for MultiPeriod Content as of commit 28b1d2f 11/12/15 - this breaks the streamSwitch as it is not called from ended handler. Seeking into next period fires event to switch just fine.~~
 * Seeking back into Previous Period and them seeking or allowing the stream to playing back into next period fails.    
-* ~~http://vm2.dashif.org/livesim-dev/periods_20/testpic_2s/Manifest.mpd Live MP does not init and start properly.~~ 
+* ~~http://vm2.dashif.org/livesim-dev/periods_20/testpic_2s/Manifest.mpd Live MultiPeriod does not init and start properly.~~ 
 * addBufferMetrics buffer target and virtual buffer level needs to be looked at. 
-* http://dash.edgesuite.net/dash264/TestCases/5b/1/manifest.mpd#s=80 MP does not work in 1.5.1 or 2.0 if start time using fragment args is set.
+* http://dash.edgesuite.net/dash264/TestCases/5b/1/manifest.mpd#s=80 MultiPeriod does not work in 1.5.1 or 2.0 if start time using fragment args is set.
 
 #####Challenges, Changes, and Considerations
 * Extensible code where needed. We can use the new extend method to override methods in any class or singleton like we did with context but even more useful as you can partial. But not true extensibility. 
