@@ -1,20 +1,20 @@
 #####TODO
-* **Fix Known Issues.**
-* ~~Map all video element events to dispatch from mediaplayer instance.~~
-* ~~Restore/Fix Frag Abandonment~~
-* ~~Need ProtectionModel Detect system~~
+* **Need a more advance way to extend objects instead of brut force merge.** 
 * Figure out where to put the dash create stuff now that there is not Dash.js file.
-* ~~**Inject Instance of Logger into all objects and stop passing as deps?**~~
 * Add back in object name and media type for log system. 
 * **Add API to set buffer pruning at MediaPlayer level. Can not directly assign to const value anymore.  Make sure we expose all static const values that we may need access externally.**
 * Fix Internal Direct COST setting that is now not allowed. 
      E.g. Look in DOMStorage how we are setting ABR const.   I think this is the only place
 * Make sure all var list are unchained when there is any assignment for consistency. 
-* ~~Add setInstance to add flexibility to Factory E.g Unit test~~
-* ~~Change Unit test folder structure to confirm to mocha test/unit.~~
 * Clean up the unit test helpers folder 
 * ~~Sort out unit test runner for mocha~~
-* **Need more advance way to extend objects instead of brut force merge.** 
+* ~~Add setInstance to add flexibility to Factory E.g Unit test~~
+* ~~Change Unit test folder structure to confirm to mocha test/unit.~~
+* ~~**Inject Instance of Logger into all objects and stop passing as deps?**~~
+* ~~Map all video element events to dispatch from mediaplayer instance.~~
+* ~~Restore/Fix Frag Abandonment~~
+* ~~Need ProtectionModel Detect system~~
+
 * Make sure there are no unused imports in any class. 
 * **DOCUMENTATION!!!** 
 * Get BOLA integrated
