@@ -1,8 +1,7 @@
 #####TODO
 * **Need a more advance way to extend objects instead of brut force merge.** 
-* Figure out where to put the dash create stuff now that there is not Dash.js file.
+* Track issue #947 for new API needs.
 * Add back in object name and media type for log system. 
-* **Add API to set buffer pruning at MediaPlayer level. Can not directly assign to const value anymore.  Make sure we expose all static const values that we may need access externally.**
 * Fix Internal Direct COST setting that is now not allowed. 
      E.g. Look in DOMStorage how we are setting ABR const.   I think this is the only place
 * Make sure all var list are unchained when there is any assignment for consistency. 
@@ -10,6 +9,8 @@
 * Make sure there are no unused imports in any class. 
 * **DOCUMENTATION!!** 
 * Get BOLA integrated
+* ~~Figure out where to put the dash create stuff now that there is not Dash.js file.~~
+* ~~**Add API to set buffer pruning at MediaPlayer level. Can not directly assign to const value anymore.  Make sure we expose all static const values that we may need access externally.**~~
 * ~~Sort out unit test runner for mocha~~
 * ~~Add setInstance to add flexibility to Factory E.g Unit test~~
 * ~~Change Unit test folder structure to confirm to mocha test/unit.~~
