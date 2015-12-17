@@ -6,6 +6,8 @@
 * **Inject Instance of Logger into all objects and stop passing as deps?**
 * Add back in object name and media type for log system. 
 * **Add API to set buffer pruning at MediaPlayer level. Can not directly assign to const value anymore.  Make sure we expose all static const values that we may need access externally.**
+* Fix Internal Direct COST setting that is now not allowed. 
+     E.g. Look in DOMStorage how we are setting ABR const.   I think this is the only place
 * Make sure all var list are unchained when there is any assignment for consistency. 
 * Add setInstance to add flexibility to Factory E.g Unit test
 * ~~Change Unit test folder structure to confirm to mocha test/unit.~~
