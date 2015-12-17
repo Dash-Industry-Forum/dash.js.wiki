@@ -4,13 +4,13 @@
 * ~~Restore/Fix Frag Abandonment~~
 * ~~Need ProtectionModel Detect system~~
 * Figure out where to put the dash create stuff now that there is not Dash.js file.
-* **Inject Instance of Logger into all objects and stop passing as deps?**
+* ~~**Inject Instance of Logger into all objects and stop passing as deps?**~~
 * Add back in object name and media type for log system. 
 * **Add API to set buffer pruning at MediaPlayer level. Can not directly assign to const value anymore.  Make sure we expose all static const values that we may need access externally.**
 * Fix Internal Direct COST setting that is now not allowed. 
      E.g. Look in DOMStorage how we are setting ABR const.   I think this is the only place
 * Make sure all var list are unchained when there is any assignment for consistency. 
-* Add setInstance to add flexibility to Factory E.g Unit test
+* ~~Add setInstance to add flexibility to Factory E.g Unit test~~
 * ~~Change Unit test folder structure to confirm to mocha test/unit.~~
 * Clean up the unit test helpers folder 
 * ~~Sort out unit test runner for mocha~~
@@ -20,9 +20,9 @@
 * Get BOLA integrated
 
 #####Known Bugs
-* ended event not firing for MultiPeriod Content as of commit 28b1d2f 11/12/15 - this breaks the streamSwitch as it is not called from ended handler. Seeking into next period fires event to switch just fine.
+* ~~ended event not firing for MultiPeriod Content as of commit 28b1d2f 11/12/15 - this breaks the streamSwitch as it is not called from ended handler. Seeking into next period fires event to switch just fine.~~
 * Seeking back into Previous Period and them seeking or allowing the stream to playing back into next period fails.    
-* http://vm2.dashif.org/livesim-dev/periods_20/testpic_2s/Manifest.mpd Live MP does not init and start properly. 
+* ~~http://vm2.dashif.org/livesim-dev/periods_20/testpic_2s/Manifest.mpd Live MP does not init and start properly.~~ 
 * addBufferMetrics buffer target and virtual buffer level needs to be looked at. 
 
 #####Challenges, Changes, and Considerations
