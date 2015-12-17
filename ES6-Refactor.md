@@ -1,6 +1,6 @@
 #####TODO
 * **Need a more advance way to extend objects instead of brut force merge.** 
-* Track issue #947 for new API needs.
+* Track issue https://github.com/Dash-Industry-Forum/dash.js/issues/947 for new API needs.
 * Add back in object name and media type for log system. 
 * Fix Internal Direct COST setting that is now not allowed. 
      E.g. Look in DOMStorage how we are setting ABR const.   I think this is the only place
