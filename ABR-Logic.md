@@ -19,3 +19,5 @@ If our buffer falls below RICH_BUFFER_LEVEL then the buffer based rules do not f
 ## Visual Overview:
 
 https://docs.google.com/drawings/d/16_EztksKjiZSF0HdjR44soAs7x8QewwlqnABnqjhyk4/edit?usp=sharing
+
+![](https://docs.google.com/drawings/d/16_EztksKjiZSF0HdjR44soAs7x8QewwlqnABnqjhyk4/pub?w=1508&amp;h=627)
