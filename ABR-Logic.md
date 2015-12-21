@@ -10,7 +10,11 @@ Basically the adaption logic in dash.js v1.5 is handled by 4 rules (see ABRRules
 
 ## Secondary buffer based rules:
 
-TODO
+**BufferOccupancyRule** is there to override the ThroughputRule when it requests a switch down. This will only happen when we have enough buffer occupancy to absorb a few slower downloads to maintain higher quality to see if we can ride it out until the throughput increases again. Attempt to prevent oscillation.
+
+**InsufficientBufferRule** forces a switch to lowest quality when buffer gets empty. This is a last resort to get data as fast as possible to resume streaming. This rule is just an emergency rule if we stall. 
+
+If our buffer falls below RICH_BUFFER_LEVEL then the buffer based rules do not fire at all.
 
 ## Visual Overview:
 
