@@ -11,3 +11,7 @@ Basically the adaption logic in dash.js v1.5 is handled by 4 rules (see ABRRules
 ## Secondary buffer based rules:
 
 TODO
+
+## Visual Overview:
+
+https://docs.google.com/drawings/d/16_EztksKjiZSF0HdjR44soAs7x8QewwlqnABnqjhyk4/edit?usp=sharing
