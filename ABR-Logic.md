@@ -4,9 +4,9 @@ Basically the adaption logic in dash.js v1.5 is handled by 4 rules (see ABRRules
 
 ## Primary bandwidth based rules:
 
-**ThroughputRule** uses recent past calculated throughput to predict the near future's throughput. We average the last X (3 is default) segments to smooth out some VBR and network variations. This rule is mostly for up switching.
+**ThroughputRule** uses recent past calculated throughput to predict the near future's throughput. We average the last X (default is 3) segments to smooth out some VBR and network variations. This rule is mostly for up switching.
 
-**AbandonRequestsRule** is tracking the real time throughput of each segment download. If the estimated time of download gets significant higher than the segment duration, the algorithm abandons the download instantly and re-downloads the same segment at lower quality trying to prevent buffer underrun error. The new quality should be the best suited based on the real time (not averaged) throughput measurements prior. This rule is mostly for down switching.
+**AbandonRequestsRule** is tracking the real time throughput of each segment download. If the estimated time of download gets significant higher (default is 1.5 x segment duration) than the segment duration, the algorithm abandons the download instantly and re-downloads the same segment at lower quality trying to prevent buffer underrun error. The new quality should be the best suited based on the real time (not averaged) throughput measurements prior. This rule is very important in case of instant bandwidth drops. This rule is mostly for down switching.
 
 ## Secondary buffer based rules:
 
