@@ -1,6 +1,11 @@
 ### [Questions](https://groups.google.com/forum/#!forum/dashjs)
 [Please post questions to dash.js Google Group](https://groups.google.com/forum/#!forum/dashjs)
 
+### Documentation
+ [FAQ](https://github.com/Dash-Industry-Forum/dash.js/wiki/FAQ)
+ [How to Release Dash.js](https://github.com/Dash-Industry-Forum/dash.js/wiki/release-procedure)
+
+
 ### Refactor
 * [Wiki](https://github.com/Dash-Industry-Forum/dash.js/wiki/ES6-Refactor)
 
