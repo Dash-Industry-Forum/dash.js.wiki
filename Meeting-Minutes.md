@@ -15,6 +15,22 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes: December 22nd, 2015 
+Attendees: Will, Dan, Ben, Torbjorn, Jeff.
+
+1. 1.6.0 released Dec 21st. Some support issues around multi-period - suggest known-issue list. Not merged in to master, separate side file, did push minified to CDN storage, Reason is that would cause problems when v.20 arrives from /dev. 
+2. 2.0 to /dev - pushed yesterday. Find features from 1.6.0 to go in. 
+3. vm2.dashif.org not building correctly - missing minified files? Requires instructions on new build process.  @Torbjorn to watch - http://vm2.dashif.org/dash.js/samples/dash-if-reference-player/index.html 
+4. New readme is necessary for /dev.
+5. Documentation - some older pages no longer relevant. Will need to flip on release of 2.0 to master.
+6. Ben - support player - release new UI for reference . Set up meeting on Monday. UI layout of reference player.
+7. Parallel-fetching and use of FETCH api - Akamai will start work in Feb. Loader condensing is for 2.1.
+8. CEA-608 code - can extract 608 captions from media segments in US TV signal, manifest signals that it is present. JS library to parse and interpret these captions. Made in to VTT cues. Made new project under DASHIF on github. Target is 2.0. 708 is more advanced captioning. Current code will not parse this. Not on road-map.
+9. BOLA update - ready to be added to 2.0. Can have current algorithms that can be invoked via API. 
+10. 1.6.0 has 20 new files. DVB error and reporting pack. Candidate for modularization?
+11. Next call for Jan 6th cancelled due to vacations and CES. Next regular call Jan 19th 2016. 
+
+
 ## Minutes: December 8th, 2015 
 Attendees: Will, Dimitry, Lloyd, Torbjorn, 
 
