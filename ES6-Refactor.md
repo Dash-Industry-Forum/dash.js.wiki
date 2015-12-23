@@ -1,10 +1,10 @@
 #####TODO
 * **Need a more advance way to extend objects instead of brut force merge.** 
 * Track issue https://github.com/Dash-Industry-Forum/dash.js/issues/947 for new API needs.
-* Add back in object name and media type for log system. 
+* Add back in object name and media type for log system. (maybe throw error to get stack trace.)
 * Make sure all var list are unchained when there is any assignment for consistency. 
 * Clean up the unit test helpers folder 
-* Make sure there are no unused imports in any class. 
+* ~~Make sure there are no unused imports in any class.~~ 
 * **DOCUMENTATION!!** 
 * Get BOLA integrated
 * ~~Fix Internal Direct COST setting that is now not allowed. E.g. Look in DOMStorage how we are setting ABR const.~~
