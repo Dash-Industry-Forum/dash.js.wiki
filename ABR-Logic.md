@@ -16,7 +16,7 @@ Basically the adaption logic in dash.js v1.5 is handled by 4 rules (see ABRRules
 
 If our buffer falls below RICH_BUFFER_LEVEL then the buffer based rules do not fire at all.
 
-## Visual Overview:
+## Visual overview:
 
 https://docs.google.com/drawings/d/16_EztksKjiZSF0HdjR44soAs7x8QewwlqnABnqjhyk4/edit?usp=sharing
 
