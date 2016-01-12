@@ -15,6 +15,31 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+
+## Minutes: January 12th, 2015 
+Attendees: Will, Dan, Aaron, Torbjorn, Lloyd, Kilroy, 
+
+1. Dan - 2.0 - #980 #970 bugs, enhancing extension points to give parity with dijon. 
+2. Codestyle choices - jscs - formatter - added to grunt. Want task that just builds debug.js -
+3. Naming of minified files for distribution. 
+    * dash.all.min.js -> all code and external libraries
+    * dash.externals.min.js -> only the external libraries
+    * dash.mediaplayer.min.js -> the core mediaplayer including caption support
+    * dash.protection.min.js -> the protection code (DRM for EME)
+    * dash.all.debug.js -> debug version of the above
+    * dash.externals.debug.js -> debug version of the above
+    * dash.mediaplayer.debug.js -> debug version of the above
+    * dash.protection.debug.js -> debug version of the above
+2. LLoyd - issues around improving startup performance with element.currentTime (#998) - if have set currentTime and start playback. LLoyd to issue PR. 
+3. Aaron - sourcemaps - eliminated concat step - browserfy builds core modules, uglify from there. Name problem Factory - matching breaks after minification. 
+2. Ben  - reference player redesign - preview here http://seasidesyndication.com/dash/samples/dash-if-reference-player/index.html
+4. Adaptive algorithm - Kevin, working on two last small issues, push everything by 16th. @Dan - will add API for using new BOLA or traditional. Default will be BOLA. 
+4. Continuous integration - Amazon limited on node version, also ran out of memory. @Dan has a build system, can push to Amazon VI. 
+5. Torbjorn - PR about ES6  - CEA support and parsing. 
+6. Kilroy - what is costing so much code in content protection module? 30kB  - 3 versions of spec, interface to unify three models, then separate key systems, 20 files. @greg - knows best. 
+4. Time of call - proposal to move to 08h00 PST to accommodate European attendees more easily. @Will to issue Doodle. 
+
+
 ## Minutes: December 22nd, 2015 
 Attendees: Will, Dan, Ben, Torbjorn, Jeff.
 
