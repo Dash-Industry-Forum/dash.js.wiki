@@ -15,6 +15,21 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes: January 12th, 2015 
+Attendees: Will, Aaron, Dave, Dan, Kilroy, Tobbe, 
+
+1. Dan - issue list growing - tracking problems. Multi-period bugs - Aaron got grunt working with maps. Working on API for settable properties for mediaPlayer. Bufferpruning, retryattempts, min bufferTime etc. 
+2. dashjs.MediaPlayer - to avoid global namespace collisions. As we externalize more content, more chance for problems. @Dan @Aaron to address offline. 
+3. Dave - LLyod working through 1.6.0 - Dave working for reporting. Report pack should be plugged in. How do we know if code has been loaded? Separate calls about plugins? 
+4. CEA 608 - made PR , added ability to add library dynamically. How detect if scripts are loaded? 
+2. Bug scrub for 2.0? - @Dan will do today. 
+2. https://github.com/Dash-Industry-Forum/dash.js/issues/1028 - quality switching not loading higher qualities. Should be set to default. 
+3. https://github.com/Dash-Industry-Forum/dash.js/issues/976  - firefox playback - 3 different issues #1 has been reported to Envivio and confirmed by Kilroy. #2 is not valid #3 need to be looked at more. 
+4. https://github.com/Dash-Industry-Forum/dash.js/issues/1018 - seeking while paused. BBC has one-liner fix. LLoyd list of things to do. Turn on by default. 
+5. Dan - Live sim capabilities - @Will  to create list of test vectors for QA. 
+6. Code freeze by 29th  - testing and voting Feb 12th. 
+
+
 
 ## Minutes: January 12th, 2015 
 Attendees: Will, Dan, Aaron, Torbjorn, Lloyd, Kilroy, 
