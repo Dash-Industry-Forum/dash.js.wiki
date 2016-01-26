@@ -28,5 +28,8 @@ http://vm2.dashif.org/livesim/mup_30/testpic_2s/Manifest.mpd
 7. SegmentTimeline
 http://vm2.dashif.org/livesim-dev/segtimeline_1/testpic_2s/Manifest.mpd
 
-8. Multi-period segmentTemplate
+8. Live Multiple Fragmented Text Tracks
+http://vm2.dashif.org/livesim-dev/testpic_2s/multi_subs.mpd
+
+9. Multi-period segmentTemplate
 http://vm2.dashif.org/livesim/periods_30/testpic_2s/Manifest.mpd
