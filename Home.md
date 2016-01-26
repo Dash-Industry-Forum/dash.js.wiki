@@ -1,5 +1,6 @@
 <img src="https://cloud.githubusercontent.com/assets/2762250/7824984/985c3e76-03bc-11e5-807b-1402bde4fe56.png" width="400">
 
+<b>[BOLA: Near-Optimal Bitrate Adaptation for Online Videos](http://arxiv.org/abs/1601.06748)</b> 
 
 <b>Note Dec 23rd 2015</b>  The ES6 Refactor has been merged into dev branch and is open for PR requests again.  If you have and existing PR please close, refactor it and re-issue the PR against dev. 
 
