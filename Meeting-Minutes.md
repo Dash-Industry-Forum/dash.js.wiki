@@ -15,6 +15,24 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+
+## Minutes: February 2nd 2016
+Attendees: Will, Kevin, Dan, Tobbe, Bart, 
+
+1. Dan status - 2.0 - fixed bugs. # main bugs remaining for 2.0 - #1033 - multiperiod. also #1088 around live stream playback. Documentation will be prepared once RC1 is out. 
+2. Some PRs - ATSC  - Waqar has tested and prepared #1100 
+3. Tobbe - timedtext PR, has made implementation for WebVTT for 2.1, updated isoboxer. 
+2. BOLA update - Kevin - new algorithm for buffering based on buffer occupancy. Will add an API for its use. Add it on by default? Suggest off for default for 2.0 and then true for 2.1 ? Startup issue, played long time in low quality, new heuristic, uses throughput for start-up. Working on 2.0 code, downloading fragment out of order. Also live edge work. End of week should be working well. Need to add to DASH IF ref player . 
+3. Browserstack - Dan - testing. Subscription service, free for opensource, will have access for testing and automation. Full access. Will allow to test across browsers. Dan only done manual testing, Lloyd has automation. 
+4. CI on builds.  Dan has box under desk. Stand both up - vm2 and akamai nightly reference. 
+3. Ben - new version of reference player http://seasidesyndication.com/dash/samples/dash-if-reference-player/index.html
+4. Planning for NAB? - Bart. 6 week intervals, 4 weeks dev, 2 weeks, testing. Looks like 2.1 should be ready 
+5. Timeline for 2.0  - RC1 Feb 4th late at night, Feb 12th for release . @Will to publish. All due by 8pm Thur 4th. No new features. 
+5. Face-to-face meeting will be May 19th in Europe, either Munich or Amsterdam. Co-located with DASH IF f2f meeting on 17/18th. The Fraunhofer MWS was cancelled for 2016 so we are shifting venues. 
+
+
+
+
 ## Minutes: January 12th, 2015 
 Attendees: Will, Aaron, Dave, Dan, Kilroy, Tobbe, 
 
