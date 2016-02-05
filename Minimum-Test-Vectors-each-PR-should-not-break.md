@@ -8,13 +8,16 @@ http://rdmedia.bbc.co.uk/dash/ondemand/testcard/1/client_manifest-events.mpd
 2. SegmentBase  - ondemand profile
 http://dash.edgesuite.net/dash264/TestCases/1a/sony/SNE_DASH_SD_CASE1A_REVISED.mpd
 
-3. Fragmented Text
+3. SegmentTimeline
+http://demo.unified-streaming.com/video/ateam/ateam.ism/ateam.mpd
+
+4. Fragmented Text
 http://vm2.dashif.org/dash/vod/testpic_2s/multi_subs.mpd
 
-4. External caption file
+5. External caption file
 http://dash.edgesuite.net/akamai/test/caption_test/ElephantsDream/elephants_dream_480p_heaac5_1.mpd
 
-5. Multi-period
+6. Multi-period
 http://dash.edgesuite.net/dash264/TestCases/5a/1/manifest.mpd 
 
 **LIVE playback**
