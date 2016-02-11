@@ -16,8 +16,9 @@
   * Title release Dash.js vX.X.X
   * Add Release Notes created before hand.
   * Save as Draft for now.
-* Ask Will Law to pull master and run grunt to build JSDocs with cmd "grunt jsdoc"
+* Ask Will Law to pull master and run "grunt release" to build JSDocs with cmd "grunt jsdoc"
   * Ask Will to upload JSDoc and Min files to cdn.dashif.org under vx.x.x
+  * Ask Will to upload Dash.js Reference player to Dash IF website and update the archive index page. 
 * Publish Release by going to saved draft and clicking publish. 
 * Get Tag release URL and Send out official Dash.js Release Email (Template Below)
 * Delete All RC Branches for cleanup
