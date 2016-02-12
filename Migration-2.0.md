@@ -155,16 +155,18 @@ As mentioned above, we now transpile and prepare the code for present day browse
 * We deploy all the dist files to cdn.dashjs.org/<VERSION>/<FILE>.js. 
 * ```http://``` and ```https://``` are both available.  
 * We generate source maps for all the files below.  
+
 ###### Minified
 * dash.all.min.js
 * dash.mediaplayer.min.js
 * dash.protection.min.js
 * dash.reporting.min.js
+
 ###### Debug
 * dash.all.debug.js
 * dash.mediaplayer.debug.js
 * dash.protection.debug.js
- * dash.reporting.debug.js
+* dash.reporting.debug.js
 
 
 ``` Authored by Dan Sparacio - February 12th 2016```
