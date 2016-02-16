@@ -17,6 +17,27 @@ India Toll Free 18004191191
 
 
 ## Minutes: February 2nd 2016
+Attendees: Will, Dan, Aaron, Kevin, Torbjorn, Lloyd, Kilroy, Bart, 
+
+1. Dan - 2.0 released on Friday. https://github.com/Dash-Industry-Forum/dash.js/releases/tag/v2.0.0 Multi-period known issue. Thanks to Dan for all the organization behind this release and to the 16 people who contributed. 
+2. Virtual buffer - were scheduling ahead many segments. Would like to remove for 2.1 as we only load one segment at a time and this may simplify mulit-period support. 
+2. TTML rendering div issue - EBU live sim stream and CEA broken in 2.0 due to fix which enabled captioning for other caption types. 
+3. Browserstack available - if you would like access to a login in order to set-up some tests, please ask Dan. BBC have tests already written which we are welcome to copy. 
+2. Kevin - new code fixes oscillations in startup, also buffer growing. Getting equivalent perf to throughput rule. Issue with DASHHandler. Will submit PR. 
+2. #1173 - Consider changing main file / publishing to NPM. Some will want compiled source, some raw source. @Aaron to look and reply to thread. 
+3. #1170, #1168, #1164 - issues around subtitling. 
+4. #1174 - Hangs in Edge. Dan tested via Browserstack  - seems to work. Will oook more. @Kilroy offered to have any issues with Edge followed up. 
+5. 2.1  release will look at these features and bugs:
+    1. Fix subtitling - Segmented WebVTT, CEA and EBUT-TT rendering. 
+    1. Common loader class = abstract all XHR request. 
+    1. Multiple BaseURL support
+    1. Fix Multi-period support
+    1. Remove Virtual Buffer for multi-period. 
+    1. BOLA improvements. 
+6. Next sprint - 6 week release  - 4 weeks dev, 2 weeks testing. Code Freeze April 4th. Release Fri April 15th. Todo - set date on github repository. 
+7. F2f May 19th - Munich. 
+
+## Minutes: February 2nd 2016
 Attendees: Will, Kevin, Dan, Tobbe, Bart, 
 
 1. Dan status - 2.0 - fixed bugs. # main bugs remaining for 2.0 - #1033 - multiperiod. also #1088 around live stream playback. Documentation will be prepared once RC1 is out. 
