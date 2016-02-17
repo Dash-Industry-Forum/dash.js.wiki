@@ -27,7 +27,6 @@
 * [Captioning VTT](http://vm2.dashif.org/dash.js/samples/captioning/caption_vtt.html)
 * [Captioning EBU-TT-D](http://dashif.org/reference/players/javascript/v1.5.0/samples/dash-if-reference-player/?mpd=http://rdmedia.bbc.co.uk/dash/ondemand/elephants_dream/1/client_manifest-all.mpd)
 * [Optimized for Debugging EME Application](http://vm2.dashif.org/dash.js/samples/dash-if-reference-player/eme.html)
-* [Kaltura Sample](http://kgit.html5video.org/pulls/442/modules/EmbedPlayerDash/tests/Dash.qunit.html)
 * [Fraunhofer Fokus Sample](http://se-mashup.fokus.fraunhofer.de:8080/ad-insertion)
 * [Akamai Sample](http://mediapm.edgesuite.net/dash/public/support-player/current/index.html)
 
