@@ -2,6 +2,7 @@
 [Please post questions to dash.js Google Group](https://groups.google.com/forum/#!forum/dashjs)
 
 ### Documentation
+* [Dash.js 2.0 Migration Doc](https://github.com/Dash-Industry-Forum/dash.js/wiki/Migration-2.0)
 * [FAQ](https://github.com/Dash-Industry-Forum/dash.js/wiki/FAQ)
 * [How to Release Dash.js](https://github.com/Dash-Industry-Forum/dash.js/wiki/release-procedure)
 
