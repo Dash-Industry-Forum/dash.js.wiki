@@ -58,7 +58,7 @@ https://cdn.dashjs.org/v[VERSION HERE]/dash.debug.js
 https://cdn.dashjs.org/v[VERSION HERE]/dash.min.js
 
 The latest docs are also available here:
-http://cdn.dashjs.org/latest/jsdocs/MediaPlayer.html
+http://cdn.dashjs.org/latest/jsdoc/MediaPlayer.html
 
 DASH-IF Hosted Player:
 http://dashif.org/reference/players/javascript/v[VERSION HERE]/samples/dash-if-reference-player/index.html
