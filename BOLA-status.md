@@ -1,5 +1,11 @@
-PR 1175 avoids redownloading fragments when the quality changes, avoiding an issue that was hurting performance.
-https://github.com/Dash-Industry-Forum/dash.js/pull/1175
+Latest performance fixes in
+https://github.com/Dash-Industry-Forum/dash.js/pull/1191
 
 ### Issue Tracker
 1. https://github.com/Dash-Industry-Forum/dash.js/issues/1152
+
+### Other Known Issues
+* Needs fix to work well in multiperiod.
+* Does not yet consider downloading at a lower quality for quicker seeking.
+* Assumes buffer target is 12s — this is the case in vanilla dash.js but might be different in other projects.
+* Abandonment is not active during startup (first few fragments).
