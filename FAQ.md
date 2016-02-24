@@ -1,5 +1,6 @@
 ### Codecs ###
 * Safari does not support AVC3
+* https://github.com/Dash-Industry-Forum/dash.js/issues/546#issuecomment-101721084
 
 
 ### Flow Chart Diagrams
