@@ -16,7 +16,7 @@ India Local +91 80 66251711
 India Toll Free 18004191191
 
 
-## Minutes: February 2nd 2016
+## Minutes: February 16th 2016
 Attendees: Will, Dan, Aaron, Kevin, Torbjorn, Lloyd, Kilroy, Bart, 
 
 1. Dan - 2.0 released on Friday. https://github.com/Dash-Industry-Forum/dash.js/releases/tag/v2.0.0 Multi-period known issue. Thanks to Dan for all the organization behind this release and to the 16 people who contributed. 
