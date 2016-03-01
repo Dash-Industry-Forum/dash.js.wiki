@@ -16,6 +16,14 @@ India Local +91 80 66251711
 India Toll Free 18004191191
 
 
+## Minutes: March 1st 2016
+Attendees: Will, Kilroy, Gaylin, 
+
+1. Summarized last call for attendees. 
+2. Kilroy working on trying to simplify EME licensing handling. Work for key rotation use case. Trying to find combination of coding constraints, signal licenses only in manifest. Make it more simple for dash.js. 
+3. Clear-key DASH - what is it? With envelope encryption, decrypted by player. With sample encyrption, intended for content protection, samples entrusted to secure media pipeline. 
+
+
 ## Minutes: February 16th 2016
 Attendees: Will, Dan, Aaron, Kevin, Torbjorn, Lloyd, Kilroy, Bart, 
 
