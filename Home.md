@@ -61,23 +61,17 @@ If you just want a DASH player to use and don't need to see the code or commit t
 
 Put the following code in your web page
 
-`<script src="http://cdn.dashjs.org/latest/dash.all.js"></script>`
-
-   `...`
-
-   `<body onLoad="Dash.createAll()">`
-
+```html
+<script src="http://cdn.dashjs.org/latest/dash.all.js"></script>
+   ...
+   <body onLoad="Dash.createAll()">
       <div>
-
          <video class="dashjs-player" autoplay preload="none" controls="true">
-
             <source src="http://dash.edgesuite.net/envivio/Envivio-dash2/manifest.mpd" type="application/dash+xml"/>
-
          </video>
-
       </div>
-
-`</body>`
+</body>
+```
 
 Then place your page under a web server (do not try to run from the file system) and load it via http in a MSE-enabled browser. The video will start automatically. Switch out the manifest URL to your own manifest once you have everything working. If you prefer to use the latest code from this project (versus the last tagged release) then download dash.all.js file from the development/dist folder, mount it on a web server and change your script tag to refer to it.
 
@@ -89,72 +83,49 @@ View the /samples folder for many other examples of embedding and using the play
 
 Create a video element somewhere in your html. For our purposes, make sure to set the controls property to true.
 
-`<video id="videoPlayer" controls="true"></video>`
+```html
+<video id="videoPlayer" controls="true"></video>
+```
 
 Now comes the good stuff. We need to create a dash context. Then from that context we create a media player, initialize it, attach it to our "videoPlayer" and then tell it where to get the video from. We will do this in an anonymous self executing function, that way it will run as soon as the page loads. So, here is how we do it:
 
-   `(function(){`
-
-      var url = "http://dash.edgesuite.net/dash264/TestCases/1c/qualcomm/2/MultiRate.mpd";
-
-      var context = new Dash.di.DashContext();
-
-      var player = new MediaPlayer(context);
-
-      player.startup();
-
-      player.attachView(document.querySelector("#videoPlayer"));
-
-      player.attachSource(url);
-
-   `})();`
+```js
+(function(){
+   var url = "http://dash.edgesuite.net/dash264/TestCases/1c/qualcomm/2/MultiRate.mpd";
+   var context = new Dash.di.DashContext();
+   var player = new MediaPlayer(context);
+   player.startup();
+   player.attachView(document.querySelector("#videoPlayer"));
+   player.attachSource(url);
+})();
+```
 
 When it is all done, it should look similar to this:
 
-   `<!doctype html>`
-
-   `<html>`
-
-      <head>
-
-         <title>Dash.js Rocks</title>
-
-      </head>
-
-      <body>
-
-         <div>
-
-            <video id="videoPlayer" controls="true"></video>
-
-         </div>
-
-         <script src="yourPathToDash/dash.all.js"></script>
-
-         <script>
-
-            (function(){
-
-               var url = "http://dash.edgesuite.net/akamai/test/caption_test/ElephantsDream/elephants_dream_480p_heaac5_1.mpd";
-
-               var context = new Dash.di.DashContext();
-
-               var player = new MediaPlayer(context);
-
-               player.startup();
-
-               player.attachView(document.querySelector("#videoPlayer"));
-
-               player.attachSource(url);
-
-            })();
-
-         </script>
-
-      </body>
-
-   `</html>`
-
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Dash.js Rocks</title>
+  </head>
+  <body>
+    <div>
+      <video id="videoPlayer" controls="true"></video>
+    </div>
+    <script src="yourPathToDash/dash.all.js"></script>
+    <script>
+      (function(){
+          var url = "http://dash.edgesuite.net/akamai/test/caption_test/ElephantsDream/elephants_dream_480p_heaac5_1.mpd";
+          var context = new Dash.di.DashContext();
+          var player = new MediaPlayer(context);
+          player.startup();
+          player.attachView(document.querySelector("#videoPlayer"));
+          player.attachSource(url);
+      })();
+    </script>
+  </body>
+</html>
+```
 
 ***
 
