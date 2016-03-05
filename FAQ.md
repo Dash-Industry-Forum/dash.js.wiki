@@ -1,5 +1,5 @@
 ### Codecs ###
-* Safari does not support AVC3
+* Safari/IE11 does not support AVC3
 * https://github.com/Dash-Industry-Forum/dash.js/issues/546#issuecomment-101721084
 
 
