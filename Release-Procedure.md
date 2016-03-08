@@ -40,22 +40,9 @@ The “latest” branch will be updated with each release to point to the latest
 The branches tagged with a specific release will never change once archived. 
 
 Latest:
-http://cdn.dashjs.org/latest/dash.all.js
-http://cdn.dashjs.org/latest/dash.debug.js
-http://cdn.dashjs.org/latest/dash.min.js
-
-https://cdn.dashjs.org/latest/dash.all.js
-https://cdn.dashjs.org/latest/dash.debug.js
-https://cdn.dashjs.org/latest/dash.min.js
-
+Need URLS FROM WILL
 v[VERSION HERE]
-http://cdn.dashjs.org/v[VERSION HERE]/dash.all.js
-http://cdn.dashjs.org/v[VERSION HERE]/dash.debug.js
-http://cdn.dashjs.org/v[VERSION HERE]/dash.min.js
-
-https://cdn.dashjs.org/v[VERSION HERE]/dash.all.js
-https://cdn.dashjs.org/v[VERSION HERE]/dash.debug.js
-https://cdn.dashjs.org/v[VERSION HERE]/dash.min.js
+Need URLS FROM WILL
 
 The latest docs are also available here:
 http://cdn.dashjs.org/latest/jsdoc/MediaPlayer.html
