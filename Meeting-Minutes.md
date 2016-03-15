@@ -16,6 +16,19 @@ India Local +91 80 66251711
 India Toll Free 18004191191
 
 
+## Minutes: March 15th 2016
+Attendees: Will, Dan, Lloyd, Kilroy, 
+
+1. Dan - summary - re-establishing nightly build of /dev on EC2. Last week focusing on seeking. Seek close to end, may not append last fragment. Noticed other issues with seeking. Committed CR with changes. Time is now only modified in a single location. Fixed #s starting attribute. Segment Timeline fix in too. Multi-period playback - Chrome - working in stable build. IN FF/IE/Edge, seeks in to periods, does not linearly play because end event is not firing. 
+2. LLoyd - working on 2.0 in to player that have. Reset should be functional. When resetting while playback still hapenning. Using attachSource while prior content is playing. Helping Dave with baseURL implementation as per DVB-DASH. 
+3. Question from Kilroy - is it re-initialized on a bit stream switch? Dan - yes. If bitstream switching set true in AdaptionSet. not necessary.  Suggest to take advantage of it as may cause problems. Use case for live. @Will to open issue. Bitstream switching 1) VOD content 2) AVC3 every IDR has parameter set, bitstream switching flag set to true, then do not need to re-initialize. Expect to see more of this is because AVC3 is easy conversion from MpegTS. 
+4. Kilroy - EME spec is fluid - W3C is trying lock down for publication in June. Kilroy trying to simplify player requirements. Shift to in-band licenses. Today, decoder will pass pssh up to player, player pass back to CDM. Removes burden of player having to parse pssh boxes. 
+2. Regarding "https://github.com/Dash-Industry-Forum/DASH-IF-IOP/issues/74#issuecomment-196891746"  - How does the player know the @ContentType when it is not added to the AdaptationSet? Selection algorithm, select groups based on contentType, possible for . Group selection is not yet implemented. Not required for playback. 
+3. BBC Browserstack tests failing - playback does not seem to start. FF seems happy, other browsers seem to fail. 
+4. Face-to-face meeting - 21 registrations so far. 
+5. Dan - feedback on BOLA from LLoyd, reasonably good. #1204 issue. 
+
+
 ## Minutes: March 1st 2016
 Attendees: Will, Kilroy, Gaylin, 
 
