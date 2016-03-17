@@ -62,7 +62,7 @@ If you just want a DASH player to use and don't need to see the code or commit t
 Put the following code in your web page
 
 ```html
-<script src="http://cdn.dashjs.org/latest/dash.all.js"></script>
+<script src="//cdn.dashjs.org/latest/dash.all.min.js"></script>
    ...
    <body onLoad="Dash.createAll()">
       <div>
