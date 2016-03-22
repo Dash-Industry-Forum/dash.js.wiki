@@ -13,6 +13,8 @@
 
 For an up-to-date view as to the state of MSE support in browsers, look [here](http://caniuse.com/#search=mse).
 
+We have a voice-call every two weeks to discuss issues/features/enhancements with the project. Look here for [details and global dial-in numbers](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-Minutes). 
+
 ***
 
 ## dash.js License
