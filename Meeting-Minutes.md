@@ -16,6 +16,21 @@ India Local +91 80 66251711
 India Toll Free 18004191191
 
 
+
+## Minutes: March 29th 2016
+Attendees: Will, Dan, 
+
+1. Stability - number of bugs fixed this week around live seeking and startup. Multi-period support has improved. Track selection regressed and will be fixed for 2.1
+2. PR for baseURL support. Waqar is sending over live-sim and VOD baseURL content to test against. 
+2. Dan has IE11/Edge Windows test system established. Edge is pretty solid - most issues are seen in IE11. 
+3. Face-to-face meeting - currently 22 registrations out of 30. Link is http://dashjs-munich-2016.eventbrite.com/. @Will to send out a reminder and also establish a agenda page for topics to be covered. One topic from this week is debate on the live edge boundaries-  time target, segment target, how close to DVRwindow edges? Also, pick time for call that is more Euro centric. 
+4. Issue - https://github.com/Dash-Industry-Forum/dash.js/issues/1205  - also #1206 - Dan trying to repro.
+5. IRT and ARD reference streams - retest under 2.1 nightly. @Will to notify IRT for re-evaluation. 
+5. @Will is working on a new controllable UI implementation that includes a buffer bar. 
+6. SetLiveDelay (in seconds) coming in as new API
+4. 2.1 release - code freeze and RC1 on Wed 6th April on release April 15th. 
+
+
 ## Minutes: March 15th 2016
 Attendees: Will, Dan, Lloyd, Kilroy, 
 
