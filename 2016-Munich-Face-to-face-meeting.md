@@ -14,5 +14,6 @@ Please add your proposed agenda items to the list below. The actual order will b
 
 1. APIS for playing back from live - time vs segment. Discuss minimum APIs necessary and default values. 
 2. baseURL - discuss segment retry APIs and priorities. Establish consensus around which fail-over schemes should be offered and the APIs necessary to sustain those. 
-3. Demo from 
+3. Demo by Technische Universitaet Berlin, who have developed a low delay live streaming adaptation algorithm.
 4. Competitive discussion - dash.js vs Shaka vs Bitmovin. Where is dash.js behind? Where does it need to improve? 
+5. Support for webM via webm.js  - not compatible with current dash.js (#1301). Should we continue support? Who is interested in working on this initiative?
