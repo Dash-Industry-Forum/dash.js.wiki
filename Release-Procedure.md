@@ -50,6 +50,9 @@ http://cdn.dashjs.org/latest/jsdoc/MediaPlayer.html
 DASH-IF Hosted Player:
 http://dashif.org/reference/players/javascript/v[VERSION HERE]/samples/dash-if-reference-player/index.html
 
+Samples Page
+http://dashif.org/reference/players/javascript/v2.1.0/samples/index.html
+
 Release Notes [VERSION HERE]
 [ADD NOTES HERE]
 </pre>
