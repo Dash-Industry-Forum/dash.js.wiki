@@ -39,13 +39,44 @@ The latest minified files have been hosted on a global CDN and are free to use i
 The “latest” branch will be updated with each release to point to the latest content. 
 The branches tagged with a specific release will never change once archived. 
 
-Latest:
-Need URLS FROM WILL
-v[VERSION HERE]
-Need URLS FROM WILL
+Latest - accessible via both http: and https:
+
+ALL:
+http://cdn.dashjs.org/latest/dash.all.min.js
+http://cdn.dashjs.org/latest/dash.all.debug.js
+
+MediaPlayer:
+http://cdn.dashjs.org/latest/dash.mediaplayer.min.js
+http://cdn.dashjs.org/latest/dash.mediaplayer.debug.js
+
+Metrics Reporting:
+http://cdn.dashjs.org/latest/dash.reporting.min.js
+http://cdn.dashjs.org/latest/dash.reporting.debug.js
+
+Protection:
+http://cdn.dashjs.org/latest/dash.protection.min.js
+http://cdn.dashjs.org/latest/dash.protection.debug.js
+
+v2.1.0 - accessible via both http: and https
+
+ALL:
+http://cdn.dashjs.org/v2.1.0/dash.all.min.js
+http://cdn.dashjs.org/v2.1.0/dash.all.debug.js
+
+MediaPlayer:
+http://cdn.dashjs.org/v2.1.0/dash.mediaplayer.min.js
+http://cdn.dashjs.org/v2.1.0/dash.mediaplayer.debug.js
+
+Metrics Reporting:
+http://cdn.dashjs.org/v2.1.0/dash.reporting.min.js
+http://cdn.dashjs.org/v2.1.0/dash.reporting.debug.js
+
+Protection:
+http://cdn.dashjs.org/v2.1.0/dash.protection.min.js
+http://cdn.dashjs.org/v2.1.0/dash.protection.debug.js
 
 The latest docs are also available here:
-http://cdn.dashjs.org/latest/jsdoc/MediaPlayer.html
+http://cdn.dashjs.org/latest/jsdoc/index.html
 
 DASH-IF Hosted Player:
 http://dashif.org/reference/players/javascript/v[VERSION HERE]/samples/dash-if-reference-player/index.html
