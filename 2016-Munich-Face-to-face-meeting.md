@@ -1,7 +1,10 @@
 ### General
 The 2016 European face-to-face meeting is being held  This meeting is the European face-to-face meeting of the dash.js project on GitHub. This meeting is open to all dash.js contributors, committers and interested parties to present/discuss architectural, feature, scope and planning input for the project. The meeting is free to attend. Lunch will be provided.
 
-This meeting is being hosted by Maxdome at Medienallee 4 - , 85774Unterföhring, Germany. Registration is necessary at http://dashjs-munich-2016.eventbrite.com/. 
+
+**When:** May 19, 2016
+**Where:** Medienallee 4 - 85774 Unterföhring, Germany - View Map
+
 
 * 08:30 - 09:00 – REGISTRATION, WELCOME COFFEE
 * 09:00 - 12:30 – MORNING SESSION
