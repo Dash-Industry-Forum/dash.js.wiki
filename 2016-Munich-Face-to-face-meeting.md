@@ -3,6 +3,8 @@ The 2016 European face-to-face meeting of the dash.js project on GitHub. This me
 
 Thanks to [Maxdome](http://www.maxdome.de/) for hosting this event.
 
+**Registration:** Please register your attendance at [Eventbrite](http://dashjs-munich-2016.eventbrite.com/). 
+
 **Where:** Medienallee 4 - 85774 Unterföhring, Germany - View Map
 
 **When:** May 19, 2016
