@@ -22,7 +22,7 @@
 * Publish Release by going to saved draft and clicking publish. 
 * Get Tag release URL and Send out official Dash.js Release Email (Template Below)
 * Delete All RC Branches for cleanup
-* Update NPM https://www.npmjs.com/package/dashjs
+* Update NPM https://www.npmjs.com/package/dashjs - Just go to package.json in dash.js in type "npm publish"
 
 
 ##### Email Template 
