@@ -25,4 +25,5 @@ Please add your proposed agenda items to the list below. The actual order will b
 5. Support for webM via webm.js  - not compatible with current dash.js (#1301). Should we continue support? Who is interested in working on this initiative?
 6. VirtualBuffer - proposal for removal. Why? What benefits? Can it be replaced with a mapping class that maps time ranges/bitrates/resolutions. 
 7. Allow fast bitrate switching - fetch next segment ahead of playhead rather than front of buffer. Rules for doing this. 
-8. Under what conditions when switching periods can we re-use the SourceBuffers and thereby achieve a seamless switch? How to add this feature to existign workflow?
+8. Under what conditions when switching periods can we re-use the SourceBuffers and thereby achieve a seamless switch? How to add this feature to existign workflow? Use of AVC3 in particular is of interest here. 
+9. Set minimum requirements for anyone saying "dash.js doesn't work" on github or slack. Example's: provide a public mpd and clear steps to problem reproduction, provide the mpd (even if its not public), provide the relevant portions of the console log, provide the exact code branch/build/fork you are referencing etc. 
