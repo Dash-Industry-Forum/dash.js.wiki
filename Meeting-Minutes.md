@@ -15,6 +15,21 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes: April 26 2016
+Attendees: Will, Dan, Tobbe, Lloyd, 
+
+1. 2.1.1 patch released - thanks Lloyd for patch. Need improved testing to avoid RC errors making it to release. 
+2. Dave - experimenting with Google closure compiler. Stricter so issued PR to accommodate that. Found a looping dependency - good for code cleanup. 
+3. Lloyd - looking at live streams 24x7 with 3hr rewind window, #1355 DVR play metrics. 
+4. @Will - add Lloyd and Dave to project admin. 
+2. Quality assurance projects - why not use real mediasource? Not part of DOM in test environment. @Dan to investigate during next sprint. 
+3. New template for issue reporting - in place, will discuss text changes during f2f. 
+4. Buffer pruning timer does not stop reliably - we added to validate. Perhaps improve log lines around buffer pruning?
+5. Timer at 50ms: new issue raised by Lloyd. Artifact from the past and can be removed and replaced with a more sensible interval for metrics generation. 
+6. Extensiblity - how much effort to put in? 
+7. For next sprint, Dan wants to look at removing virtual buffer, plus fast quality switching. 
+4. Sprint planning for 2.2: let interested parties add issues to 2.2 milestone by Fri. Code Freeze 9th, Release 23rd. 
+5. F2F - sold out. Book your hotels. See you in Munich!
 
 
 ## Minutes: March 29th 2016
