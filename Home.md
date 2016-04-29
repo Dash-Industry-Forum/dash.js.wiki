@@ -27,7 +27,7 @@ Before you get started, please read the [Dash.js v2.0 Migration Document](https:
 
 Full [API Documentation ](http://cdn.dashjs.org/latest/jsdoc/index.html) is available describing all public methods, interfaces, properties, and events.
 
-For help, join our [email list](https://groups.google.com/d/forum/dashjs) and read our [wiki](https://github.com/Dash-Industry-Forum/dash.js/wiki).
+For help, join our [email list](https://groups.google.com/d/forum/dashjs), [Slack Channel](https://dashif-slack.azurewebsites.net/) and read our [wiki](https://github.com/Dash-Industry-Forum/dash.js/wiki).
 
 We also have [mounted players ready to test against](http://dashif.org/reference/players/javascript/) if you want to try out your manifest without writing any Javascript. 
 
