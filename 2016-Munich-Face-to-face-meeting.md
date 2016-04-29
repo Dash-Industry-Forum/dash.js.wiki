@@ -31,4 +31,4 @@ Please add your proposed agenda items to the list below. The actual order will b
 11. Best practice-guide for set up broadcast main/backup (=failover-scenarios) for Encoder -> CDN -> Player.
 12. Over-view of BrowserStack based dash.js' test framework (only if this was not discussed in the Dec face-to-face)
 13. Discuss and agree on issue submission template. 
-14. Ad Insertion demo by Fraunhofer Fokus
+14. Ad Insertion demo by Fraunhofer FOKUS
