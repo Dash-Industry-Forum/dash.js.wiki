@@ -32,3 +32,4 @@ Please add your proposed agenda items to the list below. The actual order will b
 12. Over-view of BrowserStack based dash.js' test framework (only if this was not discussed in the Dec face-to-face)
 13. Discuss and agree on issue submission template. 
 14. Ad Insertion demo by Fraunhofer FOKUS
+15. Contrib/webmjs - who is interested in maintaining? Should we retain support for webm? 
