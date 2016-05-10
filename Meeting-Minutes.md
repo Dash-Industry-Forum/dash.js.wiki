@@ -1,4 +1,4 @@
-This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second **Tuesday** from Feb 17th 2015 at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: 482202
+This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second **Tuesday** from Feb 17th 2015 at 10:00-10:45 AM PST. Dial in number is 1-888-421-0060 PIN: "NDgyMjAy" (decode from base64 to get numeric PIN)
 
 USA Toll Free 1-888-421-0060
 USA / International 1-617-444-4901
