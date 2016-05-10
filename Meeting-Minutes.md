@@ -15,6 +15,19 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+
+## Minutes: May 10, 2016
+Attendees: Will, Dan, Lloyd, 
+
+1. Dan - buffer grows to 12s and we append at end of buffer. Can we speed this up? Yes. Beyond buffer pruning, do not serve lower quality cached content. Small amount of code, in validate loop, if 12 buffer, will replace segment one ahead of playhead. Will allow us to have larger stable buffer targets without sacrificing switch time to better quality. If you seek back, will replace going forward. New switch start and switch_complete events. 
+2. Lloyd - want seek to be quick. Consider what happens if loading a replacement fragment fails. Need to check abandonment logic. 
+3. LLoyd - reminder of segments not being returned. Set global timeout on requests - media requests by type. Submitted PR for dealing for DVR Window to report available segments. Fast connection with high latency will abandon prematurely. 
+4. MMSys papers gave two new options for ABR algorithms - would like Kevin to evaluate with respect to BOLA. 
+5. Face-to-face meeting next week in Munich. 
+
+
+
+
 ## Minutes: April 26 2016
 Attendees: Will, Dan, Tobbe, Lloyd, 
 
