@@ -12,6 +12,8 @@ Thanks to [Maxdome](http://www.maxdome.de/) for hosting this event.
 * 08:30 - 09:00 – REGISTRATION, WELCOME COFFEE
 * 09:00 - 12:30 – MORNING SESSION
 
+    * Welcome - introductions
+
     * Feature discussions
 
         * Demo - FastSwitch Demo and discussion - Allow fast bitrate switching - fetch next segment ahead of playhead rather than front of buffer. Rules for doing this. 
@@ -24,6 +26,7 @@ Thanks to [Maxdome](http://www.maxdome.de/) for hosting this event.
         * Demo by Technische Universitaet Berlin, who have developed a low delay live streaming adaptation algorithm.
         * Under what conditions when switching periods can we re-use the SourceBuffers and thereby achieve a seamless switch? How to add this feature to existign workflow? Use of AVC3 in particular is of interest here. 
         * Support for webM via webm.js  - not compatible with current dash.js (#1301). Should we continue support? Who is interested in working on this initiative? Should we retain support for webm? 
+        * Accessibility - what can/should/must dash.js do to support W3C accessibility guidelines? 
         * Competitive discussion - dash.js vs Shaka vs Bitmovin. Where is dash.js behind? Where does it need to improve? 
 
 
@@ -40,9 +43,14 @@ Thanks to [Maxdome](http://www.maxdome.de/) for hosting this event.
         * Content protection - should architecture be changed? Proposal from Sander, comments from Loke and Bernhard. Can we stop supporting the older EME implementations? Does FF support of Widevine allow us to simplify the code?
         * dash.js use by W3C for EME - briefing. 
 
-    * Project  (docs, organization, workflow)
+
+    * P2P delivery
 
         * Demo by Streamroot of p2p/WebRTC distribution.
+        * What needs to be changed to make dash.js a better platform for p2p solutions?
+
+    * Project  (docs, organization, workflow)
+
         * Set minimum requirements for anyone saying "dash.js doesn't work" on github or slack. Example's: provide a public mpd and clear steps to problem reproduction, provide the mpd (even if its not public), provide the relevant portions of the console log, provide the exact code branch/build/fork you are referencing etc. Discuss and agree on issue submission template. 
         * Best practice-guide for set up broadcast main/backup (=failover-scenarios) for Encoder -> CDN -> Player
         * Over-view of BrowserStack based dash.js test framework
