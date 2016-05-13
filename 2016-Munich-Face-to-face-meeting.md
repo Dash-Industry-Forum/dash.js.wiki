@@ -20,6 +20,7 @@ Thanks to [Maxdome](http://www.maxdome.de/) for hosting this event.
         * APIS for playing back from live - time vs segment. Discuss minimum APIs necessary and default values. 
         * baseURL - discuss segment retry APIs and priorities. Establish consensus around which fail-over schemes should be offered and the APIs necessary to sustain those. 
         * VirtualBuffer - proposal for removal. Why? What benefits? Can it be replaced with a mapping class that maps time ranges/bitrates/resolutions. 
+        * Audio Video Download Evenness
 
     * Architecture Discussion
 
