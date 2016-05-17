@@ -29,6 +29,7 @@ Thanks to [Maxdome](http://www.maxdome.de/) for hosting this event.
         * Support for webM via webm.js  - not compatible with current dash.js (#1301). Should we continue support? Who is interested in working on this initiative? Should we retain support for webm? 
         * Accessibility - what can/should/must dash.js do to support W3C accessibility guidelines? 
         * Competitive discussion - dash.js vs Shaka vs Bitmovin. Where is dash.js behind? Where does it need to improve? 
+        * Smooth support - a case by Orange
 
 
 * 12:30 - 13:30 – LUNCH, NETWORKING
