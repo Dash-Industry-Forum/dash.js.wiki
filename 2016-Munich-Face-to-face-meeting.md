@@ -21,6 +21,7 @@ Thanks to [Maxdome](http://www.maxdome.de/) for hosting this event.
         * baseURL - discuss segment retry APIs and priorities. Establish consensus around which fail-over schemes should be offered and the APIs necessary to sustain those. 
         * VirtualBuffer - proposal for removal. Why? What benefits? Can it be replaced with a mapping class that maps time ranges/bitrates/resolutions. 
         * Audio Video Download Evenness
+        * Only load the highest bitrate init segment. 
 
     * Architecture Discussion
 
