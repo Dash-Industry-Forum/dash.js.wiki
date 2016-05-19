@@ -172,13 +172,41 @@ https://docs.google.com/presentation/d/1oTwkI5nSL4lAk1xEvD2x-uYxqNSP8r90SzN-MdZy
 
     * Project  (docs, organization, workflow)
         * Best practice-guide for set up broadcast main/backup (=failover-scenarios) for Encoder -> CDN -> Player
+            * Live streaming DASH - two encoders running independently (main, backup), segmentTimelines, manifests can differ. 24x7, how implement 
+            * Options 1) - Player is given two independent manifests and switches over with visible discontinuity.
+            * Options 2) Sync the encoders - generate equivalent segments from each. Use wallclock for tfdt. 
+
+
         * Who is testing on Smart TV's ? 
+             * Adobe will be playing 
+             * BBC are looking at it. 
+             * Simulators are available, but need ot test on actual set. 
+             * WAVE project 
+             * Start Slack channel and mine mailing list. 
+
         * Set minimum requirements for anyone saying "dash.js doesn't work" on github or slack. Example's: provide a public mpd and clear steps to problem reproduction, provide the mpd (even if its not public), provide the relevant portions of the console log, provide the exact code branch/build/fork you are referencing etc. Discuss and agree on issue submission template. 
+              * @lloyd has proposal for mandatory form - mpd, steps to reproduce. Action item to edit ISSUE_TEMPLATE. Have issue tag that says needs-more-info. Make clears its for bugs, point at FAQ about common problems. 
         
+
+        * Error handling in debug player. 
+             * Reference player needs to listen to errors and surface a warning. 
+
+
         * Over-view of BrowserStack based dash.js test framework
+            * BBC build dash.js and automate playback of list of mpds. Record results. Project is open source. Move to dashIF. @Dan - Add more tests. Process for adding new test vectors. 
+            * dash.js has account with browserstack. 
+            * Streamroot use Selenium. 
+            * Unit tests in DOM. Requires mock objects. Can Karma to run Mocha. #make issue. 
+            * Testing ABR logic - all tests runs with good connectivity. Stability tests. BrowserMob https://github.com/lightbody/browsermob-proxy  - proxy that between asset and client, then with JS throttle bandwidth. @Assign to Kevin for summer - #make issue. 
+
 
     * Open items:
-    * Testing.
+          * Audio-only streams - BBC/Akamai care. 
+              * Several bugs assume video streams are present.
+              * @Lloyd - add audio-only samples to reference. 
+          * Offline playback - #Make issue - for new feature. 
+          * What features need - support for t anchors, offline playback, multi-period, server-side ad support. 
+
 
 
 * 19:30 – 21:30  - GROUP DINNER - Nürnberger Bratwurst Glöckl am Dom (Duerer Stube), Frauenplatz 9, Munich
