@@ -19,24 +19,103 @@ webex: https://meetings.webex.com/collabs/#/meetings/detail?uuid=MBRI147UCSQRHKV
     * Feature discussions
 
         * Demo - FastSwitch Demo and discussion - Allow fast bitrate switching - fetch next segment ahead of playhead rather than front of buffer. Rules for doing this. 
+             * New event for when bitrate is rendering
+             * Switch at front of buffer instead of end
+             * Preserves highest quality on seek
+             * Can now build 30s buffers? Could be risky with live. 
+             * Should be wrapped in an API. 
+
         * APIS for playing back from live - time vs segment. Discuss minimum APIs necessary and default values. 
+             * time delay is function of segment duration
+             * Uses for both time and segment duration APIs
+             * Add UI controls to reference player
+             * Proposal to create modes - combination of API settings. Consensus no but add docs to describe. Create sample to show different behaviors. 
+             * Change default to MIN (12s, 2 segments). 
+
+    
+
         * baseURL - discuss segment retry APIs and priorities. Establish consensus around which fail-over schemes should be offered and the APIs necessary to sustain those. 
+             *  Retries on 404 , 3 retries @ 1000ms, 2 modes - DVB (weights, priorities) with auto detect on profile, or BASIC DASH. Hierarchical implementation. Sticky to new source. Does not loop. 
+             * Change default retry to 1. 
+             * If baseURL in place, change retry to 0, and try all baseURLS. 
+             * New property baseURLListRetryAttempts, set to 1. #Make issue. 
+
+        *  retry logic
+             * LIVE - 404 on segment during steady state.
+                 * Re-do clock sync and reload mpd     
+                 * Retry segment after retry interval
+                 * If baseURL, switch to next source
+                 * Invoke ABR logic before retry
+                 * #Make issue. 
+
+
+
         * VirtualBuffer - proposal for removal. Why? What benefits? Can it be replaced with a mapping class that maps time ranges/bitrates/resolutions. 
+                 * Added when multiple segments were loaded in parallel at period switch.
+                 * Storing media objects in VB today.
+                 * Should store init segments. Should not store all media segments.
+                 * Should be removed and replaced with append queue for source buffer to allow scheduling to proceed while appending. 
+                 * Processor in front of source buffer. @Axel has some code for this. 
+                 * #make issue
+
+
         * Audio Video Download Evenness
+               * issue raised with audio buffer length growing longer than video length, in low throughput. 
+               * Fixed by limiting audio buffer length to be <= video buffer length. 
+               * check for audio-only streams. 
+               * @Dan will make a PR
+
+
         * Only load the highest bitrate init segment. 
+              * If bitstreamswitching flag is true, you can pick segment from representation. Only need to append one init segment at start of playback. Kilroy suggests to use highest. 
+              * If bitstreamswitching flag is false, can not do optimization. 
+
+
+
         * Subtitling and live simulator - Tobbe.
+            * TTML, WebVTT, CEA608
+            * EBU-TT-D, either in segmented track, or side car
+            * WEbVTT, so style support, sideload or track with segments. 
+            * 608 , only scanned if signaled in manifest. Two rendering modes. 
+            * Image sub titles, old code, not well supported.
+            * PPTX wil be sent to group. 
+
 
     * Architecture Discussion
 
         * Demo by Technische Universitaet Berlin, who have developed a low delay live streaming adaptation algorithm.
         * Under what conditions when switching periods can we re-use the SourceBuffers and thereby achieve a seamless switch? How to add this feature to existign workflow? Use of AVC3 in particular is of interest here. 
+            * Today we tear down source buffers at every period switch.
+            * Two things have to match - same codecs parameter, fps, 
+            * Shaka has seamless switch - are they using two video elements ? 
+            * signaling of period continuity - can reuse buffer.
+            * Proposal - try to reuse sourcebuffer. Catch error if fails and then tear down. #Make issue. 
+
+
         * Support for webM via webm.js  - not compatible with current dash.js (#1301). Should we continue support? Who is interested in working on this initiative? Should we retain support for webm? 
+        * Tutorial on how to use dash.js, go back to contributors
+        * Contact submitters, ask to update, or permission to deprecate and remove. 
+
+
         * Accessibility - what can/should/must dash.js do to support W3C accessibility guidelines? 
-        * Competitive discussion - dash.js vs Shaka vs Bitmovin. Where is dash.js behind? Where does it need to improve? 
+             * We are a headless player
+             * Dash.js supports stickiness for default startup options. 
+
+
         * Smooth support - a case by Orange
+            * Asked for Smooth support, so forked and added capability to 1.2. Compatible with existing Smooth live platform. target still to migrate to DASH. Many companies still using live Smooth. 
+            * Who else is interested in this project - Orange, Fraunhofer, Microsoft, Streamroot, Akamai. 
+            * Must parse manifest, but rest of workflow is similar. Add module for SS. 
+            * Must not bloat code, or add excessive complexity. 
+            * HLS support for CMAF only. 
+           
 
+        * Competitive discussion - dash.js vs Shaka.  Where is dash.js behind? Where does it need to improve? 
+              * Documentation - dash.js needs work. 
+              * Shaka Binary is smaller. 
+           
 
-* 12:30 - 13:30 – LUNCH, NETWORKING
+* 13:00 - 13:30 – LUNCH, NETWORKING
 * 13:30 - 17:00 – AFTERNOON SESSION
 
     * Ad Insertion
