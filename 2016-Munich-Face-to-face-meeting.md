@@ -122,24 +122,63 @@ webex: https://meetings.webex.com/collabs/#/meetings/detail?uuid=MBRI147UCSQRHKV
 
         * Ad Insertion demo by Fraunhofer FOKUS
         * Discussion on ad-insertion features, gaps
+              * Decided not to push for OnRequest XLINK 
+              * MPD Chaining
+        * EMSG support.
+        * MPD Update event. 
+        * EventID   - how long to keep looking for duplicates? We keep everything currently. 
 
     * Content Protection
 
-        * Content protection - should architecture be changed? Proposal from Sander, comments from Loke and Bernhard. Can we stop supporting the older EME implementations? Does FF support of Widevine allow us to simplify the code?
-        * dash.js use by W3C for EME - briefing. 
+        * Content protection - should architecture be changed? Proposal from Sander, comments from Loke and Bernhard. Can we stop supporting the older EME implementations - no, please keep supporting them.  Does FF support of Widevine allow us to simplify the code?
+        * Give more control to application, can override and allow which CDM to play content. 
+        * Regarding selecting CDM, priority is hardcoded. 
+        * How to get PSSH - parse segment, or from MPD. Today we only support parsing segment. 
+        * DASH IF has deprecated having PSSH in segments. Current recommendation, should send update to CDM. 
+        * Need to parse and use ContentProtection element from manifest. #make issue
+        * Should deprecate PSSH parsing? - Would break some existing applications. Irdeto has different license urls depending on user. 
+        * Tracked at https://github.com/Dash-Industry-Forum/dash.js/issues/1367 
+
+        * dash.js use by W3C for EME - briefing. W3C are pushing EME to candidate release, every feature requires two independent implementations. By Sept 29 have to go to CR, no test plan done yet. Suggestion to use dash.js to do functional tests of EME. 1) dash.js must be made current with latest spec and have strict mode 2) Test player exposing all EME traffic to allow EME testing. Do all this in next two months. If Greg gets involved, can work with Dan. 
+        * Adobe can help with Access implementation. 
 
 
     * P2P delivery
 
         * Demo by Streamroot of p2p/WebRTC distribution.
+            * have a wrapper around dash.js  - public, open source. Promote on website. Will keep current. 
+            * http://github.com/streamroot/streamroot-dash
+            * Works by overriding fragment loader class. Module does pre-buffering. 
+            * Reference on dash.js wiki page. 
+
+
         * What needs to be changed to make dash.js a better platform for p2p solutions?
+https://docs.google.com/presentation/d/1oTwkI5nSL4lAk1xEvD2x-uYxqNSP8r90SzN-MdZy0jA/edit#slide=id.g112873f9cf_3_122
+            * State duplication - facade over video element. Make more robust. 
+            * Scheduling logic - use getForTime after start, seek, then getNext.  
+            * DashHandler - DashHandler needs to be re-written. Avoid IF forest. 
+            * Encapsulation
+            * Naming - scheduling rules are not replaceable rules, should be renamed. Remove "rule" from name and from namespace. #make issue, list classes and propose better name. 
+            * Scheduling and sync rules should be removed as rules #make issue
+
+        * FMSE - flash polyfill for media source. Allows MSE to be used in older browsers. Streamroot and Akamai. 
+            * https://github.com/streamroot/fmse
+            * IE 11 on 7, 43kb SWF, JS non-minified 194kB. 
+            * Only works for unencrypted content. 
+            * Allow only one line of additional code. 
+            * 
+
+
 
     * Project  (docs, organization, workflow)
-
-        * Set minimum requirements for anyone saying "dash.js doesn't work" on github or slack. Example's: provide a public mpd and clear steps to problem reproduction, provide the mpd (even if its not public), provide the relevant portions of the console log, provide the exact code branch/build/fork you are referencing etc. Discuss and agree on issue submission template. 
         * Best practice-guide for set up broadcast main/backup (=failover-scenarios) for Encoder -> CDN -> Player
+        * Who is testing on Smart TV's ? 
+        * Set minimum requirements for anyone saying "dash.js doesn't work" on github or slack. Example's: provide a public mpd and clear steps to problem reproduction, provide the mpd (even if its not public), provide the relevant portions of the console log, provide the exact code branch/build/fork you are referencing etc. Discuss and agree on issue submission template. 
+        
         * Over-view of BrowserStack based dash.js test framework
 
+    * Open items:
+    * Testing.
 
 
 * 19:30 – 21:30  - GROUP DINNER - Nürnberger Bratwurst Glöckl am Dom (Duerer Stube), Frauenplatz 9, Munich
