@@ -24,6 +24,7 @@ webex: https://meetings.webex.com/collabs/#/meetings/detail?uuid=MBRI147UCSQRHKV
         * VirtualBuffer - proposal for removal. Why? What benefits? Can it be replaced with a mapping class that maps time ranges/bitrates/resolutions. 
         * Audio Video Download Evenness
         * Only load the highest bitrate init segment. 
+        * Subtitling and live simulator - Tobbe.
 
     * Architecture Discussion
 
