@@ -15,6 +15,24 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes: May 24, 2016
+Attendees: Will, Dan, Tobbe, Lloyd, 
+
+
+1. Face-to-face meeting held in Munich May 19th. Minutes from the meeting are available here: https://github.com/Dash-Industry-Forum/dash.js/wiki/2016-Munich-Face-to-face-meeting
+2. Tobbe  - new issue to support ISMC-1 thread, need test content. We have TTML in <p> , which is non-standard. Parallel implementation to EBU-TT-D. Throw error or log if timing in right place. Plan to discontinue what we have now around smpte-tt. #1402 start to adapt content to play in our player. Released April 21 so fine to proceed with it. Support for both iso containers and side-car. 
+3. Tobbe - made some test content #920, working on that. 
+3. Dan - worked on issues with replacing buffer. Meeting with Kevin on ABR algorithms. Package up fast switching for 2.2. 
+4. Lloyd - commits around PR for issue template. Dave's PR's, refactoring DASH Metrics by Dave. Refactoring DASHParser. Last week about Browsermob and browserstack, can manipulate. Can use node.js browsermob proxy as service, gives proxy port for test run. Fluctuations high-speed/high-latency, high time to first byte. Download result to HAR. @Dan - @Kevin can help with setting up tests. Email thread or quick meeting. @lloyd to implement single example. Next will look at visibility of errors, binding to error events and surface. Red and yellow. 
+5. Summaries minutes, Axel issues, Create parent issue to simplify tracking. @Will create and issue. For parsing models, can run two in parallel. JSON and then ironed to object. Can ES6 help with XML? Why do we iron? Can we populate the VOs directly when we parse? @Dan is interested in looking at it post 2.2 and make a presentation (jetlagged).  Other people using DOM parser. 
+6. F2f - what can we improve for next one. Liked developer attendance, higher than in US. @Wyle - suggested 2nd day for hacking day. Implement for next. 
+7. Adoption for Smooth still an issue. Orange/Ericsson . @Bertrand to manage. 
+8. Audio switching between ACC and EC3, when switching adaption sets, do we tear down source buffer? No says Dan. Codec string  +  sample rate does not change then reuse. Dan says catch error instead of trying to predict.
+9. Lloyd - can provide 5 and 2 channels. 
+10. Parallel playback of audio. MSE can add as many source buffers as you want? @Dan - Investigate!! Lloyd can pass audio element as source node for web audio. #1389 comment on what is going to do for audio. 
+
+
+
 
 ## Minutes: May 10, 2016
 Attendees: Will, Dan, Lloyd, 
