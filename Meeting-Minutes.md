@@ -15,6 +15,20 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes: June 7th, 2016
+Attendees: Will, Dan, Kevin, LLoyd, 
+
+1. Dan - Fastswitch tested, logic to handle low buffer situations, replace 1.5x segment duration out from playhead. Introduced bug with default quality of -1, will fix easily. Quality switch at load, with overlapping switch requests. 
+2. Lloyd - Dave's PRs , device pixel ratio fix. 
+3. Lloyd - use for phantomJS in testing environment? 
+2. WebM update - fix from IRT, nice to see two lines of code, changes in stream.js. Provided test vector - can we add to ref player. We need a webM test example in contrib file. 
+3. Kevin - doing ABR BOLA testing using browserstack/browsermob. Using Media Analytics to capture data.  Question about how to alert? Can send automated emails - Lloyd to make change. 
+4. Open PRs - #1440, pull in. #1438 - TTML fix, ask Tobbe to review. #1436 - hold until Dan fixes -1 index issue, #1030 - merge. #849 - ask Bernhard if can close. 
+5. Open issues - supporting anchors, for 2.3. 
+2. Dates for 2.2  - currently freeze June 9th, Release June 23rd. Dan still wants to see if dynamic multi-period live can be fixed simply. 
+
+
+
 ## Minutes: May 24, 2016
 Attendees: Will, Dan, Tobbe, Lloyd, 
 
