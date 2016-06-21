@@ -17,8 +17,9 @@ India Toll Free 18004191191
 
 
 ## Minutes: June 21st 2016
-Attendees: Will, Dan, Kevin, LLoyd, 
-1.Dave = #I've updated Dan with my thoughts around #1461, which is a showstopper I think. Other than that, everything is is looking pretty good. 
+Attendees: Will, Dan, Kevin, LLoyd
+
+1. Dave - I've updated Dan with my thoughts around #1461, which is a showstopper I think. Other than that, everything is is looking pretty good. 
 2. Dave - I've been talking to "MetaG8" with regards #1422. https://github.com/Dash-Industry-Forum/dash.js/issues/1422  I don't think this is a dash.js issue, but I'll update the ticket once we've worked out what's going on.
 3. Lloyd - #1461, before we would declare that half a segment was available, but in practice only when entire segment is available can it be used. 
 4. Need a DVRwindow event rather than a metric. Also need to constrain the DVR window so that the live edge is no closer to the true live than the original delay-from-live. 
