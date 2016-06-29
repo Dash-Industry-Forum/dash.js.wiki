@@ -11,7 +11,7 @@ Encoding/transcoding is a pretty complex topic. The FFmpeg/x264/mp4box workflow 
 
 ### Codecs ###
 * Safari/IE11 does not support AVC3
-* https://github.com/Dash-Industry-Forum/dash.js/issues/546#issuecomment-101721084
+* [Understanding supported codecs](https://github.com/Dash-Industry-Forum/dash.js/issues/546#issuecomment-101721084)
 
 ### Networking ###
 * [Having the dash.js client use only one TCP session](https://github.com/Dash-Industry-Forum/dash.js/issues/1268#issuecomment-200343147)
