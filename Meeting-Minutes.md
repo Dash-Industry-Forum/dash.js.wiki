@@ -23,8 +23,8 @@ Attendees: Will, Dan , Kilroy,
 3. SegmentTimeline signalling segment durations which are twice as long s other segments, causes player to sit in a request loop - dan to respond. 
 4. Dave - nightly build machine has fallen behind. Dan to investigate. Last build from June 24th. 
 5. Dave - W3C comments have not been made
-     5.1 https://github.com/w3c/media-source/issues/101  - Need event to signal when decoder underflow has occurred - add to other object. 
-     5.2 https://github.com/w3c/media-source/issues/88 - Clarify/remove 'stalled' and 'progress' events for MediaSource - dash.js does not use stalled events. 
+      5. https://github.com/w3c/media-source/issues/101  - Need event to signal when decoder underflow has occurred - add to other object. 
+      5. https://github.com/w3c/media-source/issues/88 - Clarify/remove 'stalled' and 'progress' events for MediaSource - dash.js does not use stalled events. 
 6. Kilroy - sees problem happening with clearkey, common pssh box used to signal keyid with uuid. Dan says we handle this case right now. Common pssh box should only be taken as indication of CENC. Manifest should carry key ID. 
 7. Kevin - received sufficient profiles. Test set-up is active. Getting browsermob to throttle. 
 6. BBC are comfortable with release of RC4 2.2 . Will release Wednesday July 6th. Dan to put out draft of release today. 
