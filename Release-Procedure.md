@@ -1,6 +1,6 @@
 # Dash.js Release Procedure
 ##### **Pre-release: (Post Code Freeze Date)**
-* Update version numbers in MediaPlayer.js, Package.json
+* Update version numbers in Version.js, Package.json
 * Create a new release candidate for all changes pulled into development (even if they are minor).  
 * The release candidate should be a branch named RC_vX.X.X not a tag.  
 * Create Release Notes and share on mailing list for feedback.
