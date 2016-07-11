@@ -16,6 +16,9 @@ Encoding/transcoding is a pretty complex topic. The FFmpeg/x264/mp4box workflow 
   * [Understanding supported codecs](https://github.com/Dash-Industry-Forum/dash.js/issues/546#issuecomment-101721084)
   * In Chrome, the chrome://media-internals page may help you identify the problem
 
+### Browser Support ###
+* Firefox < 49 may sometimes fail to start playback on dynamic streams, or streams with a #t= URL fragment
+
 ### Networking ###
 * [Having the dash.js client use only one TCP session](https://github.com/Dash-Industry-Forum/dash.js/issues/1268#issuecomment-200343147)
 * [Adding headers to requests made by the dash.js client](https://github.com/Dash-Industry-Forum/dash.js/issues/1471)
