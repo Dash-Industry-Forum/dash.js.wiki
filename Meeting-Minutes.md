@@ -15,6 +15,24 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+
+## Minutes: July 19th 2016
+Attendees: Will, Dan, Lloyd, Dave, Kilroy,
+
+1. 2.2 review - intermittent race condition, append media before init segment. Add issue to 2.3 and fix
+2. Lloyd - indexHandler revisions - for 2.3 
+    2. Make segment handler parts testable.
+    2. For VOD create static list once per manifest update
+    2. For live , availability live offset, used for ads inside live streams,Live-sim 
+    2. What about Smooth support? @Dan - DASHAdapter handles difference. 
+3. @Dave - Playready bug, no protection data set. @Shane reported. 2.2 added chnage to filter out key systems without protection data, but breaks playready playback which is using pssh inside segments. If have protection data set, then filter, otherwise don't.  Point release possible if needed before 2.3.
+4. @Dan - working on ABR testing suite, fixed multiple events , qualityChange event, refactored to get rid of confusion. Always get start and complete for each segment that is rendered. Now have qualityChanged event and then qualityRendered event. Will get dangling change events that are not followed by a rendered event. @Danb - notify people about event names changing. @Dan - will put out PR. 
+4. @Kevin - test harness to compare ABR rules. BOLA oscillates too much under most conditions. Also saw problems with existing ABR rules. 
+2. Location of next Euro meeting - Amsterdam or Berlin.
+3. Pick a time for discussion  - Monday 25th AT 11:00 PT. 
+
+
+
 ## Minutes: July 5th 2016
 Attendees: Will, Dan , Kilroy, 
 
