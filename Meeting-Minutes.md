@@ -15,6 +15,19 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes: August 16th 2016
+Attendees: Will, Dan, Tobbe, 
+
+1. Dan - new label if you do not want your PRs merged. Looking at throughout rule - oscillates and has problems with cache. Resolving cache issues. Do not allow . If retrieved in less than 100ms. Can have different tolerance for audio and video. Suggested to use throughout threshold instead of time threshold. 
+2. Tobbe - image subtitles, with png encoded in base64 inside TTML. New PR with this functionality. IMSC1 has prohibited embedded, only allows URL reference. Relative URL needs reference back to segment. Dan will help and send examples. 
+2. Kevin submitted BOLA update - will not turn on by default, but would like people to test. Production usage with Molotov produced really good improvements in stream average bitrate and stability. 
+3. Where on Dynamic multi-period? Not addressed head-on yet. May have been resolved. Dan will look at it. 
+4. Will to ask Elemental if they know anyone doing dynamic stream ad insertion. SCTE35 emsg. 
+4. HLS conversion for playback - changes m3u8 in to segmentList manifest. Akamai will have working at IBC at booth. 
+2. Issue https://github.com/Dash-Industry-Forum/dash.js/issues/1542 - live delay seems too high. Create some regression.
+7. Release dates - code freeze 22nd , release 2.3 on 31st.
+
+
 ## Minutes: August 2nd 2016
 Attendees: Will, Dan, Kevin, Aaron, Kilroy, 
 
