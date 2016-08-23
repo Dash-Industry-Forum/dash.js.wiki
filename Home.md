@@ -61,8 +61,8 @@ The latest release version (accessible via both http and https) are available be
 
 **Nightly build**
 A nightly build of the minified files (actually built every 15min) is also accessible online at
-* [dash.all.debug.js](http://dashif.org/reference/players/javascript/nightly/dash.js/dist/dash.all.debug.js)
-* [dash.all.min.js](http://dashif.org/reference/players/javascript/nightly/dash.js/dist/dash.all.min.js)
+* [dash.all.debug.js](http://mediapm.edgesuite.net/dash/public/nightly/dist/dash.all.debug.js)
+* [dash.all.min.js](http://mediapm.edgesuite.net/dash/public/nightly/dist/dash.all.min.js)
 
 
 ***
