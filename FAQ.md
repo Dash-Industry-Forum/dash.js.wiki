@@ -11,7 +11,7 @@ Encoding/transcoding is a pretty complex topic. The FFmpeg/x264/mp4box workflow 
 
 ### Codecs ###
 * Safari <=9 does not support AVC3
-* Safari 10 and Internet Explorer 11 can play AVC3, but only if you signal to the browser it is AVC1
+* Internet Explorer 11 can play AVC3, but only if you signal to the browser it is AVC1
 * MEDIA_ERR_DECODE indicates an issue with your stream, not dash.js.
   * [Understanding supported codecs](https://github.com/Dash-Industry-Forum/dash.js/issues/546#issuecomment-101721084)
   * In Chrome, the chrome://media-internals page may help you identify the problem
