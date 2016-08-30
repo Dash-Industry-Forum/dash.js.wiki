@@ -15,6 +15,22 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+
+## Minutes: August 30th 2016
+Attendees: Will, Dan, Lloyd, Tobbe, 
+
+1. Dan - working on revision of ref player. Will release with 2.3. Much better responsive layout and scaling.
+2. Lloyd - live stream issues still. Issue #1561. Need to resolve prior to 2.3 release. 
+3. Dan - lot of events need to move to mediaplayer events from core events. Track with central issue. All events aggregated in to events.js, should not reference mediaplayer directly when dispatching events. 
+4. Tobbe - not compliant with IMSC1. Prohibited embedded TTML subtitles. 
+5. Box parser - https://github.com/Dash-Industry-Forum/dash.js/issues/1267#issuecomment-242906850  - 
+5. ATSC using dash.js as reference player for IMSC1 captions. 
+6. Lloyd - integrate 2.3 in to player, generally lot nicer. Increased start-up times?  Will look at ABR in 2.4. Has written new segmentHandler.
+7. IE issue was resolved - credit to Bernhard!
+8. DRM - need plan to work on features. @Dan has trouble making content, but has interest in the implementation. Create an issue around 
+9. Ad insertion - @Will wouldm like to discuss revisiting dual-videoELement solution for multi-period. Issues with moble devices which require user-interaction. Dicuss at next face-to-face. 
+3. Release for 31st - suggest move to Fri 2nd September and release rc3 in meanwhile.
+
 ## Minutes: August 16th 2016
 Attendees: Will, Dan, Tobbe, 
 
