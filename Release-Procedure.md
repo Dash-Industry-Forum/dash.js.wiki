@@ -4,8 +4,6 @@
 * Create a new release candidate for all changes pulled into development (even if they are minor).  
 * The release candidate should be a branch named RC_vX.X.X not a tag.  
 * Create Release Notes and share on mailing list for feedback.
-* Add release notes to the reference player note section.
-
 
 ##### **Release** 
 * Merge Development into master.  Development should be the same exact state as the Latest RC Branch. 
