@@ -16,6 +16,18 @@ India Local +91 80 66251711
 India Toll Free 18004191191
 
 
+## Minutes: September 13th 2016
+Attendees: Dan, Kevin.
+
+1. Kevin and Dan discussed next steps for BOLA 
+ * Needs to work with Fast Switch. 
+ * Should incorporate the throughput and abandon rules logic instead of replicating it in a separate file. This will mean some abstraction needs to be done.  
+ * Talked about the one production test success.  BOLA has been tested by an Akamai customer in production with great success.  Proven by Media Analytics evaluations. Comparing throughput with BOLA.  Note This comparison was done previous to the v2.3 changes in Throughput and Abandonment Rule. 
+
+2. Some new controlbar bugs were found and resolved so we want to upload the code to public player ASAP.
+3. Dan is working on various internal issues this week and will start major sprint work for Dash.js next week
+ * Focusing on Extensive Retry logic and missing segment recovery as well as Multiperiod refactor!
+
 ## Minutes: August 30th 2016
 Attendees: Will, Dan, Lloyd, Tobbe, 
 
