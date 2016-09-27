@@ -15,6 +15,18 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes: September 27th 2016
+Attendees: Will, Nate, Dan, Torbjorn, Kevin, Lloyd, Bob, 
+
+1. Live multi-period - @Dan working on http://vm2.dashif.org/livesim/periods_60/testpic_2s/Manifest.mpd support. Starts with last period. When it comes time for new period, can't find new period. 
+2. @Nate- what is multi-period support state? @Will - find new mp samples for DASH IF Test vectors. @Dan - VOD should be working in all browsers. Some browser sensivity to. @Dan - working on dynamic multiperiod with @Tobbe. Currently create new sourceBuffers for each period. Phase I - 1s transition always tear source buffers. Phase II - don't tear down if code/init string matches. Prefer to stay away from dual surface, due to fullscreen problem. 
+3. @Lloyd - @Bob - non bola ABR rules. Looking at throughput measuring dropped frames, discounting those qualities , shift history. Feedback from 2.3 ABR rules positive compared to 2.2. Also suggested to look at magic number for cache detection.
+4. @Tobbe - live sim work. External SIDX file allowed in amend 1 of 2nd edition. For IMSC1, not doing much work, have image subtitle support since 2.3. Styling for FF still missing. 
+5. @Kevin - PR for BOLA, improving work with fast switching. Thinking of blending throughput rule data with BOLA. 
+6. @Dan - low latency , live edge rule, "hodge-podge of complexity" :) Work needs to be done around live edge determination. TimelineConvertor needs to be reworked. Can display UTC in controlbar now. For DVB dash, 404s result in manifest refresh. 
+7. @Dan - PRs #1613, . xml2json improvements? Suggest to pull-in. #1602 - Sander asked questions. 
+6. Face-to-face meeting - Dec 14th, San Francisco. 
+
 
 ## Minutes: September 13th 2016
 Attendees: Dan, Kevin.
