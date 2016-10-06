@@ -1,0 +1,22 @@
+This meeting is the North American face-to-face meeting of the dash.js project on GitHub. This meeting is open to all dash.js contributors, committers and interested parties to present/discuss architectural, feature, scope and planning input for the project. The meeting is free to attend. Lunch will be provided.
+
+This meeting is being held on **Wed Dec 14th and hosted by Dolby at 1275 Market St, San Francisco, CA 94103.** This is a fantastic opportunity to meet industry experts around media and explore the industry context in which dash.js resides. Rough agenda:
+
+08:30 - 09:00 – REGISTRATION, WELCOME COFFEE
+09:00 - 12:30 – MORNING SESSION
+12:30 - 13:30 – LUNCH, NETWORKING
+13:30 - 17:00 – AFTERNOON SESSION
+18:00 – 21:00  - GROUP DINNER
+
+This event is strictly registration-only and first-come, first served. You must register to attend at: 
+
+http://dashjs-2016-san-francisco.eventbrite.com 
+ 
+The day's detailed agenda will be community driven. **Please edit this page to add items you would like to see covered**. If you want to demo something , add that too. 
+
+WISHLIST
+
+1. Refactoring of indexHandler
+2. Support of large numbers using big.js
+3. Review of multi-period handling for ad insertion.
+4. Improving code simplicity - which are the best candidates?
