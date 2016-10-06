@@ -2,11 +2,11 @@ This meeting is the North American face-to-face meeting of the dash.js project o
 
 This meeting is being held on **Wed Dec 14th and hosted by Dolby at 1275 Market St, San Francisco, CA 94103.** This is a fantastic opportunity to meet industry experts around media and explore the industry context in which dash.js resides. Rough agenda:
 
-08:30 - 09:00 – REGISTRATION, WELCOME COFFEE
-09:00 - 12:30 – MORNING SESSION
-12:30 - 13:30 – LUNCH, NETWORKING
-13:30 - 17:00 – AFTERNOON SESSION
-18:00 – 21:00  - GROUP DINNER
+- 08:30 - 09:00 – REGISTRATION, WELCOME COFFEE
+- 09:00 - 12:30 – MORNING SESSION
+- 12:30 - 13:30 – LUNCH, NETWORKING
+- 13:30 - 17:00 – AFTERNOON SESSION
+- 18:00 – 21:00  - GROUP DINNER
 
 This event is strictly registration-only and first-come, first served. You must register to attend at: 
 
