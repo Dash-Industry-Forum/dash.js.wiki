@@ -20,3 +20,5 @@ WISHLIST
 2. Support of large numbers using big.js
 3. Review of multi-period handling for ad insertion.
 4. Improving code simplicity - which are the best candidates?
+5. Using the new Fetch() API https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API to speed up star-time with larger segments. 
+
