@@ -1,5 +1,8 @@
 <img src="https://cloud.githubusercontent.com/assets/2762250/7824984/985c3e76-03bc-11e5-807b-1402bde4fe56.png" width="400">
 
+**Next face-to-face meeting will be in San Francisco on Dec 14th. These meetings are a good time to meet other developers working on the project and to present/discuss/debate architectural, feature, scope and planning input for the project. Please join us! It is free to attend and lunch is provided but you must register here: http://dashjs-2016-san-francisco.eventbrite.com**
+ 
+**If you would like to have certain items discussed during the meeting, please edit this wiki page to add them: https://github.com/Dash-Industry-Forum/dash.js/wiki/Agenda-for-the-2016-San-Francisco-face-to-face-meeting-Dec-14th . **
 
 **dash.js** is an initiative of the DASH Industry Forum to establish a production quality framework for building video and audio players that play back MPEG-DASH content using client-side JavaScript libraries leveraging the Media Source Extensions API set as defined by the W3C. The core objectives of this project are to build an open source JavaScript library for the playback of DASH which:
 
