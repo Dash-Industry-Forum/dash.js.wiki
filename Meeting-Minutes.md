@@ -15,6 +15,19 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+
+## Minutes: September 27th 2016
+Attendees: Will, Tobbe, 
+
+1. @Will - create issue for people to add logo to reference player. Edgeware has added. 
+2. Live sim - Dan out on vacation - @Dobri looking for info.
+3. Tobbe - found overflow bug. 54bits needed with segment timeline. Suggestion that big.js may be a solution for 64bit machines. https://github.com/Dash-Industry-Forum/dash.js/issues/1619.
+4. Solution for fast-start with large segments - either do range requests , or try to implement Fetch API. Not sure if it is reliable across browsers yet. There was talk of chaining output directly to sourceBuffers. http://caniuse.com/#search=fetch shows support on 61% iof browsers. There is a polyfill for unsupported browsers - https://github.com/github/fetch.
+2. Face-to-face meeting  - San Francisco Dec 14th, hosted by Dolby. Registration is now open at http://dashjs-2016-san-francisco.eventbrite.com. The wiki page to add agenda items is at  https://github.com/Dash-Industry-Forum/dash.js/wiki/Agenda-for-the-2016-San-Francisco-face-to-face-meeting-Dec-14th.
+
+
+
+
 ## Minutes: September 27th 2016
 Attendees: Will, Nate, Dan, Torbjorn, Kevin, Lloyd, Bob, 
 
