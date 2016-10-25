@@ -15,6 +15,18 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes: Oct 25th
+Attendees: Will, Dan, Lloyd, Kevin
+
+1. Lloyd - did some ABR improvements, 2 engineers working on it. Open PRs - Jonty, #1628 approved by Dan. SetSchduledWhilePaused to false without autoplay in div would produce failed start. #1616 - suggest holding off on merging as more fixes are coming. If seek while buffering, playback rate can stall. Safari10 on Sierra get by default, as well as any user without Flash, Dec 1st Chrome change will make default. BBC uses DVB-dash segment template only with AVC3, don't test other styles. 
+2. Optimization for multi-period, examine init string (codec+mimetype) and don't tear down source buffers in between. 
+3. Dan - VOD multiperiod, buffer drains to zero at end of each period, >LIVE is not behaving same way. Does schedule in to the next period. StreamObject (sourceBuffers) for very period. Working on multi-period now, dealing with intermittent stop. 
+4. Lloyd - someone in slack channel , Edge has port for vp9. Edge has not updated the API for discovering if a codec is supported. Should try newer API first. 
+4. Dan - debugging unit tests, success with IronNode, Mocha and Chrome debugger. 
+5. Kevin - working on getting one unified ABR (BOLA  + throughput) for best performance. Need to look at recent changes from BBC. 
+4. Demuxed conference in SF - Spoke with Chrome and Firefox MSE/EME teams. Chrome interested in looking at doing away with string inits for SBs, and rely only on init segments which are appended. Also came up with notion of annotating/decorating each append with arbitrary information. Players can use to store media info (width, height, codec, bitrate) as well as advertising, application specific data and debugging data (such as IP of server that delivered segment). 
+5. **Looking for release date for 2.4:  Code freeze Wed 30th Nov, release on Dec 9th. **
+
 
 ## Minutes: September 27th 2016
 Attendees: Will, Tobbe, 
