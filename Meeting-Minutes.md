@@ -24,7 +24,6 @@ Attendees: Garrett, Joe, Matt, Tobbe , Will, Dan
 4. Dan working on Spec in google docs that will be shared soon and will set up a review call before implementing anything.
 5. Dan offered to help the folks from Brightcove get started with the code base, just reach out.   
 6. Tobbe found bug possibly related to 50% deviation logic in DashHandler that should not be used for SegmentTimeline (Have a current issue for media chunks failing in the same way).  This results in a Text fragment not being found and the entire text track does not render due to the one missing segment. 
-
 7. Tobbe is looking at IMSC1 - Image Profile vs Text profile and what is more future proof.  Has had requests to implement  Image profile.  
 8. Will mentioned that IMSC1-text profile may be the more future proof profile to implement. 
  * IMSC1-text was recently confirmed as the only required caption format for CMAF. Hence, it is something the project needs to support.
