@@ -15,6 +15,20 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes: Nov 22nd
+Attendees: Will, Dan, Tobbe, Garret (BC), Lloyd, 
+
+1. lmsg value in STYP box - signals that it is the last segment. Reload manifest, if it does not have additional periods or returns a 404, then execute EOS. Standard says last segment in representation. USP use lmsg in VOD , if audio ends up longer. If static, find lmsg, then end the period. Can cause problem if playing stream back form live point. @Dan to create issue. 
+3. EMSG, signal to reload the manifest. Today we parse form segments but do not interpret. If value is 1, payload is pubnlish time, if manifest is older then you should reload manifest. @Dan - Need to create issue to track. BBC will reload manifests every minute. Will signal EMSG 2 minutes before end. Manifest will come back with media presentation duration. 
+4. Retry logic - live profile for static streams. Currently retry 3 times and die. On static stream without baseURL, retry once after half segment duration. The try same segment in lower representations, walking one by one. The increment segment index by one and try at original index. If baseURL is present, skip retry, try alternate base URLS. If all fail, un-blacklist, then proceed as if for non-baseURl use-case. 
+5. Tobbe issued PR for IMSC-1 image support. 
+6. @Dan - some PRs from Orange, will review. 
+5. F2f is now sold out. If anyone wants to attend, contact Will directly. 
+
+
+
+
+
 ## Minutes: Nov 8th
 Attendees: Garrett, Joe, Matt, Tobbe , Will, Dan
 
