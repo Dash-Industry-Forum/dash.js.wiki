@@ -23,4 +23,5 @@ WISHLIST
 5. Using the new Fetch() API https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API to speed up star-time with larger segments. Could implement this polyfill https://github.com/github/fetch
 6. SAND / Annex D Metrics reporting demo
 7. EME key rotation
+8. Overall performance on Smart TVs and set-top boxes deployments (startup time, decryption, buffer pruning, ...) 
 
