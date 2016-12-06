@@ -6,7 +6,7 @@ This meeting is being held on **Wed Dec 14th and hosted by Dolby at 1275 Market 
 - 09:00 - 12:30 – MORNING SESSION
 - 12:30 - 13:30 – LUNCH, NETWORKING
 - 13:30 - 17:00 – AFTERNOON SESSION
-- 18:00 – 21:00  - GROUP DINNER
+- 18:00 – 21:00  - GROUP DINNER AT "BOXING ROOM", 399 GROVE ST, SAN FRANCISCO
 
 This event is strictly registration-only and first-come, first served. You must register to attend at: 
 
