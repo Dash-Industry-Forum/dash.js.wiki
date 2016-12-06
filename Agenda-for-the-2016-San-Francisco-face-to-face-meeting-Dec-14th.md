@@ -26,3 +26,4 @@ WISHLIST
 8. Overall performance on Smart TVs and set-top boxes deployments (startup time, decryption, buffer pruning, ...)
 9. Subtitle status and possibly using the new imsc library. Demo of image subtitles
 10. Better robustness of segment duration variation for segment timeline
+11. MPEG-LA and DASH patent pool - affect on dash.js
