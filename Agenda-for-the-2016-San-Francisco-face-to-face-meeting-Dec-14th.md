@@ -27,3 +27,4 @@ WISHLIST
 9. Subtitle status and possibly using the new imsc library. Demo of image subtitles
 10. Better robustness of segment duration variation for segment timeline
 11. MPEG-LA and DASH patent pool - affect on dash.js
+12. W3C Clear Key support in dash.js
