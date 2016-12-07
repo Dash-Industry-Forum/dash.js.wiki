@@ -20,7 +20,7 @@ WISHLIST
 2. Support of large numbers using big.js
 3. Review of multi-period handling for ad insertion.
 4. Improving code simplicity - which are the best candidates?
-5. Using the new Fetch() API https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API to speed up star-time with larger segments. Could implement this polyfill https://github.com/github/fetch
+5. Using the new Fetch() API https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API to speed up start-time with larger segments. Could implement this polyfill https://github.com/github/fetch
 6. SAND / Annex D Metrics reporting demo
 7. EME key rotation
 8. Overall performance on Smart TVs and set-top boxes deployments (startup time, decryption, buffer pruning, ...)
@@ -28,3 +28,4 @@ WISHLIST
 10. Better robustness of segment duration variation for segment timeline
 11. MPEG-LA and DASH patent pool - affect on dash.js
 12. W3C Clear Key support in dash.js
+13. Automated testing of full application
