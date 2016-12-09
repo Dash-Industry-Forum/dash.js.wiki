@@ -30,4 +30,5 @@ WISHLIST
 12. W3C Clear Key support in dash.js
 13. Automated testing of full application
 14. Browserstack testing - https://mediaplayout-ci.cloud.bbc.co.uk/jenkins/job/smp.browserstack.dashjs.upstream/312/ to view the results. Always failing
-15.	Captioning imSC-1 integration
+15. Captioning imSC-1 integration
+16. Multiperiod optimzation for non-tear-down
