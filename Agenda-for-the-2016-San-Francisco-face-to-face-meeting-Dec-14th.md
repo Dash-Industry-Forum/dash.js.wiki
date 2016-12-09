@@ -32,3 +32,8 @@ WISHLIST
 14. Browserstack testing - https://mediaplayout-ci.cloud.bbc.co.uk/jenkins/job/smp.browserstack.dashjs.upstream/312/ to view the results. Always failing
 15. Captioning imSC-1 integration
 16. Multiperiod optimzation for non-tear-down
+17. Road Map 2017 - Top Ten Goals
+18. Retry Logic discussion
+19  Multi-Track MediaSource Teardown 
+20. Trick Play
+21 HTTP 2.0 and Dash.js (Server push)
