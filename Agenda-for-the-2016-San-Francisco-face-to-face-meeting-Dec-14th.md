@@ -24,17 +24,17 @@ WISHLIST
 6. SAND / Annex D Metrics reporting demo
 7. EME key rotation
 8. Overall performance on Smart TVs and set-top boxes deployments (startup time, decryption, buffer pruning, ...)
-9. Subtitle status and possibly using the new imsc library. Demo of image subtitles
+9. Subtitle status and integration of new imscJS library. Demo of image subtitles
 10. Better robustness of segment duration variation for segment timeline
 11. MPEG-LA and DASH patent pool - affect on dash.js
 12. W3C Clear Key support in dash.js
 13. Automated testing of full application
 14. Browserstack testing - https://mediaplayout-ci.cloud.bbc.co.uk/jenkins/job/smp.browserstack.dashjs.upstream/312/ to view the results. Always failing
-15. Captioning imSC-1 integration
-16. Multiperiod optimzation for non-tear-down
-17. Road Map 2017 - Top Ten Goals
-18. Retry Logic discussion
-19  Multi-Track MediaSource Teardown 
+15. Multiperiod optimzation for non-tear-down
+16. Road Map 2017 - Top Ten Goals
+17. Retry Logic discussion
+18  Multi-Track MediaSource Teardown
+19. Support for thumbnails (JPEG images?)
 20. Trick Play
 21 HTTP 2.0 and Dash.js (Server push)
 22. Player priority for which adaption sets to start playing - Thomas
