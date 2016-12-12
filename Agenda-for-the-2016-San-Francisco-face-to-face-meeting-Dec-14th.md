@@ -37,3 +37,4 @@ WISHLIST
 19  Multi-Track MediaSource Teardown 
 20. Trick Play
 21 HTTP 2.0 and Dash.js (Server push)
+22. Player priority for which adaption sets to start playing - Thomas
