@@ -33,8 +33,9 @@ WISHLIST
 15. Multiperiod optimzation for non-tear-down
 16. Road Map 2017 - Top Ten Goals
 17. Retry Logic discussion
-18  Multi-Track MediaSource Teardown
+18.  Multi-Track MediaSource Teardown
 19. Support for thumbnails (JPEG images?)
 20. Trick Play
-21 HTTP 2.0 and Dash.js (Server push)
+21. HTTP 2.0 and Dash.js (Server push)
+22. Unit Test, Coverage Reporting, PR no accepted without test in 2017.
 22. Player priority for which adaption sets to start playing - Thomas
