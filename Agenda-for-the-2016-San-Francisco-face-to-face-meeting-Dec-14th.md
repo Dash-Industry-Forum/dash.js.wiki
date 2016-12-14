@@ -18,7 +18,9 @@ This meeting is being held on **Wed Dec 14th and hosted by Dolby at 1275 Market 
 9. EME key rotation
 10. Better robustness of segment duration variation for segment timeline
 
-12:30 - 13:30 – LUNCH, NETWORKING
+11:45 - 12:10 DOLBY CINEMA EXPERIENCE
+
+12:10 - 13:10 – LUNCH, NETWORKING
 
 13:30 - 17:00 – AFTERNOON SESSION - Features and Project:
 
