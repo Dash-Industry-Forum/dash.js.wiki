@@ -177,5 +177,5 @@ m.	Understanding which features are supported.
 n.	Documentation
 o.	MPD Chaining
 25.	Take picture
-
+![](https://cloud.githubusercontent.com/assets/2762250/21319973/369e19cc-c5c4-11e6-8fc7-168b8e87869d.png)
 18:00 – 21:00  - GROUP DINNER AT "BOXING ROOM", 399 GROVE ST, SAN FRANCISCO
