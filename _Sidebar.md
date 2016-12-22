@@ -2,10 +2,10 @@
 [Please post questions to dash.js Google Group](https://groups.google.com/forum/#!forum/dashjs)
 
 ### Documentation
-* [Dash.js 2.0 Migration Doc](https://github.com/Dash-Industry-Forum/dash.js/wiki/Migration-2.0)
 * [Dash.js API Docs](http://cdn.dashjs.org/latest/jsdoc/index.html)
 * [FAQ](https://github.com/Dash-Industry-Forum/dash.js/wiki/FAQ)
 * [How to Release Dash.js](https://github.com/Dash-Industry-Forum/dash.js/wiki/release-procedure)
+* [Dash.js 2.0 Migration Doc](https://github.com/Dash-Industry-Forum/dash.js/wiki/Migration-2.0)
 
 ### Minimum Test vectors
 * [Smoke test files](https://github.com/Dash-Industry-Forum/dash.js/wiki/Minimum-Test-Vectors-each-PR-should-not-break)
