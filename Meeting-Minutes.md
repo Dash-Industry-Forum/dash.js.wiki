@@ -15,6 +15,26 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+
+## Minutes: Jan 10, 2017
+Attendees: Will, Kevin, Dan, Garret, 
+
+1. Sample files hosted on dashif.org missing components https://github.com/Dash-Industry-Forum/dash.js/issues/1733. Issue is that http://vm2.dashif.org is an old site that should not be referenced for sample players. All samples players should be accessed at http://dashif.org/reference/players/javascript/v2.4.0/samples/....
+2. videojs features - would like documentation of mpd feature support , as well as manual representation selection, for contiguous and non-contiguous ranges. Contiguous can be accomplished by new minAllowedBitrate parameter.
+3. https://github.com/Dash-Industry-Forum/dash.js/issues/1722  - quickstart not working under 2.4. Dave has fix #1722. Will probably put in point release in next few weeks. 
+4. Dan - will improve charting in default player on next release. 
+5. Dan - working on retry logic, as discussed at f2f, for 2.5
+6. Dan - working on thumbnail support for 2.5. Torbjorn was working on proposal for DASH IF. @Will to then shop to JW/Shaka/Bitmovin. Brightcove would help work on this. 
+7. New time for call for easier European participation 
+8. Kevin - BOLA, merging with throughput rule. Switch up will have heavier bias towards throughput, as will startup, end of stream and Low latency. Related - #1641 merged yesterday, for ABR improvements, brings dropped frames rule, switch history. 
+9. Sprint planning - provisional point release 2.4.1 - code freeze on Jan 25th, release Feb 1st, then v2.5 code freeze on March 15th, release March 31st. 
+10. @Will - to ask European contributors what call time they would like. 
+11. Calls for 2017 to be bi-weekly from Jan 10th. 
+
+
+
+
+
 ## Minutes: Nov 22nd
 Attendees: Will, Dan, Tobbe, Garret (BC), Lloyd, 
 
