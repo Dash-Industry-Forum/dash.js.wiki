@@ -25,7 +25,7 @@
 * [Ad Insertion](http://dashif.org/reference/players/javascript/latest/samples/ad-insertion/index.html)
 * [Chromecast](http://dashif.org/reference/players/javascript/latest/samples/chromecast/index.html)
 * [Captioning VTT](http://dashif.org/reference/players/javascript/latest/samples/captioning/caption_vtt.html)
-* [Captioning EBU-TT-D](http://dashif.org/reference/players/javascript/latest/samples/dash-if-reference-player/?mpd=http://rdmedia.bbc.co.uk/dash/ondemand/elephants_dream/1/client_manifest-all.mpd)
+* [Captioning EBU-TT-D](http://dashif.org/reference/players/javascript/latest/samples/dash-if-reference-player/?mpd=http://rdmedia.bbc.co.uk/dash/ondemand/elephants_dream/1/client_manifest-all.mpd&autoplay=true)
 * [Optimized for Debugging EME Application](http://dashif.org/reference/players/javascript/latest/samples/dash-if-reference-player/eme.html)
 * [Fraunhofer Fokus Sample](http://se-mashup.fokus.fraunhofer.de:8080/ad-insertion)
 * [Akamai Sample](http://mediapm.edgesuite.net/dash/public/support-player/current/index.html)
