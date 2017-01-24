@@ -15,6 +15,17 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes: Jan 10, 2017
+Attendees: Will, Kevin, Dan, Garret, Tobbe, 
+
+1. Dan - regression in 2.3 to 2.4 for segmentTimeline, goal is fix for 2.4.1 to release next Wednesday. May be related to DVR changes that came in with 2.4. Should we perform time sync for segmentTimeline? Should not need it as it is clock-independent. 
+2. Dan - improved charting and UI for reference player. Can now choose which metric you want to chart. Can limit to 5 items to stop . Will add data to plot points that will display on hover-over. 
+3. Merged in ABR logic from BBC - should be resolved for point release. 
+4. Torbjorn - posted thumbnail proposal available at https://github.com/Dash-Industry-Forum/DASH-IF-IOP/blob/master/thumbnails/README.md. Please provide comments in the issue thread https://github.com/Dash-Industry-Forum/DASH-IF-IOP/issues/119. @Will to create working sample file.  @Dan to modify controlBar contrib. 
+5. Kevin - no updates on ABR logic. Working on merging throughput with Bola.
+6. Sprint planning on target - provisional point release 2.4.1 - code freeze on Jan 25th, release Feb 1st, then v2.5 code freeze on March 15th, release March 31st. 
+
+
 
 ## Minutes: Jan 10, 2017
 Attendees: Will, Kevin, Dan, Garret, 
