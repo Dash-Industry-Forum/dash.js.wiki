@@ -17,10 +17,10 @@
 * Ask Will Law to pull master and run "grunt release"
   * Ask Will to upload JSDoc and Min files to cdn.dashif.org under vx.x.x
   * Ask Will to upload Dash.js Reference player to Dash IF website and update the archive index page. 
-* Publish Release by going to saved draft and clicking publish. 
+* Publish Release by going to saved draft and clicking publish.
+* Update NPM https://www.npmjs.com/package/dashjs - Just go to package.json in dash.js in type "npm publish"
 * Get Tag release URL and Send out official Dash.js Release Email (Template Below)
 * Delete All RC Branches for cleanup
-* Update NPM https://www.npmjs.com/package/dashjs - Just go to package.json in dash.js in type "npm publish"
 
 
 ##### Email Template 
