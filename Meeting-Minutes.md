@@ -15,6 +15,21 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes: Feb 7, 2017
+Attendees: Will, Dan, Garret, Tobbe, 
+
+1. 2.4.1 was released on Feb 2nd - https://github.com/Dash-Industry-Forum/dash.js/releases/tag/v2.4.1. Thanks to everyone who submitted CRs for this point release. 
+2. Dan - status - reviewing some of the large PRs. Update for seek bug PR #1783 - concept of common earliest time. Differs from what is advertised in mpd. After appending, check available buffer. Delay seeking for live until buffered range is known. Next is Smooth streaming addition - abstracted nature, can be loaded separately. MSS package is implemented as optional inclusion. Tobbe - should we have a separate player? Build another index page for Smooth - different logo, DASH includes and pull-down samples. 
+3. Dan - looking at DRM tools inside support player
+4. Tobbe - some issues for subtitling - will address. Look at integrating imsc1 library. Also, thumbnail proposal is out and Will created working sample of thumbnail proposal: http://dash.edgesuite.net/akamai/bbb_30fps/bbb_with_tiled_thumbnails.mpd
+4. issue #1955 - manifest freezing on repeated seek. Garret to reply. Cannot replicate under Mac OS. Suggest update to newest Chrome 56. 
+4. Issue #1780 - Dan to investigate
+5. #1770 - mpd chaining. Feature request. First implementation can be brute force restart. May just be parsing manifest and then setting new source on complete. Dan may look at it. 
+5. Improves charts to show incoming caption data. Also add text tab. Add to issue for player. 
+4. 2.5 freeze on March 15th, release March 31st. 
+5. 2.6 tentative for code freeze May 15th, release May 25th. 
+
+
 ## Minutes: Jan 10, 2017
 Attendees: Will, Kevin, Dan, Garret, Tobbe, 
 
