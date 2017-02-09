@@ -8,7 +8,7 @@ Instructions for submitting your project proposal:
 
 ## Project suggestions:
 
-1. Low Latency CMAF support
+1. Low Latency CMAF support, including fetch() integration
 2. Adaption Algorithm Improvement.
 3. IMSC1 caption integration
 4. Using Http2 server push to reduce live stream latency. 
