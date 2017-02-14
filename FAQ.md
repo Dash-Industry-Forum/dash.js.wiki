@@ -26,3 +26,6 @@ Encoding/transcoding is a pretty complex topic. The FFmpeg/x264/mp4box workflow 
 ### Flow Chart Diagrams
 * [Non BOLA ABR Logic](https://github.com/Dash-Industry-Forum/dash.js/wiki/ABR-Logic)
 * [Scheduling and Buffer Flow](https://github.com/Dash-Industry-Forum/dash.js/wiki/Buffer-and-Scheduling-Logic)
+
+### How do I add a header to outgoing requests?
+* Currently, you need to extend the RequestModifier module. See https://github.com/Dash-Industry-Forum/dash.js/issues/1471#issuecomment-229291235
