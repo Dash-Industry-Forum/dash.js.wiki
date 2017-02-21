@@ -15,6 +15,20 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+
+## Minutes: Feb 21, 2017
+Attendees: Will, Dan, Dimitri, Garret, Nicolas, Bertrand, Tobbe, 
+
+1. Dimitri - what is process for contributing? No more extending the player. Fork the repository, CLA agreement to sign if not DASH IF member, should make task as to onboard as first time contributor, do you work in the fork, submit as PR, will be reviewed. Solve some bugs, work on items. 
+2. Bertrand, Nicolas - at Munich f2f, worked on submission for Smooth streaming integration. Static streams only.  Dan has not reviewed code lines, but has downloaded and built, building Akamai support player using that. Abstraction looks good. Not many changes in DASH layer or core streaming, adding MMS package. Updated ISOBOXER parsing library (16kB->20kB), to provide writing functions. Need to generate init segments and process media segments on the fly. Tobbe - thinking that updating ISOBOXER might break captioning? Consensus to go ahead and merge this PR. Reference player will be updated to have some Smooth samples. Will also create a separate sample app showing minimal implementation for Smooth. 
+3. Dan - announce to group , pulling back from developer, staying as manager and admin. More time to document, flow charts, PR review. 
+4. Garret - quality selection API beyond setMaxBitrateAllowed. Select any different combinations not required. Will add in setMinBitrateAllowed - will go ahead and submit PR. Open issue first, then create PR.
+5. Tobbe - look a bit in to, looking in to low delay, support chunked transfer mode. Implement fetch() on . Also look at subtitle PR.
+6. Heads up face-to-face May 16th Tuesday. @Will to put out save the date. 
+3. Dan integrated CodeClimates PR review tool last week. 
+4. 2.5 freeze on March 15th, release March 31st. 
+5. 2.6 tentative for code freeze May 15th, release May 25th. 
+
 ## Minutes: Feb 7, 2017
 Attendees: Will, Dan, Garret, Tobbe, 
 
