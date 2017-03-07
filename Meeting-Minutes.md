@@ -16,6 +16,31 @@ India Local +91 80 66251711
 India Toll Free 18004191191
 
 
+## Minutes: March 07, 2017
+Attendees: Dan, Tobbe, Dimitri,  Rik, Garrett
+
+1. Rik/Vudu has upgraded from 1.6 to 2.3
+    1. Dan will merge 1802 after call.  Ask Rik to make sure it works with smoke test vectors.  
+    2. Discussed PR #1783 , Rk, mentioned possible seek at start bug. Wondering if 1783 may fix
+        1. Vudu is seeing a wasted frag when using seek at start with #s
+            1. Asked Rik to investigate if time allows.
+2. Tobbe small fix for new Iso-boxer lib. 
+    1. Looking at IMSC PR again to see what is left
+    2. Risk due to missing TTML aspects
+3. Tobbe will create the issue for Image parsing Thumbs.
+    1. Rik would like to review design.
+4. Dimitri.  - Dan promised to get him a couple entry level bugs to get started
+    1. Dimitri - May work on Thumbnail implementation 
+5. Dan needs to get Getting Start Doc for Devs put together in the next two weeks to have for next bi-weekly.
+6. Garrett PR merge for the setMinAllowedBitrate.  Thanks for the work! 
+7. We decided to merge metrics limiter PR.  
+    * Not optimal but better than current.  
+8. Code climate pr integration is complete but not seeing it turned on yet.  Dan will follow up on this 
+9. Dan - Want to set up the code coverage next.
+10. New projects Tabs in Github.  
+    * We should use it to plan sprints instead of milestones.
+
+
 ## Minutes: Feb 21, 2017
 Attendees: Will, Dan, Dimitri, Garret, Nicolas, Bertrand, Tobbe, 
 
