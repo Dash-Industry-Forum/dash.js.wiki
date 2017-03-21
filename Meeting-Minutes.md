@@ -15,6 +15,16 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes: March 21, 2017
+Attendees: Will, Dan, Garret, 
+
+1. Thumbnail issue opened - https://github.com/Dash-Industry-Forum/dash.js/issues/1834 
+2. Dan - working on getting started guide https://github.com/Dash-Industry-Forum/dash.js/wiki/Developer-Getting-Started-Guide. Goal is break out main areas and give details about how they work. Will send out to group once ready. Also add to wiki links and readme. Release on Fri 24th. 
+3. PR integration by Code Climate - needs to be limited to just src folder. 
+3. Readme should link to wiki, since many do not know it is there. 
+4. ITV question about requestMediaKeySystemAccess and http vs https. Dan will open isue. May not be able to avoid requiring https page load for using ClearKey. 
+5. Dan - goal is to merge all PRs except last three this week. 
+3. Berlin face-to-face meeting - Tues May 16th. Registration opened today with Fraunhofer. Will to create Wiki page for collecting agenda items and also send out email about event. 
 
 ## Minutes: March 07, 2017
 Attendees: Dan, Tobbe, Dimitri,  Rik, Garrett
