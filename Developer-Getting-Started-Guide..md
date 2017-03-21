@@ -26,7 +26,7 @@ export default factory;
 ```
 * This is an example of how you can expose class CONST or other objects to the rest of the codebase.  
 ```js
-factory.events = MediaPlayerEvents;
+factory.events = MediaPlayerEvents; (Take note of how we expose the public event class from mediaplayer.  More info in section EVENTS.)
 factory.DEFAULT_UTC_TIMING_SOURCE = DEFAULT_UTC_TIMING_SOURCE;
 ```
 * Finally, All objects need a reference name so you lookup object post creation to extend or override. 
@@ -35,10 +35,19 @@ MediaPlayer.__dashjs_factory_name = 'MediaPlayer';
 ```
 
 
-
-
 ## MediaPlayer
-* MediaPlayer is the main API layer and acts like a facade to the streaming library.
-*  
+* Is the main entry point to the project and is responsible for initialization.
+* Is the main API layer and acts like a facade to the streaming library.
+* All public API is listed in the instance object.
+* Uses MediaPlayerModel.js to hold state for configurations set via API. 
+* Exposes events to player developer via the MediaPlayer.events.<EVENT_NAME> syntax
 
+
+
+## Events
+* EventBus.js
+* Event Aggregation system
+* public_
+* Events.js vs 
+ * CoreEvents vs MediaPlayerEvents vs ProtectionEvents.
  
