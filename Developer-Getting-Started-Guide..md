@@ -14,6 +14,28 @@
 * This class is a critical factory responsible for the creation of all the objects initialized by calling player.create()
 * At the bottom of every file in the project you will see some FactoryMarker logic. Please get familiar with this code. If you add a singleton or a class you will need to follow this method. 
 
+* This is an example of MediaPlayerModel.js being created as a singleton. 
+```js
+let factory = FactoryMaker.getSingletonFactory(MediaPlayerModel);
+export default factory;
+```
+* This is an example of MediaPlayer.js being created as a class. 
+```js
+let factory = FactoryMaker.getClassFactory(MediaPlayer);
+export default factory;
+```
+* This is an example of how you can expose class CONST or other objects to the rest of the codebase.  
+```js
+factory.events = MediaPlayerEvents;
+factory.DEFAULT_UTC_TIMING_SOURCE = DEFAULT_UTC_TIMING_SOURCE;
+```
+* Finally, All objects need a reference name so you lookup object post creation to extend or override. 
+```js
+MediaPlayer.__dashjs_factory_name = 'MediaPlayer';
+```
+
+
+
 
 ## MediaPlayer
 * MediaPlayer is the main API layer and acts like a facade to the streaming library.
