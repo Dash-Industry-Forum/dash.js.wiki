@@ -1,1 +1,19 @@
-The dash.js project is holding its annual European face-to-face meeting on Tuesday May 16th in Berlin.
+The dash.js project is holding its annual European face-to-face meeting on Tuesday May 16th in Berlin. This meeting is open to all dash.js contributors, committers and interested parties to present/discuss architectural, feature, scope and planning input for the project. The meeting is free to attend. Lunch will be provided and there will also be a dinner in the evening. 
+
+This meeting is being held at the Fraunhofer Fokus campus at Kaiserin-Augusta-Allee 31, 10589, Berlin. It is co-located with the 6th Annual Media Web Symposium https://www.fokus.fraunhofer.de/go/mws . These two events are part of the "[media Web Week](https://www.fokus.fraunhofer.de/media-web-week-b2e6ca20bd4dfca4)" - 5 days of the latest insights in internet delivered media such as 360°/VR Streaming, multiscreen interaction, media sync, SmartTV/HbbTV, protected adaptive streaming, related standardization and market development, with a strong focus on MPEG DASH. All events are free to attend. This is a fantastic opportunity to meet industry experts around media and explore the industry context in which dash.js resides. 
+
+Registration is open. You can register for all events at [https://mws17.eventbrite.de ](https://mws17.eventbrite.de ), although it is possible to only register for and attend the dash.js meeting. We have a limit of 25 attendees for the dash.js meeting, so please register early. 
+
+Our agenda for the meeting is community-driven. After registering, please add the items you would like to have discussed to the list below. Also include any demos that you would like to show. Closer to the date I will then create the finalized agenda for the day.
+
+Hope to see you in Berlin in May!
+
+Cheers
+Will
+
+
+---------------------  Edit this page to add your desired agenda items below ---------------------
+1. DRM support - status, polyfills, workflow
+2. CMAF low latency chunks and fetch() support
+3. Documentation and developer resources
+4. Captioning and IMSC1
