@@ -6,6 +6,16 @@ This meeting is being held at the Fraunhofer Fokus campus at Kaiserin-Augusta-Al
 
 Our agenda for the meeting is community-driven. After registering, please add the items you would like to have discussed to the list below. Also include any demos that you would like to show. Closer to the date I will then create the finalized agenda for the day.
 
+* 09:00 – 9:30: Welcome and introductions
+* 09:30 – 12:00: Morning session
+* 12:00 – 13:00: Lunch
+* 13:00 – 15:00: Afternoon session
+* 15:00 – 15:30: Coffee break
+* 15:30 – 17:00: Late afternoon session 
+* 17:00 – 18:00: Reception
+* 18:00 – 21:00: Dinner
+
+
 Hope to see you in Berlin in May!
 
 Cheers
