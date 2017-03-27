@@ -1,0 +1,1 @@
+The dash.js project is holding its annual European face-to-face meeting on Tuesday May 16th in Berlin.
