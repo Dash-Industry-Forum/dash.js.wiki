@@ -2,7 +2,7 @@ The dash.js project is holding its annual **European face-to-face meeting** on T
 
 This meeting is being held at the Fraunhofer Fokus campus at Kaiserin-Augusta-Allee 31, 10589, Berlin. It is co-located with the 6th Annual [Media Web Symposium](https://www.fokus.fraunhofer.de/go/mws ). These two events are part of the "[Media Web Week](https://www.fokus.fraunhofer.de/media-web-week-b2e6ca20bd4dfca4)" - 5 days of the latest insights in internet delivered media such as 360°/VR Streaming, multiscreen interaction, media sync, SmartTV/HbbTV, protected adaptive streaming, related standardization and market development, with a strong focus on MPEG DASH. All events are free to attend. This is a fantastic opportunity to meet industry experts around media and explore the industry context in which dash.js resides. 
 
-**Registration is open**. You can register for all events at [https://mws17.eventbrite.de ](https://mws17.eventbrite.de ), although it is possible to only register for and attend the dash.js meeting. We have a limit of 25 attendees for the dash.js meeting, so please register early. 
+**Registration is open**. You can register for all events at [https://mws17.eventbrite.de ](https://mws17.eventbrite.de ), although it is possible to only register for and attend the dash.js meeting. We have a limit of 30 attendees for the dash.js meeting, so please register early. 
 
 Our agenda for the meeting is community-driven. After registering, please add the items you would like to have discussed to the list below. Also include any demos that you would like to show. Closer to the date I will then create the finalized agenda for the day.
 
