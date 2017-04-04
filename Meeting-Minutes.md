@@ -15,6 +15,22 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+
+## Minutes: April 4th, 2017
+Attendees: Dan, Garret, Tobbe, Rik. 
+
+1. Please submit any open PR by end of day PDT April 5th.  Looking to test for two weeks and release by Wednesday April 19th!
+2. Dan - Will create a new list for refactoring standards when changing ES5 code.  
+3. Dan Merged 6 PRS this morning and is still reviewing for 2.5. release.
+4. Dan will create change list for release.
+5. Rick would like to work on adding logic to clear forward buffer as well as past.  
+    1. Discussed if action can happen sync or async.  Options including queues or loops with lists etc.  
+    2. Recommended Rik to look at MediaController and BufferController regarding Multiple Audio Track switching as we do some forward pruning for this as well.  We should merge this logic solve this as eloquently as possible.
+6. Tobbe has an intern look at ULL for live sim - couple months of work. 
+    1. Looking at Large PR for Text Track to help code review.  Dan really appreciates this!  
+    2. Dan Will review as well.
+
+
 ## Minutes: March 21, 2017
 Attendees: Will, Dan, Garret, 
 
