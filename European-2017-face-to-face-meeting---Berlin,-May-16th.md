@@ -13,7 +13,7 @@ Our agenda for the meeting is community-driven. After registering, please add th
 * 15:00 – 15:30: Coffee break
 * 15:30 – 17:00: Late afternoon session 
 * 17:00 – 18:00: Reception
-* 18:00 – 21:00: Dinner
+* 18:00 – 21:00: Dinner at http://www.markthalleberlin.com
 
 
 Hope to see you in Berlin in May!
