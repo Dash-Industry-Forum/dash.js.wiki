@@ -91,6 +91,9 @@ http://dashif.org/reference/players/javascript/v[VERSION HERE]/samples/dash-if-r
 Samples Page
 http://dashif.org/reference/players/javascript/v[VERSION HERE]/samples/index.html
 
+Official NPM Project
+https://www.npmjs.com/package/dashjs
+
 Release Notes v[VERSION HERE]
 [ADD NOTES HERE]
 </pre>
