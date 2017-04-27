@@ -14,10 +14,11 @@
   * Title release Dash.js vX.X.X
   * Add Release Notes created before hand.
   * Save as Draft for now.
-* Ask Will Law to pull master and run "grunt release"
-  * Ask Will to upload JSDoc and Min files to cdn.dashif.org under vx.x.x
-  * Ask Will to upload Dash.js Reference player to Dash IF website and update the archive index page. 
-* Publish Release by going to saved draft and clicking publish.
+* Pull master and run "grunt release"
+  * Ask gatekeeper to upload JSDoc and ALL .js and .map files to cdn.dashif.org under vx.x.x and under latest
+  * Ask gatekeeper to upload Dash.js Reference player to Dash IF website 
+  * Update and upload the archive index page for the player. 
+* Publish Release by going to saved draft and clicking publish. 
 * Update NPM https://www.npmjs.com/package/dashjs - Just go to package.json in dash.js in type "npm publish"
 * Get Tag release URL and Send out official Dash.js Release Email (Template Below)
 * Delete All RC Branches for cleanup
