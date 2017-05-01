@@ -26,5 +26,5 @@ Will
 1. DRM support - status, polyfills, workflow
 2. CMAF low latency chunks and fetch() support
 3. Documentation and developer resources
-4. Captioning and IMSC1
+4. Captioning and IMSC1 - https://github.com/Dash-Industry-Forum/dash.js/pull/1693 
 5. SANDLibrary and SANDServer
