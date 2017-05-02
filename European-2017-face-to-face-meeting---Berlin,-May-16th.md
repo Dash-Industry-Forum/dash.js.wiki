@@ -33,5 +33,6 @@ Will
 8. Project Admin list review and nominations for new admins additions.
 9. PR - Code review process. 
 10. RC/testing cycle review process
+11. Budget from Dash IF to hire dev.
 
 
