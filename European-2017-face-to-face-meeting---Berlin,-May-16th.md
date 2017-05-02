@@ -30,3 +30,8 @@ Will
 5. SANDLibrary and SANDServer
 6. Support for MPD chaining https://github.com/Dash-Industry-Forum/dash.js/issues/1770
 7. More European-friendly bi-weekly call time
+8. Project Admin list review and nominations for new admins additions.
+9. PR - Code review process. 
+10. RC/testing cycle review process
+
+
