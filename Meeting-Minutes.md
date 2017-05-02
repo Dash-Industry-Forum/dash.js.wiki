@@ -16,6 +16,19 @@ India Local +91 80 66251711
 India Toll Free 18004191191
 
 
+## Minutes: May 2nd, 2017
+Attendees: Will, Dan, Tobbe,
+
+1. 2.5 Release went out last Friday. https://github.com/Dash-Industry-Forum/dash.js/releases/tag/v2.5.0 . Thanks to the many contributors and to Dan for packaging the release. No obvious point release issues. Not getting much response on testing. Are people testing and not finding issues?. Will add release process and testing procedures for f2f. Reactive rather than proactive.
+2. Tobbe - bug in Edge browser. Redirect not happening. Workaround is possible but is it the right thing to do per spec? @Tobbe to raise at f2f. 
+3. Errors found in CEA608/609 - nice - Tobbe to review. 
+4. IMSC1 support - Pierre is asking for update. Code is in separate branch currently for safety. Will make 2.6 release target for IMSC1 text support. Priority due to CMAF and ATSC support.
+5. Tobbe found bug with segmentTimeline. Video content was two hours behind but it played. Audio switch however caused audio to jump two hours forward. Will file issue. 
+6. Thumbnail support - no community input received on proposal. Will push for standardization at DASH IF f2f. 
+6. Face-to-face meeting, Berlin - May 16th, 2016. Currently sold out. All participants to please add requested agenda items to the wiki page at https://github.com/Dash-Industry-Forum/dash.js/wiki/European-2017-face-to-face-meeting---Berlin,-May-16th.
+
+
+
 ## Minutes: April 4th, 2017
 Attendees: Dan, Garret, Tobbe, Rik. 
 
