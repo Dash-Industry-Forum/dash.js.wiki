@@ -29,3 +29,4 @@ Will
 4. Captioning and IMSC1 - https://github.com/Dash-Industry-Forum/dash.js/pull/1693 
 5. SANDLibrary and SANDServer
 6. Support for MPD chaining https://github.com/Dash-Industry-Forum/dash.js/issues/1770
+7. More European-friendly bi-weekly call time
