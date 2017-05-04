@@ -37,4 +37,5 @@ Will
 12. Architecture - Adding unit tests and removal of singleton pattern
 13. Implementing of Dash Events
 14. Implementing offline playback
+15. Hiring a developer for DASH IF
 
