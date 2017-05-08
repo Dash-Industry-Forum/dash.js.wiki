@@ -38,4 +38,5 @@ Will
 13. Implementing of Dash Events
 14. Implementing offline playback
 15. Hiring a developer for DASH IF
+16. Live stream segment request timing - see http://24x7dash-i.akamaihd.net/dash/live/900080/dash-demo/dash.mpd and https://msl32test2-i.akamaihd.net/dash/live/257940/bostonlab/dash.mpd 
 
