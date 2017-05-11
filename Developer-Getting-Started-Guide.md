@@ -1,7 +1,7 @@
 ## General Tips
 * Please start by making sure you have read the [README.md](https://github.com/Dash-Industry-Forum/dash.js/blob/development/README.md)
 * Follow the code standards set by the .jscsrc config.  
-* Just run the grunt debug for quick builds during development. 
+* Just run ``grunt debug`` quick build during dev. 
 * Make sure you run grunt before you commit so that you may catch test failures,  lint issues,  or syntax errors. 
 
 ## Project Structure
