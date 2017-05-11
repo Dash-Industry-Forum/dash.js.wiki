@@ -44,4 +44,5 @@ Will
 19. [Jani] Roadmap items, like CMAF, EME’s setServiceCertificate API support (Chrome 59 -  Verified Media Path feature), etc…
 20. [Jani] Keyrotation: - 1) would it be possible to use this feature if only the init segment carries PSSH and that does not get updated when keys rotate, however, the ‘sgpd’ box in segments are updated with the corresponding KID upon key change? 2) According to my latest information root-leaf keyrotation is the default method in Edge (PlayReady) environment. Would it be possible to enforce the basic crypto-period key rotation feature instead of the default one?
 21. Akamai MAE 2.0 demo
+22. Buglist - it's large. How do we encourage people to work through it? Triage process ?
 
