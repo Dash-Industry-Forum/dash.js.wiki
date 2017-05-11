@@ -43,7 +43,6 @@ MediaPlayer.__dashjs_factory_name = 'MediaPlayer';
 * Exposes events to player developer via the MediaPlayer.events.<EVENT_NAME> syntax
 
 
-
 ## Events
 * EventBus.js
 * Event Aggregation system
@@ -52,7 +51,7 @@ MediaPlayer.__dashjs_factory_name = 'MediaPlayer';
  * CoreEvents vs MediaPlayerEvents vs ProtectionEvents.
 
 ## Stream, StreamController, StreamProcessor
-* There is a Stream instance created for every period by the StreamController.
+* There is a Stream instance for every period in the MPD. Created by the StreamController.
 * StreamController will handle the transition to the next stream if there are multiple periods.
 * StreamController flush metrics for the stream upon ending.
 * StreamController will open and close new media sources for each period.
