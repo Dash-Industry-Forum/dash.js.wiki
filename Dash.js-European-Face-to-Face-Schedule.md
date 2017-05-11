@@ -1,10 +1,6 @@
 ### 09:00 – 9:30: Welcome
 * Welcome and introductions.
-* More European-friendly bi-weekly call time.
-* Project Admin list review and nominations for new admins additions.
-* Hiring a developer for DASH IF - Budget from Dash IF to hire dev.
 ### 09:30 – 12:00: Morning session.
-
 * Documentation and developer resources
 * Overview of Dash.js core classes, event and general project Architecture.
 * Architecture - Adding unit tests and removal of singleton pattern.
@@ -25,9 +21,12 @@
 * Track switching and segments dowload scheduling - https://github.com/Dash-Industry-Forum/dash.js/issues/1926.
 * Live stream segment request timing - see http://24x7dash-i.akamaihd.net/dash/live/900080/dash-demo/dash.mpd and https://msl32test2-i.akamaihd.net/dash/live/257940/bostonlab/dash.mpd.
 * SegmentTimeline, dash.js deliberately does not look at UTCTiming at all.Some other players, notably shaka-player, uses UTCTiming also for SegmentTimeline.See https://github.com/Dash-Industry-Forum/dash.js/issues/1916#issuecomment-300471402.
+* Project Admin list review and nominations for new admins addition
 * RC/testing cycle review process ([bbert] add automatic functional testing?).
 * PR - Code review process.
 * Buglist - it's large. How do we encourage people to work through it? Triage process?
 * Roadmap items, like CMAF, EME’s setServiceCertificate API support (Chrome 59 - Verified Media Path feature), etc…
+* More European-friendly bi-weekly call time.
+* Hiring a developer for DASH IF - Budget from Dash IF to hire dev.
 ### 17:00 – 18:00: Reception
 ### 18:00 – 21:00: Dinner at http://www.markthalleberlin.com
