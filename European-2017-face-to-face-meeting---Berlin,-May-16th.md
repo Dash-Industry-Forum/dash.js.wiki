@@ -32,7 +32,7 @@ Will
 7. More European-friendly bi-weekly call time
 8. Project Admin list review and nominations for new admins additions.
 9. PR - Code review process. 
-10. RC/testing cycle review process
+10. RC/testing cycle review process ([bbert] add automatic functional testing?)
 11. Budget from Dash IF to hire dev.
 12. Architecture - Adding unit tests and removal of singleton pattern
 13. Implementing of Dash Events
