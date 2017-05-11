@@ -36,15 +36,14 @@ MediaPlayer.__dashjs_factory_name = 'MediaPlayer';
 
 
 ## MediaPlayer
-* Is the main entry point to the project and is responsible for initialization.
-* Is the main API layer and acts like a facade to the streaming library.
+* Main entry point to the project and is responsible for initialization.
+* Main API layer and acts like a facade to the streaming library.
 * All public API is listed in the instance object.
 * Uses MediaPlayerModel.js to hold state for configurations set via API. 
-* Exposes events to player developer via the MediaPlayer.events.<EVENT_NAME> syntax
-
+* Exposes events to player developer via MediaPlayer.events.<EVENT_NAME>.
 
 ## Events
-* EventBus.js
+* EventBus.js - 
 * Event Aggregation system
 * public_
 * Events.js vs 
