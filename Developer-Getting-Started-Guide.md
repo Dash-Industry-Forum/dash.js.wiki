@@ -52,6 +52,10 @@ MediaPlayer.__dashjs_factory_name = 'MediaPlayer';
  * CoreEvents vs MediaPlayerEvents vs ProtectionEvents.
 
 ## Stream, StreamController, StreamProcessor
+* There is a Stream instance created for every period by the StreamController.
+* StreamController will handle the transition to the next stream if there are multiple periods.
+* StreamController flush metrics for the stream upon ending.
+* StreamController will open and close new media sources. Per period. Forced now but it should look at codec before closing.  
 
 
 ## ScheduleController
