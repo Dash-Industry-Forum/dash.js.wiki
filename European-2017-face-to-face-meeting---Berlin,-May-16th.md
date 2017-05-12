@@ -23,7 +23,7 @@ Will
 
 
 ---------------------  Edit this page to add your desired agenda items below ---------------------
-1. DRM support - status, polyfills, workflow
+1. DRM support - status, polyfills, workflow, key rotation
 2. CMAF low latency chunks and fetch() support
 3. Documentation and developer resources
 4. Captioning and IMSC1 - https://github.com/Dash-Industry-Forum/dash.js/pull/1693 
@@ -46,5 +46,8 @@ Will
 20. [Jani] Keyrotation: - 1) would it be possible to use this feature if only the init segment carries PSSH and that does not get updated when keys rotate, however, the ‘sgpd’ box in segments are updated with the corresponding KID upon key change? 2) According to my latest information root-leaf keyrotation is the default method in Edge (PlayReady) environment. Would it be possible to enforce the basic crypto-period key rotation feature instead of the default one?
 21. Akamai MAE 2.0 demo
 22. Buglist - it's large. How do we encourage people to work through it? Triage process ?
-23. Live MSS support
-
+23. Live MSS support (incl. timestamp overflow)
+24. Multiperiod Live Use Cases and signaling:
+    * KeyRotation (connected to point 1)
+    * Ad Insertion
+    * Black Out
