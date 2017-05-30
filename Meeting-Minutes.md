@@ -15,6 +15,17 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes: May 30th, 2017
+Attendees: Will, Dan, Kevin, Rik, 
+
+1. Rik - issues with buffer size on xbox 1. Made code changes in bufferController, to prune before and after playback head. Seems to be working well in his testing. Also changes to nextFragmentRule, doesn't take in to account size of fragment about to append, gets in loop when it appends over trim limit. 
+2.Dan counseled to examine the buffer controll APIs on mediaplayer (stable and top-bitrate) and set them appropriately for memory constrained devices like SmartTVs. Defaults are 12s and 30s for VOD. 
+3. Dan pushed in PR around CodeClimate, restricting to source folder, trying to get all admin's access
+4. CLA git system, Will asked where clicks are stored. @Dan to investigate.
+5. @Dan to pull in open PRs. 
+5. 2.6 Sprint dates - Code freeze July 5th, release July 14th. 
+
+
 
 ## Minutes: May 2nd, 2017
 Attendees: Will, Dan, Tobbe,
