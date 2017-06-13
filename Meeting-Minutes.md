@@ -15,6 +15,19 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes: June 13th, 2017
+Attendees: Will, Dan, Kevin, Tobbe, 
+
+1. Tobbe - CEA608/708  - changes with Chuck Wilson, Dan merged PR. SegmentTimeline PR still open. @Dan will follow up. Student working on chunk transfer encoding with cmaf chuncks, has 6s segments with 2s delay with 1s chunks. Fetch api is working. Not checked in yet. Missing availabilityTimeOffset support in player, will need to add that too. 
+2. livesim - code for cmaf low latency in private branch. Will be pushed to livesim in later summer. 
+3. Dan - pulled in 8 PRs. 
+4. Kevin - working on ABR improvements. Current plan to abstract throughput utilities out of throughput rule in to class about throughput history. Followed by plan to migrate from BOLA to throughput and back dynamicaly and get best of both worlds for switching. 
+5. Code climate - signing in is a problem. Only allows single admin. @Dan will remove. 
+5. Axinom has bunch of on CPIX. Akamai implementing for transcoding. 
+6. Will has moved reference player hosting to reference.dashif.org, to allow for loading under http and https. Necessary for EME testing and development.  Also reworking test vector URLs to use https where available. 
+7. Reminder to discuss installing jenkins on reference.dashif.org and use it as a build machine. 
+8. Live source sim, gets overloaded. Looking at monitoring. Lot of streaming, average is 4Mbps. Will boost to more powerful EC2 instance. 
+
 ## Minutes: May 30th, 2017
 Attendees: Will, Dan, Kevin, Rik, 
 
