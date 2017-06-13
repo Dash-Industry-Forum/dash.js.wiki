@@ -29,3 +29,7 @@ Encoding/transcoding is a pretty complex topic. The FFmpeg/x264/mp4box workflow 
 
 ### How do I add a header to outgoing requests?
 * Currently, you need to extend the RequestModifier module. See https://github.com/Dash-Industry-Forum/dash.js/issues/1471#issuecomment-229291235
+
+
+### How do I destroy the player?
+* Only MediaPlayer.reset() should be required to destroy the player.
