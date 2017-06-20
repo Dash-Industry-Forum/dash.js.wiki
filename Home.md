@@ -36,7 +36,7 @@ If you just want a DASH player to use and don't need to see the code or commit t
 ## CDN mounted minified files
 Both released and nightly versions of the minified files are mounted and available for your free and unrestricted use.
 
-The latest release version (accessible via both http and https) are available below:
+The latest release version (accessible via both http and https) are available below: 
 
 **All (contains all libraries and code you need to run the player)**
 * [http://cdn.dashjs.org/latest/dash.all.min.js](http://cdn.dashjs.org/latest/dash.all.min.js)
@@ -59,8 +59,8 @@ The latest release version (accessible via both http and https) are available be
 
 **Nightly build**
 A nightly build of the minified files (actually built every 15min) is also accessible online at
-* [dash.all.debug.js](http://mediapm.edgesuite.net/dash/public/nightly/dist/dash.all.debug.js)
-* [dash.all.min.js](http://mediapm.edgesuite.net/dash/public/nightly/dist/dash.all.min.js)
+* [dash.all.debug.js](http://reference.dashif.org/dash.js/nightly/dist/dash.all.debug.js)
+* [dash.all.min.js](http://reference.dashif.org/dash.js/nightly/dist/dash.all.min.js)
 
 
 ***
