@@ -1,12 +1,7 @@
-A number of performance issues were resolved by
-https://github.com/Dash-Industry-Forum/dash.js/pull/1191
+BOLA is an ABR algorithm that determines bitrate from buffer occupancy. As the buffer occupancy grows, higher-bitrate segments are preferred. As the buffer occupancy drops, lower-bitrate segments are preferred. More details behind the idea can be found at https://arxiv.org/abs/1601.06748.
 
-### Issue Tracker
-1. https://github.com/Dash-Industry-Forum/dash.js/issues/1152
-2. https://github.com/Dash-Industry-Forum/dash.js/issues/1204
+BolaRule implements the BOLA algorithm within the dash.js framework. It has to make allowances for the fact that it is not the only rule controlling the buffer. For example, DroppedFramesRule bans bitrates which cause the video player to drop frames, probably because of CPU limitations. Also, situations such as live streaming limit how much the buffer can grow. As such, BolaRule needs to keep track of changes in the buffer level beyond its control. It keeps a placeholder buffer level which compensates for buffer depletion beyond BolaRule's control. However, the placeholder buffer does not have real video content, so it serves little to protect against rebuffering. BolaRule relies on InsufficientBufferRule to solve this problem - if the placeholder buffer leads BolaRule to make an optimistic bitrate choice which would lead to rebuffering, InsufficientBufferRule still limits the bitrate choice to some safe level.
 
-### Other Known Issues
-* Needs fix to work well in multiperiod.
-* Does not yet consider downloading at a lower quality for quicker seeking.
-* Assumes buffer target is 12s &mdash; this is the case in vanilla dash.js but might be different in other projects.
-* Abandonment is not active during startup (first few fragments).
+BolaRule can be activated using MediaPlayer.enableBufferOccupancyABR(true). Otherwise the ABR decisions are mainly controlled by ThroughputRule.
+
+Since BolaRule is stronger when sufficient buffer levels can be maintained and ThroughputRule is stronger during transient conditions, it is desirable to combine the best of both rules. The PR [#2083](https://github.com/Dash-Industry-Forum/dash.js/pull/2083) attempts to get this balance, using ThroughputRule for startup and low-buffer conditions and using BolaRule for high-buffer conditions.
