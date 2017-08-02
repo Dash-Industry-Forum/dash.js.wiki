@@ -1,3 +1,5 @@
+See [ABR Logic](https://github.com/Dash-Industry-Forum/dash.js/wiki/ABR-Logic).
+
 ABR (Adaptive Bitrate) describes the logic to determine the best quality (video and audio) without stalling the playback.
 
 Basically the adaption logic in dash.js v1.5 is handled by 4 rules (see ABRRulesCollection.js):
