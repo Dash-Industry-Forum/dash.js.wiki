@@ -31,6 +31,8 @@ The above rules are used before a new segment download starts. If the bandwidth 
 
 The following are **simplified** diagrams outlining ABR rules management.
 
+[zoom in](https://docs.google.com/drawings/d/1e8_ssJEwG7FCRgaKevkoZKlS_dmP6BbnUb98RlQuRBY/edit?usp=sharing)<br>
 ![](https://docs.google.com/drawings/d/1e8_ssJEwG7FCRgaKevkoZKlS_dmP6BbnUb98RlQuRBY/pub?w=856&h=828)
 
+[zoom in](https://docs.google.com/drawings/d/1r97FwEtpC1sX02WY9XDUHKi4j4hbPBstIzUYwXWLEfs/edit?usp=sharing)<br>
 ![](https://docs.google.com/drawings/d/1r97FwEtpC1sX02WY9XDUHKi4j4hbPBstIzUYwXWLEfs/pub?w=1173&h=788)
