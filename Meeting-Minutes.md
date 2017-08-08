@@ -15,6 +15,18 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes: August 8th, 2017
+Attendees: Will, Dan, Kevin,
+
+1. Kevin - 3 PRs on ABR logic. #2083 , merging between BOLA and throughput rule, maintains bitrate between handover. BBC also said would run some test to verify. @Kevin - ping them to remind. Add API to block Bola if required? 
+2. Kevin #2094 - throughput history improvement. Shifting to exponential moving average. Also updated abandonRequest rule.
+3. Have 28 PRs now. @Dan to organize an admin meeting to merge in PRs around August 22nd . Invite EpicLabs. Outside of this call at Euro friendly time. Also will pull in some PRs at back of list. 
+4. FOMS conference happening in San Francisco Oct 3/4 followed by DEMUXED conference. Silvia has travel scholarships available for FOMS. 
+5. Next f2f - suggestion to hold it in Feb in Denver, hosted by Comcast? 
+4. 2.6 release updates - shifting right due to European holidays - new Code freeze August 18th, release August 25th. @Dan to send email today. 
+
+
+
 ## Minutes: June 13th, 2017
 Attendees: Will, Dan, Kevin, Tobbe, 
 
