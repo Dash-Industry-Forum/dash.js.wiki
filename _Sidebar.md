@@ -14,7 +14,7 @@
 * [Archives of our bi-weekly calls](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-Minutes)
 
 ### Sample Player
-* [Dash IF Reference Player](http://dashif.org/reference/players/javascript/index.html)
+* [Dash IF Reference Player](http://reference.dashif.org/dash.js/)
 * [Auto-load Single Video Src](http://dashif.org/reference/players/javascript/latest/samples/getting-started-basic-embed/auto-load-single-video-src.html)
 * [Auto-load Single Video](http://dashif.org/reference/players/javascript/latest/samples/getting-started-basic-embed/auto-load-single-video.html)
 * [Auto-load Single Video With Context and Source](http://dashif.org/reference/players/javascript/latest/samples/getting-started-basic-embed/auto-load-single-video-with-context-and-source.html)
