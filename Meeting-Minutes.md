@@ -16,7 +16,7 @@ India Local +91 80 66251711
 India Toll Free 18004191191
 
 
-## Minutes: August 8th, 2017
+## Minutes: August 22nd, 2017
 Attendees: Will, Dan, Tobbe
 
 1. Dan - pulled in > 30 PRs in last two weeks. Code freeze was last Friday for 2.6. Will pull some additional unit tests as they will not affect major functions. Test . 
