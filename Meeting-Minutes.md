@@ -15,6 +15,17 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+
+## Minutes: August 8th, 2017
+Attendees: Will, Dan, Tobbe
+
+1. Dan - pulled in > 30 PRs in last two weeks. Code freeze was last Friday for 2.6. Will pull some additional unit tests as they will not affect major functions. Test . 
+2. Send out email with RC1 later today for testing.
+3. Intro Epic Labs to Dan - @Dan to propose some time slots that work. @Will to ask for github user names. 
+4. DASH IF picked thumb-nail implementation to be first issue to be addressed by Epic. 
+5. Tobbe - live segmentTimeline switching audio languages track is broken - looking in to it. #1928
+6. Test RC1 everyone!
+
 ## Minutes: August 8th, 2017
 Attendees: Will, Dan, Kevin,
 
