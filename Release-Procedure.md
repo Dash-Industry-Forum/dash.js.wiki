@@ -70,8 +70,8 @@ http://cdn.dashjs.org/v[VERSION HERE]/dash.all.min.js
 http://cdn.dashjs.org/v[VERSION HERE]/dash.all.debug.js
 
 MediaPlayer:
-http://cdn.dashjs.org/v2.1.0/dash.mediaplayer.min.js
-http://cdn.dashjs.org/v2.1.0/dash.mediaplayer.debug.js
+http://cdn.dashjs.org/v[VERSION HERE]/dash.mediaplayer.min.js
+http://cdn.dashjs.org/v[VERSION HERE]/dash.mediaplayer.debug.js
 
 Metrics Reporting:
 http://cdn.dashjs.org/v[VERSION HERE]/dash.reporting.min.js
@@ -89,10 +89,10 @@ The latest docs are also available here:
 http://cdn.dashjs.org/v[VERSION HERE]/jsdoc/index.html
 
 DASH-IF Hosted Player:
-http://dashif.org/reference/players/javascript/v[VERSION HERE]/samples/dash-if-reference-player/index.html
+http://reference.dashif.org/dash.js/v[VERSION HERE]/samples/dash-if-reference-player/index.html
 
 Samples Page
-http://dashif.org/reference/players/javascript/v[VERSION HERE]/samples/index.html
+http://reference.dashif.org/dash.js/v[VERSION HERE]/samples/
 
 Official NPM Project
 https://www.npmjs.com/package/dashjs
