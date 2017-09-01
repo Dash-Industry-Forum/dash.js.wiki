@@ -94,6 +94,9 @@ http://reference.dashif.org/dash.js/v[VERSION HERE]/samples/dash-if-reference-pl
 Samples Page
 http://reference.dashif.org/dash.js/v[VERSION HERE]/samples/
 
+Archived versions of the Reference Player
+http://reference.dashif.org/dash.js/
+
 Official NPM Project
 https://www.npmjs.com/package/dashjs
 
