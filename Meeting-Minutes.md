@@ -15,6 +15,16 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes September 19th 2017 (IBC week)
+Attendees: Dan, Bob
+
+- BBC is using 2.6 in production no issues so far.
+- Bob may be able to check 2.6 against 2.5 regarding ABR improvements.  Looking good so far.  
+- Bob is looking at Safari bug 
+- Bob is looking at getting Dash.js to work without video element attached.
+- Dan is working with epiclabsDASH as needed.  
+- Dan Wants to work on release cadence - make it much quicker now we have epic lab onboard (DASH-IF sponsored developer).
+- Everyone else is at IBC enjoying the Dash IF party ;)
 
 ## Minutes: August 22nd, 2017
 Attendees: Will, Dan, Tobbe
