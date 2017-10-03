@@ -15,7 +15,18 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
-## Minutes September 19th 2017 (IBC week)
+## Minutes October 3rd, 2017
+Attendees: Bob, J. Oliva
+
+1. Nico and J. Oliva (Epic Labs) are looking at some issues that could be related with buffer management and pruning logic.
+2. J. Oliva sets code freeze on October 4th. Release scheduled for October 11th.
+3. J. Oliva. Pulled in PRs that fix issues in requests management and captions layout.
+4. Bob is looking at an issue related with playback get stalled after 25 minutes playing a specific live stream.
+5. Bob, J. Oliva. OK to pull in PR #2154: Update Module Management.
+6. Everyone - Test RC1! :)
+
+
+## Minutes September 19th, 2017 (IBC week)
 Attendees: Dan, Bob
 
 - BBC is using 2.6 in production no issues so far.
