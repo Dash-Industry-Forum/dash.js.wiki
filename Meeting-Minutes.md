@@ -15,6 +15,19 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes October 17th, 2017
+Attendees: Will, Dan, Tobbe, J. Oliva
+
+1. J. Oliva to reschedule dash.js coordination call to be at Europe friendly time. Doodle will be created and link sent to dash.js mail group and Slack so people can vote their time/date preferences.
+2. J. Oliva to prioritize issues related with stability: 
+   1. #2184: No segment found at index: XXX. Wait for next loop - issue with live streams using dashjs 2.6.0
+   2. #2187: Video stop when seeking backwards.
+3. J. Oliva to research issue #2230 (Presence of audio representation can disproportionately increase rebuffering).
+4. Ok with moving Contribution guidelines to CONTRIBUTING.md.
+5. Continue managing CLA as we are doing today. In the mid-term we will think the best way to automatize CLA management.
+6. Continuous deployment. J. Oliva to review integration with surge.sh.
+7. Functional testing. Define basic functional tests that will be launched after compilation to ensure there is nothing broken in new commits/PRs. Effort led by Nico.
+
 ## Minutes October 3rd, 2017
 Attendees: Bob, J. Oliva
 
@@ -29,13 +42,13 @@ Attendees: Bob, J. Oliva
 ## Minutes September 19th, 2017 (IBC week)
 Attendees: Dan, Bob
 
-- BBC is using 2.6 in production no issues so far.
-- Bob may be able to check 2.6 against 2.5 regarding ABR improvements.  Looking good so far.  
-- Bob is looking at Safari bug 
-- Bob is looking at getting Dash.js to work without video element attached.
-- Dan is working with epiclabsDASH as needed.  
-- Dan Wants to work on release cadence - make it much quicker now we have epic lab onboard (DASH-IF sponsored developer).
-- Everyone else is at IBC enjoying the Dash IF party ;)
+1. BBC is using 2.6 in production no issues so far.
+2. Bob may be able to check 2.6 against 2.5 regarding ABR improvements.  Looking good so far.  
+3. Bob is looking at Safari bug 
+4. Bob is looking at getting Dash.js to work without video element attached.
+5. Dan is working with epiclabsDASH as needed.  
+6. Dan Wants to work on release cadence - make it much quicker now we have epic lab onboard (DASH-IF sponsored developer).
+7. Everyone else is at IBC enjoying the Dash IF party ;)
 
 ## Minutes: August 22nd, 2017
 Attendees: Will, Dan, Tobbe
