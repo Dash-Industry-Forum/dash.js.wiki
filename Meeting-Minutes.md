@@ -15,6 +15,15 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes October 31st, 2017
+Attendees: Will, Dan, J. Oliva
+
+1. Dash.js coordination call moved at 16:00-17:00 CET (biweekly on Tuesday).
+2. Dan is working on a fix for #2256. 
+3. J. Oliva finishing first set of fixes related with buffer/requests management. It will be ready this week for review.
+4. J. Oliva will send a PR this week implementing CI for development branch (nightly version) integrated with travis.
+5. Code freeze for version 2.6.3 starting tomorrow
+
 ## Minutes October 17th, 2017
 Attendees: Will, Dan, Tobbe, J. Oliva
 
