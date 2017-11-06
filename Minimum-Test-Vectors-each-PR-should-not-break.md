@@ -20,16 +20,22 @@ http://dash.edgesuite.net/akamai/test/caption_test/ElephantsDream/elephants_drea
 6. Multi-period
 http://dash.edgesuite.net/dash264/TestCases/5a/1/manifest.mpd 
 
+7. Audio only
+https://vm2.dashif.org/dash/vod/testpic_2s/audio.mpd
+
 **LIVE playback**
 
-5. SegmentTemplate without manifest updates. 
+8. SegmentTemplate without manifest updates. 
 http://vm2.dashif.org/livesim/testpic_2s/Manifest.mpd
 
-6. SegmentTemplate with manifest updates every 30s
+9. SegmentTemplate with manifest updates every 30s
 http://vm2.dashif.org/livesim/mup_30/testpic_2s/Manifest.mpd
 
-7. SegmentTimeline
+10. SegmentTimeline
 http://vm2.dashif.org/livesim-dev/segtimeline_1/testpic_2s/Manifest.mpd
 
-8. Multi-period segmentTemplate
+11. Multi-period segmentTemplate
 http://vm2.dashif.org/livesim/periods_30/testpic_2s/Manifest.mpd
+
+12. Audio only
+https://vm2.dashif.org/livesim/testpic_2s/audio.mpd
