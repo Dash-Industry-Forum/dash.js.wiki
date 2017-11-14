@@ -15,6 +15,13 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes November 14th, 2017
+Attendees: Sander, Dave, J. Oliva
+
+1. Dash.js version 2.6.3 released
+2. Agree on putting a note in contribution guidelines about policy to follow with non-IOP-Conforming content -> For commonly used features which are forbidden by IOP, raise a browser warning indicating what's wrong
+3. siropeich (Epic Labs) to take a look to issue #2280
+
 ## Minutes October 31st, 2017
 Attendees: Will, Dan, J. Oliva
 
