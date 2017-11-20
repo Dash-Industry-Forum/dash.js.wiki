@@ -30,6 +30,29 @@ Encoding/transcoding is a pretty complex topic. The FFmpeg/x264/mp4box workflow 
 ### How do I add a header to outgoing requests?
 * Currently, you need to extend the RequestModifier module. See https://github.com/Dash-Industry-Forum/dash.js/issues/1471#issuecomment-229291235
 
-
 ### How do I destroy the player?
 * Only MediaPlayer.reset() should be required to destroy the player.
+
+### Webpack
+
+#### Dash.js v2.6.3 and below
+In these versions MediaPlayer is not exported in the main module but it is set as a property of dashjs global object. Use it in your webpack based projects in this way:
+
+```
+import 'dashjs';
+
+let url = "https://dash.akamaized.net/envivio/Envivio-dash2/manifest.mpd";
+let player = dashjs.MediaPlayer().create();
+player.initialize(document.querySelector('#myMainVideoPlayer'), url, true);
+```
+
+#### Dash.js v2.6.4 and above
+MediaPlayer is exported in the main module, and set as a property of dashjs global object. Use it in your webpack based projects in this way:
+
+```
+import MediaPlayer from 'dashjs';
+
+let url = "https://dash.akamaized.net/envivio/Envivio-dash2/manifest.mpd";
+let player = MediaPlayer().create();
+player.initialize(document.querySelector('#myMainVideoPlayer'), url, true);
+```
