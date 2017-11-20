@@ -33,7 +33,7 @@ Encoding/transcoding is a pretty complex topic. The FFmpeg/x264/mp4box workflow 
 ### How do I destroy the player?
 * Only MediaPlayer.reset() should be required to destroy the player.
 
-### Webpack
+### Webpack Integration
 
 #### Dash.js v2.6.3 and below
 In these versions MediaPlayer is not exported in the main module but it is set as a property of dashjs global object. Use it in your webpack based projects in this way:
