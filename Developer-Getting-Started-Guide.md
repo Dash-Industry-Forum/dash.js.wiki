@@ -26,7 +26,9 @@ export default factory;
 ```
 * This is an example of how you can expose class CONST or other objects to the rest of the codebase.  
 ```js
-factory.events = MediaPlayerEvents; (Take note of how we expose the public event class from mediaplayer.  More info in section EVENTS.)
+// Take note of how we expose the public event class from mediaplayer.
+// More info in EVENTS section.
+factory.events = MediaPlayerEvents; 
 factory.DEFAULT_UTC_TIMING_SOURCE = DEFAULT_UTC_TIMING_SOURCE;
 ```
 * Finally, All objects need a reference name so you lookup object post creation to extend or override. 
