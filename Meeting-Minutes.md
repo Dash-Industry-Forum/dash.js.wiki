@@ -15,6 +15,19 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes November 28th, 2017
+Attendees: Will, Rob, Bertrand, Tobbe, J. Oliva
+
+1. Dash.js version 2.6.4 code freeze starting on November 29th
+2. J. Oliva. First version of thumbnails support ready for review (PR #2305)
+3. J. Oliva to prepare a thumbnails demo for Dash.js face to face meeting (San Diego)
+4. J.Oliva. Continuous deployment (CD) has been setup for development branch
+5. Will suggest to add a label to reference player of development branch (CD) with a reference to latest commit/version. J. Oliva will take care of this point.
+6. Added basic ClearKey support. Still lack of support for ClearKey license servers
+7. Bertrand. Working on automating functional testing. In contact with travis support team to solve a doubt related with travis matrixes and test stage.
+8. Tobbe has been working on CMAF support. He will send the corresponding PR and sample streams.
+9. Will. Dash.js European face to face meeting to be organized. Possible locations (to be decided): London, Paris, Germany, Madrid.
+
 ## Minutes November 14th, 2017
 Attendees: Sander, Dave, J. Oliva
 
