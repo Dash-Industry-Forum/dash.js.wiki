@@ -22,7 +22,7 @@ Attendees: Will, Rob, Bertrand, Tobbe, J. Oliva
 2. J. Oliva. First version of thumbnails support ready for review (PR #2305)
 3. J. Oliva to prepare a thumbnails demo for Dash.js face to face meeting (San Diego)
 4. J.Oliva. Continuous deployment (CD) has been setup for development branch
-5. Will suggest to add a label to reference player of development branch (CD) with a reference to latest commit/version. J. Oliva will take care of this point.
+5. Will suggests to add a label to reference player of development branch (CD) with a reference to latest commit/version. J. Oliva will take care of this point.
 6. Added basic ClearKey support. Still lack of support for ClearKey license servers
 7. Bertrand. Working on automating functional testing. In contact with travis support team to solve a doubt related with travis matrixes and test stage.
 8. Tobbe has been working on CMAF support. He will send the corresponding PR and sample streams.
