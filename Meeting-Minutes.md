@@ -15,6 +15,16 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes January 9th, 2018
+Attendees: Dan, Tobbe, J. Oliva
+
+1. Dash.js version 2.6.5 to be released tomorrow (January 10th)
+2. Tobbe. Working on adding support for Thumbnail representations (and thumbnails generation) to live-source-simulator
+3. J. Oliva. Working together with @nicosang on PR #2342 that adds improvements on buffer management. It fixes seeking back issues, makes dash.js more friendly with devices with memory limitations and sets the base to implement fast track switching (ex: fast audio track switch). Should be ready this week
+4. Once we have buffer management fully stable we will think on ways to increase its efficiency
+   * Idea: Use cache API of the browser (Service Workers) to cache segments far for current playback position instead of relying on MediaSource buffer and browser memory allocation/deallocation mechanisms
+5. J. Oliva will start working on #1474 (tear down media sources) and #1708 (low latency) as soon as work on #2342 is finished (by the next week)
+
 ## Minutes November 28th, 2017
 Attendees: Will, Rob, Bertrand, Tobbe, J. Oliva
 
@@ -22,11 +32,11 @@ Attendees: Will, Rob, Bertrand, Tobbe, J. Oliva
 2. J. Oliva. First version of thumbnails support ready for review (PR #2305)
 3. J. Oliva to prepare a thumbnails demo for Dash.js face to face meeting (San Diego)
 4. J.Oliva. Continuous deployment (CD) has been setup for development branch
-5. Will suggests to add a label to reference player of development branch (CD) with a reference to latest commit/version. J. Oliva will take care of this point.
+5. Will suggests to add a label to reference player of development branch (CD) with a reference to latest commit/version. J. Oliva will take care of this point
 6. Added basic ClearKey support. Still lack of support for ClearKey license servers
-7. Bertrand. Working on automating functional testing. In contact with travis support team to solve a doubt related with travis matrixes and test stage.
-8. Tobbe has been working on CMAF support. He will send the corresponding PR and sample streams.
-9. Will. Dash.js European face to face meeting to be organized. Possible locations (to be decided): London, Paris, Germany, Madrid.
+7. Bertrand. Working on automating functional testing. In contact with travis support team to solve a doubt related with travis matrixes and test stage
+8. Tobbe has been working on CMAF support. He will send the corresponding PR and sample streams
+9. Will. Dash.js European face to face meeting to be organized. Possible locations (to be decided): London, Paris, Germany, Madrid
 
 ## Minutes November 14th, 2017
 Attendees: Sander, Dave, J. Oliva
