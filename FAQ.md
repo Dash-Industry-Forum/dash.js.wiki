@@ -38,7 +38,7 @@ Encoding/transcoding is a pretty complex topic. The FFmpeg/x264/mp4box workflow 
 #### Dash.js v2.6.3 and below
 In these versions MediaPlayer is not exported in the main module but it is set as a property of dashjs global object. Use it in your webpack based projects in this way:
 
-```
+```js
 import 'dashjs';
 
 let url = "https://dash.akamaized.net/envivio/Envivio-dash2/manifest.mpd";
@@ -49,7 +49,7 @@ player.initialize(document.querySelector('#myMainVideoPlayer'), url, true);
 #### Dash.js v2.6.4 and above
 MediaPlayer is exported in the main module, and set as a property of dashjs global object. Use it in your webpack based projects in this way:
 
-```
+```js
 import MediaPlayer from 'dashjs';
 
 let url = "https://dash.akamaized.net/envivio/Envivio-dash2/manifest.mpd";
