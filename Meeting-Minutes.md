@@ -15,6 +15,16 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes January 23th, 2018
+Attendees: Will, Tobbe, J. Oliva
+
+1. Tobbe - Prepared a live stream with thumbnails demo
+2. J. Oliva - Fixed thumbnails support for live streams
+2. J. Oliva - To take a look to thumbnails timing accuracy
+3. J. Oliva - Working on buffer management changes for 2.6.6. Code freeze will applied once this is done.
+4. Will Law  Dash.js face to face meeting scheduled for May 14th (Berlin)
+
+
 ## Minutes January 9th, 2018
 Attendees: Dan, Tobbe, J. Oliva
 
