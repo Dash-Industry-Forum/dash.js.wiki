@@ -15,6 +15,13 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes February 6th, 2018
+Attendees: Rob, Tobbe, J. Oliva
+
+1. Tobbe - Timestamp alignment issue detected for audio tracks and segmenttimeline streams generated with livesim. A fix is expected for next week.
+2. J. Oliva - Finishing implementation of new buffer management algorithm
+3. J. Oliva - Code freeze scheduled for Feb 7th, release on Feb 14th
+
 ## Minutes January 23th, 2018
 Attendees: Will, Tobbe, J. Oliva
 
