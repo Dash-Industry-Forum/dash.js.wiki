@@ -26,6 +26,11 @@ The above rules are used before a new segment download starts. If the bandwidth 
 
 **AbandonRequestRule** monitors the download progress during a segment download. If there is a rebuffering risk, it abandons the download and switches to a lower, safer bitrate.
 
+## Custom Rules
+
+Apart from the built-in rules mentioned above, dash.js provides a mechanism to extend and/or modify its ABR algorithm through the definition of Custom Rules. The API methods that allows to interact with this mechanism are:
+* [MediaPlayer.addABRCustomRule(type, rulename, rule)](http://cdn.dashjs.org/latest/jsdoc/module-MediaPlayer.html#addABRCustomRule). To add custom rules to the ABR Rules Collection. As an example of the interface that should implement any custom rule, there are some of them defined in dash.js reference player ([example custom rules](https://github.com/Dash-Industry-Forum/dash.js/blob/development/samples/dash-if-reference-player/app/rules)).
+* [MediaPlayer.useDefaultABRRules(value)](http://cdn.dashjs.org/latest/jsdoc/module-MediaPlayer.html#useDefaultABRRules). To disable all built-in rules so just the custom ones are queried. Useful when planing to build new ABR algorithms from scratch.
 
 ## Visual overview:
 
