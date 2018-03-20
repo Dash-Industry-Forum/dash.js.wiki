@@ -15,6 +15,17 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes March 6th, 2018
+Attendees: Digital primates, J. Oliva
+
+1. J. Oliva. Release v2.6.7 to be published on Wednesday (March 14th)
+2. J. Oliva. Worked on adding support for Multi Key DRM.
+3. Miriam, from Epic Labs, and J. Oliva working in ultra low latency feature. 
+   1. Still need to do some progress on ABR algorithm
+   2. Some issues detected with the time-requests calculation that J. Oliva is fixing
+   3. Calculate delay using availabilityTimeOffset
+
+
 ## Minutes February 21th, 2018
 Attendees: Will, Tobbe, J. Oliva
 
