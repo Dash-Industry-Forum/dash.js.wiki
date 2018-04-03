@@ -15,6 +15,14 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes March 20th, 2018
+Attendees: Will Law, Tobbe, J. Oliva
+
+1. Tobbe. Fixed issues in livesim related with video/audio sync.
+2. J. Oliva. Working Ultra Low Latency Mode with the goal of having it ready for dash.js v2.6.8.
+3. Will Law. Will will send a first email asking the community for dash.js f2f registration.
+4. J. Oliva to take lead of dash.js f2f organization in which is related to its agenda and topics. J. Oliva will set up a Google Doc in which any assistant will be able to suggest the topics to cover.
+
 ## Minutes March 6th, 2018
 Attendees: Digital primates, J. Oliva
 
