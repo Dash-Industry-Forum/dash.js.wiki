@@ -32,3 +32,5 @@ Jesús and Will
 4. Errors Management
 5. Documentation and examples (ABR, DRM, etc). Developer resources
 6. Architecture - Buffers management & Multi period  
+7. Development workflow / PR reviews
+8. Dash.js on low devices / Performance benchmarks
