@@ -34,3 +34,5 @@ Jesús and Will
 6. Architecture - Buffers management & Multi period  
 7. Development workflow / PR reviews
 8. Dash.js on low devices / Performance benchmarks
+9. Dash.js and start-over in live channels. Dynamic -> static MPD.
+   How control start of player at program start (anchor and/or mediaPresentationDuration)
