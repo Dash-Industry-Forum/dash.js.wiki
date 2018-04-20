@@ -38,3 +38,4 @@ Jesús and Will
    How control start of player at program start (anchor and/or mediaPresentationDuration)
 10. Improve logging - too verbose, add levels and filters.
 11. Handling missing/on error segments
+12. Offline playback for progressive webapps
