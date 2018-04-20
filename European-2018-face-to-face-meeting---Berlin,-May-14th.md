@@ -36,3 +36,4 @@ Jesús and Will
 8. Dash.js on low devices / Performance benchmarks
 9. Dash.js and start-over in live channels. Dynamic -> static MPD.
    How control start of player at program start (anchor and/or mediaPresentationDuration)
+10. Improve logging - too verbose, add levels and filters. 
