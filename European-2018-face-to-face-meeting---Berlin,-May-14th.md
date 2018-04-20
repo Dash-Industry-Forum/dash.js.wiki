@@ -39,3 +39,4 @@ Jesús and Will
 10. Improve logging - too verbose, add levels and filters.
 11. Handling missing/on error segments
 12. Offline playback for progressive webapps
+13. reset BlacklistController after url resolution failed (#2539)
