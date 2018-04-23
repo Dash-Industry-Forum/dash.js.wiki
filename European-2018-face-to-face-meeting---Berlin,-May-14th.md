@@ -40,3 +40,4 @@ Jesús and Will
 11. Handling missing/on error segments
 12. Offline playback for progressive webapps
 13. reset BlacklistController after url resolution failed (#2539)
+14. Low latency enhancements - 1) catch up through rate increase 2) jump forward to live past a certain threshold of 3) configurable latency (can we use this for sync across devices?)
