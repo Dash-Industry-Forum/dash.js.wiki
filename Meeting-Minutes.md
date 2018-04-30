@@ -15,11 +15,18 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes April 17th, 2018
+Attendees: Will Law, Tobbe, J. Oliva
+
+1. J. Oliva. Working on Ultra Low Latency Mode. Code freeze to be applied this week so new release will arrive before end of April.
+2. Tobbe. Tobbe will add a topic to the list of topics for f2f meeting regarding dash.js and start-over in live channels.
+3. J. Oliva. Retaking the issue related with "don't tear down MediaBuffers in period transitions". There was a good progress there and Epic Labs expects to have it ready, including prefetch of next period, soon.
+
 ## Minutes March 20th, 2018
 Attendees: Will Law, Tobbe, J. Oliva
 
 1. Tobbe. Fixed issues in livesim related with video/audio sync.
-2. J. Oliva. Working Ultra Low Latency Mode with the goal of having it ready for dash.js v2.6.8.
+2. J. Oliva. Working on Ultra Low Latency Mode with the goal of having it ready for dash.js v2.6.8.
 3. Will Law. Will will send a first email asking the community for dash.js f2f registration.
 4. J. Oliva to take lead of dash.js f2f organization in which is related to its agenda and topics. J. Oliva will set up a Google Doc in which any assistant will be able to suggest the topics to cover.
 
