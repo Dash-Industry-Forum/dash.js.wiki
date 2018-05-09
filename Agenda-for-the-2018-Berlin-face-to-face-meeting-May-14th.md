@@ -24,6 +24,8 @@
 * Dash.js and start-over in live channels. Dynamic -> static MPD. How control start of player at program start (anchor and/or mediaPresentationDuration).
 * Reset BlacklistController after url resolution failed (#2539).
 * Offline playback for progressive webapps.
+* PR #2494 - Support of Audio/Video elements.
+* PR #2453 - ObjectIron replacement.
 * SAND message support for live in mobile environment.
 * Industry needs / IOP conflicts.
 * ABR algorithm. Thoughts. Issues, PRS (#2116, #2230). 
