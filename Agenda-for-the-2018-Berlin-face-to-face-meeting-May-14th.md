@@ -1,0 +1,31 @@
+### 09:00 – 9:30: Welcome
+* Registration, welcome coffee.
+
+### 09:30 – 12:30: Morning session
+* Dash.js project. Status & some numbers.
+* Documentation and examples (ABR, DRM, etc). Developer resources.
+* Improve logging - too verbose, add levels and filters. Log Events?
+* Errors Management. 
+* DEMO: CMAF low latency status. Status and next steps.
+* Low latency enhancements:
+  * Catch up through rate increase.
+  * Jump forward to live past a certain threshold of configurable latency (can we use this for sync across devices?).
+* Dash.js on low devices / Performance benchmarks
+* Functional tests
+
+### 12:30 – 13:30: Lunch, Networking
+
+### 13:30 – 17:00: Afternoon session
+* Development workflow / PR reviews.
+* Bi-weekly calls.
+* Architecture - Requests/Segments/Manifest updates workflow.
+* Handling missing/on error segments.
+* DEMO - Multi Period Management changes. Reuse of MediaBuffers & Prefetching.
+* Dash.js and start-over in live channels. Dynamic -> static MPD. How control start of player at program start (anchor and/or mediaPresentationDuration).
+* Reset BlacklistController after url resolution failed (#2539).
+* Offline playback for progressive webapps.
+* SAND message support for live in mobile environment.
+* Industry needs / IOP conflicts.
+* ABR algorithm. Thoughts. Issues, PRS (#2116, #2230). 
+
+### 18:00 – 21:00: Group Dinner (place to be defined)
