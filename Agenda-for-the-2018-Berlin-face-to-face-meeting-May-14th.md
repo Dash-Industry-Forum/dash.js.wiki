@@ -20,9 +20,9 @@
 * Bi-weekly calls.
 * Architecture - Requests/Segments/Manifest updates workflow.
 * Handling missing/on error segments.
+* Reset BlacklistController after url resolution failed (#2539).
 * DEMO - Multi Period Management changes. Reuse of MediaBuffers & Prefetching.
 * Dash.js and start-over in live channels. Dynamic -> static MPD. How control start of player at program start (anchor and/or mediaPresentationDuration).
-* Reset BlacklistController after url resolution failed (#2539).
 * Offline playback for progressive webapps.
 
 ### 15:30 – 16:00: Coffee break
