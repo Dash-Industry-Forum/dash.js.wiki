@@ -6,12 +6,12 @@
 * Documentation and examples (ABR, DRM, etc). Developer resources.
 * Improve logging - too verbose, add levels and filters. Log Events?
 * Errors Management. 
-* DEMO: CMAF low latency. Status and next steps.
 * Low latency enhancements:
   * Catch up through rate increase.
   * Jump forward to live past a certain threshold of configurable latency (can we use this for sync across devices?).
-* Dash.js on low devices / Performance benchmarks
-* Functional tests
+* Dash.js on low devices / Performance benchmarks.
+* Functional tests.
+* DEMO: CMAF low latency. Status and next steps.
 
 ### 12:30 – 13:30: Lunch, Networking
 
