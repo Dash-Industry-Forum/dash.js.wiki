@@ -2,6 +2,7 @@
 * Registration, welcome coffee.
 
 ### 09:30 – 12:30: Morning session
+* Introductions
 * Dash.js project. Status & some numbers.
 * Documentation and examples (ABR, DRM, etc). Developer resources.
 * Improve logging - too verbose, add levels and filters. Log Events?
