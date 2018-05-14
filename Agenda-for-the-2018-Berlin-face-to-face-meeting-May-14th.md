@@ -114,9 +114,20 @@ errors because we are in live edge position.
 ### 15:30 – 16:00: Coffee break
 * Leap seconds discussion.
 * PR #2494 - Support of Audio/Video elements.
+ - Merge PR
+ - Add a warning in case there are video tracks in the stream that is attached to an audio element
+ - Add an API that allows the user to filter type of tracks attached (ex: use a video element but I don't want audio tracks to be attached) -> ignoreTrackType. ignoreTrackType is called automatically when using audio elements to ignore video tracks
 * PR #2453 - ObjectIron replacement.
+ - Jesus to talk with nathan about moving ObjectIron modified version to src and license changes
 * Industry needs / IOP conflicts.
+ - Create a flag (on by default) to allow or not IOP conflicts
 * ABR algorithm. Thoughts. Issues, PRS (#2116, #2230). 
+ - Jesus to talk with Rob about the possible use of his Lab to get results about ABR algorithm
+* Reference Player
+ - Improving UI of dash.js reference player -> Use of reference player as a debug tool
+ - Improve graphs panel. Look for a new graph component
+ - Which other metrics we could show in panels? ex: segment duration
+ - Smaller video, more space for debug information
 * Open items & Wrap-up.
 * Take a group photo!
 
