@@ -33,5 +33,6 @@
 * Industry needs / IOP conflicts.
 * ABR algorithm. Thoughts. Issues, PRS (#2116, #2230). 
 * Open items & Wrap-up.
+* Take a group photo!
 
 ### 18:00 – 21:00: Group Dinner at “Opera Italiana”, 6 p.m.  http://www.opera-italiana.com/en.html 
