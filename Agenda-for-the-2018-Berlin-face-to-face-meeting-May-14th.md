@@ -100,8 +100,16 @@ errors because we are in live edge position.
  - Regarding Tobbe demo, right approach would be using an anchor to change the playback start position
  - Encoder live to vod -> keep stream as dynamic and set mediaPresentationDuration property
 * Offline playback for progressive webapps.
-
+  - Orange team is interested on working in this topic (interested on on-demand profile)
+  - Evaluate adding it offline playback as an optional module (in the same way protection module works)
+  - When recording, using an API, user has to indicate what are the renditions that should be recorded (max/min bitrates, which tracks should be recorded: multi video tracks, multi audio tracks)
+  - Original manifest should be filtered/adapted so it points to the "recorded" adaptations/representations/segments
+  - Send a message to the group to see if someone else is interested on working in this feature
 * SAND message support for live in mobile environment.
+ - Fraunhofer developing a separated library out of dash.js
+ - Add functionality to dash.js so it it able to parse SAND messages included in the MPD
+ - Add the ability to modify the manifest json object when it is loaded and before is parsed as a way of allowing SAND message implementation at the application level
+ - Anything we retrieve something it should interruptable (hooks) as a way of making it more extensible
 
 ### 15:30 – 16:00: Coffee break
 * Leap seconds discussion.
