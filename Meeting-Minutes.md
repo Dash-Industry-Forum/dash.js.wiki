@@ -1,4 +1,4 @@
-This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every second **Tuesday** from November 14th 2017 at **16:00-17:00 CET**. Dial in number is 1-888-421-0060 PIN: get it from the mailing list invite. 
+This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every forth **Tuesday** from June 26th 2018 at **16:00-17:00 CET**. Dial in number is 1-888-421-0060 PIN: get it from the mailing list invite. 
 
 USA Toll Free 1-888-421-0060
 USA / International 1-617-444-4901
