@@ -15,6 +15,19 @@ Korea +82 2 2193 7221
 India Local +91 80 66251711
 India Toll Free 18004191191
 
+## Minutes September 25th, 2018
+Attendees: Dan, Tobbe, Nico, J. Oliva
+
+1. J. Oliva. Dash.js v2.9.1 freeze applied. Official version will be released on October 1st. 
+2. J. Oliva. New version coming with multi-period, drm, timing fixes, and lot of refactoring. New error management system in place (thanks @nicosang for it) that unify error codes and information.
+3. Dan to check caption fixes provided by Nico to see if it solve the problem he was experiencing in dash.js v2.9.0.
+4. Dan. CBS is using dash.js for all-access streams in Canadian market with DRM enabled. Started to use dash.js in more of their clients. 
+5. Tobbe. Would like to have more information about multiperiod smooth transition when using SegmentTimeline based streams. J. Oliva will get back with more information about this. Tobbe open to provide a sample stream.
+6. Nico. Ask for feedback regarding PR #2779. We will wait for more feedback from DASHIF before merging PR.
+7. Nico will send a new PR to fix an issue in the new error management system.
+8. Thanks to everyone that participated in today call! It was a pleasure having again a crowded dash.js meeting.
+
+
 ## Minutes April 17th, 2018
 Attendees: Will Law, Tobbe, J. Oliva
 
