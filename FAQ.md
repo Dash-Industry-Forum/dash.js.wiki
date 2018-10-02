@@ -25,12 +25,14 @@ Encoding/transcoding is a pretty complex topic. The FFmpeg/x264/mp4box workflow 
 
 ### ABR Logic
 * [ABR Logic & Custom Rules](https://github.com/Dash-Industry-Forum/dash.js/wiki/ABR-Logic)
+* If you are looking for information about how to change current ABR logic adding your own rules, take a look at the following dash.js sample: http://reference.dashif.org/dash.js/nightly/samples/advanced/abr/index.html
 
 ### Scheduling And Buffer
 * [Scheduling and Buffer Flow](https://github.com/Dash-Industry-Forum/dash.js/wiki/Buffer-and-Scheduling-Logic)
 
 ### How do I add a header to outgoing requests?
 * Currently, you need to extend the RequestModifier module. See https://github.com/Dash-Industry-Forum/dash.js/issues/1471#issuecomment-229291235
+* Take a look at the following sample about how use dash.js extend mechanismm to modify outgoing requests: http://reference.dashif.org/dash.js/nightly/samples/advanced/extend.html 
 
 ### How do I destroy the player?
 * Only MediaPlayer.reset() should be required to destroy the player.
