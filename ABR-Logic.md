@@ -1,4 +1,11 @@
-The ABR Rules Collection (see ABRRulesCollection.js) has a list of rules which are queried before every new segment download. Each rule returns a maximum index, and the final decision is the minimum of each rule's return.
+The ABR Rules Collection (see ABRRulesCollection.js) has a list of rules which are queried before every new segment is downloaded. Each rule returns a maximum index, and the final decision is the minimum of each rule's return.
+
+More information on the ABR algorithms described below, including the theoretical foundation and empirical evaluation, can be found in the papers below.
+
+[1] SPITERI K., SITARAMAN R., SPARACIO D. From theory to practice: improving bitrate adaptation in the DASH reference player. ACM MMSys, 2018. [(pdf)](https://people.cs.umass.edu/~ramesh/Site/PUBLICATIONS_files/abr-dashjs.pdf) (describes DYNAMIC, current BOLA, and Fast Switching)
+
+[2] SPITERI K., URGAONKAR R., SITARAMAN R. BOLA: Near-optimal bitrate adaptation for online videos. IEEE INFOCOM, 2016. [(pdf)](https://arxiv.org/pdf/1601.06748) (describes original BOLA)
+
 
 ## Primary Rules
 
