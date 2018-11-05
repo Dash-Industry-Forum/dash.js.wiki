@@ -2,7 +2,7 @@ The ABR Rules Collection (see ABRRulesCollection.js) has a list of rules which a
 
 More information on the ABR algorithms described below, including the theoretical foundation and empirical evaluation, can be found in the papers below.
 
-[1] SPITERI K., SITARAMAN R., SPARACIO D. From theory to practice: improving bitrate adaptation in the DASH reference player. ACM MMSys, 2018. [(pdf)](https://people.cs.umass.edu/~ramesh/Site/PUBLICATIONS_files/abr-dashjs.pdf) (describes DYNAMIC, current BOLA, and Fast Switching)
+[1] SPITERI K., SITARAMAN R., SPARACIO D. From theory to practice: improving bitrate adaptation in the DASH reference player. ACM MMSys, 2018. [(pdf)](https://www.akamai.com/us/en/multimedia/documents/technical-publication/improving-bitrate-adaptation-in-the-dash-reference-player.pdf) (describes DYNAMIC, current BOLA, and Fast Switching)
 
 [2] SPITERI K., URGAONKAR R., SITARAMAN R. BOLA: Near-optimal bitrate adaptation for online videos. IEEE INFOCOM, 2016. [(pdf)](https://arxiv.org/pdf/1601.06748) (describes original BOLA)
 
