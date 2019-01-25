@@ -12,6 +12,7 @@ Both parameters are defined as 16 bytes and are usually expressed in hex string 
 * key: 87237D20A19F58A740C05684E699B4AA
 * kid: A16E402B9056E371F36D348AA62BB749
 
+Once defined, let's encrypt our file:
 `mp4encrypt --method MPEG-CENC --key 1:87237D20A19F58A740C05684E699B4AA:random --property 1:KID:A16E402B9056E371F36D348AA62BB749 --key 2:87237D20A19F58A740C05684E699B4AA:random --property 2:KID:A16E402B9056E371F36D348AA62BB749 --global-option mpeg-cenc.eme-pssh:true video-fragmented.mp4 video-encrypted.mp4`
 
 Short explanation of parameters:
