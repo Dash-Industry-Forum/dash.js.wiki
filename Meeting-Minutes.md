@@ -1,19 +1,7 @@
-This page contains the agenda for our next meeting and the minutes for our previous meetings. The call occurs every forth **Tuesday** from July 2nd 2018 at **16:00-17:00 CET**. Dial in number is 1-888-421-0060 PIN: get it from the mailing list invite. 
+We have decided to cancel the regularly scheduled dash.js call. Most of communication is done through Slack in a more dynamic and agile way and there was not too much participation in our conference calls (a bit restricted due to timezone differences). 
 
-USA Toll Free 1-888-421-0060
-USA / International 1-617-444-4901
-Germany +49 89 940 06131
-France +33 1 566 96931
-UK +44 1784 22 5406
-Spain +34 91 79 33 221
-Japan +81 3 4589 6521
-Singapore +65 6593 8798
-Italy +39 02 00621421
-Australia +61 2 90089621
-Switzerland +41 43 21091 21
-Korea +82 2 2193 7221
-India Local +91 80 66251711
-India Toll Free 18004191191
+So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsites.net/). Community behind dash.js will be happy to attend any of your questions/concerns. 
+
 
 ## Minutes September 25th, 2018
 Attendees: Dan, Tobbe, Nico, J. Oliva
