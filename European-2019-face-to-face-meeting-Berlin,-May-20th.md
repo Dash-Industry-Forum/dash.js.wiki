@@ -11,9 +11,7 @@ May 14th Agenda:
  
 This meeting is being hosted by Fraunhofer FOKUS in Berlin, in the same facility as the Media Web Symposium https://www.fokus.fraunhofer.de/go/mws which is held the two days following this dash.js meeting. The DASH IF face-to-face meeting will be held the last 2 days of that week, making for a packed week of the latest in OTT/Media technology. This is a fantastic opportunity to meet industry experts around media and explore the industry context in which dash.js resides.
  
-**Registration is open**. This event is strictly registration-only and first-come, first served. You must pre-register in order to attend. Once we reach the capacity limit of 30 attendees, we will close registration. Please be respectful and if you do register, you must attend. If you register and are then unable to attend, please cancel your registration to enable a fellow community member to take your place.
- 
-Register here: [To be defined]
+**Registration**. [To be defined]
 
 Our agenda for the meeting is community-driven. After registering, we need you to contribute with some agenda items to the list below. Please, dedicate some time to think on 2-3 issues or 1 architecture topic you would like to have discussed, or demos that you would like to show. We have around 6 hours meeting so let's make it useful and interesting for everyone. Closer to the date I will create the final agenda. In case there are too many items I will prioritize the items that are relevant/interesting for most of the attendees.
  
