@@ -27,5 +27,8 @@ Jesús and Will
 
 ---------------------  Edit this page to add your desired agenda items below ---------------------
 1. Version 3 - changes, architectural walk-through, demos
-2. Functional testing
-3. Multiperiod support - how to make robust
+2. Moving from Version 2 to version. Documentation requirements
+3. Functional testing
+4. Multiperiod support - how to make robust
+5. Offline playback support
+6. Build system changes
