@@ -27,8 +27,9 @@ Jesús and Will
 
 ---------------------  Edit this page to add your desired agenda items below ---------------------
 1. Version 3 - changes, architectural walk-through, demos
-2. Moving from Version 2 to version. Documentation requirements
+2. Moving from Version 2 to version 3. Documentation requirements.
 3. Functional testing
 4. Multiperiod support - how to make robust
 5. Offline playback support
 6. Build system changes
+7. Settings configuration - Any phase of retro-compatibility / deprecation before v3 ? 
