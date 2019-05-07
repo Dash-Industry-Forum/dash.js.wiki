@@ -31,5 +31,6 @@ Jesús and Will
 3. Functional testing
 4. Multiperiod support - how to make robust
 5. Offline playback support
-6. Build system changes
+6. Build system changes. Migration to webpack
 7. Settings configuration - Any phase of retro-compatibility / deprecation before v3 ? 
+8. Error recovery mechanisms added to dash.js
