@@ -30,9 +30,11 @@ Jesús and Will
 2. Moving from Version 2 to version 3. Documentation requirements.
 3. Functional testing
 4. Multiperiod support - how to make robust
-5. Offline playback support
+5. Offline playback support. Status & Demo
 6. Build system changes. Migration to webpack
 7. Settings configuration - Any phase of retro-compatibility / deprecation before v3 ? 
 8. Error recovery mechanisms added to dash.js
 9. Documentation changes. Proposal
 10. Promotion of dash.js
+11. Dynamic Ads Insertion demo (MediaTailor + MediaPackage + dash.js)
+12. Roadmap
