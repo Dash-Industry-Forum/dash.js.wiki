@@ -34,3 +34,5 @@ Jesús and Will
 6. Build system changes. Migration to webpack
 7. Settings configuration - Any phase of retro-compatibility / deprecation before v3 ? 
 8. Error recovery mechanisms added to dash.js
+9. Documentation changes. Proposal
+10. Promotion of dash.js
