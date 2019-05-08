@@ -38,3 +38,4 @@ Jesús and Will
 10. Promotion of dash.js
 11. Dynamic Ads Insertion demo (MediaTailor + MediaPackage + dash.js)
 12. Roadmap
+13. Dash.js extension capabilities. Network request filters.
