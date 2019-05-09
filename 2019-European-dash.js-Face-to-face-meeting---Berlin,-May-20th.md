@@ -41,7 +41,8 @@ Jesús and Will
 13. Dash.js extension capabilities. Network request filters.
 14. Switch-down logic for MBR ULL, how it works today, anticipated problems, how can we solve? 
 15. ULL Join time - how to minimize
-16. Low-Latency DASH updates to guidelines - player recommendations and requirements (Thomas, 20min)
+16. Low-Latency DASH updates to guidelines - player recommendations and requirements (Thomas, 10min)
 17. Player APIs - do we need something consistent? (Thomas, 10min)
-18. Event Processing Model - how to get this into dash.js? (Thomas, 15min)
-19. CTA WAVE Device Playback specification tests - what is missing? (Thomas, 15min)
+18. Event Processing Model - how to get this into dash.js? (Thomas, 10min)
+19. CTA WAVE Device Playback specification tests - what is missing? (Thomas, 10min)
+20. DASH-IF version 5 - how much player requirements should we add? (Thomas, 10min)
