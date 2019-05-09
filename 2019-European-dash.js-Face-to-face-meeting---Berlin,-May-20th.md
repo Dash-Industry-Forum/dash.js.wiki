@@ -40,3 +40,4 @@ Jesús and Will
 12. Roadmap
 13. Dash.js extension capabilities. Network request filters.
 14. Switch-down logic for MBR ULL, how it works today, anticipated problems, how can we solve? 
+15. ULL Join time - how to minimize
