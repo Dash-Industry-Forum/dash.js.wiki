@@ -39,3 +39,4 @@ Jesús and Will
 11. Dynamic Ads Insertion demo (MediaTailor + MediaPackage + dash.js)
 12. Roadmap
 13. Dash.js extension capabilities. Network request filters.
+14. Switch-down logic for MBR ULL, how it works today, anticipated problems, how can we solve? 
