@@ -47,3 +47,7 @@ Jesús and Will
 19. CTA WAVE Device Playback specification tests - what is missing? (Thomas, 10min)
 20. DASH-IF version 5 - how much player requirements should we add? (Thomas, 10min)
 21. Fast start optimizations, including preloading manifests, downloading init segs and media segments in parallel, loading first A/V segments and then pausing or holding in memory, API to adjust starting buffer before playback begins.
+22. Better type management. This could be done improving Typescript or using Flow.js. Types would allow for errors to be caught on compile.
+23. Error checking/reporting with regards to gaps in the media stream, where currently the player will just stall go into an infinite download loop until the user seeks again.
+24. New W3C Media Capabilities API
+
