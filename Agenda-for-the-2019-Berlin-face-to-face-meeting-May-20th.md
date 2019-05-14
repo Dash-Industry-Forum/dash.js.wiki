@@ -9,7 +9,7 @@
   * Version 3. New settings module. Any phase of retro-compatibility / deprecation before v3? (15 min)
   * Error recovery mechanisms added to dash.js (Jesús, 20 min)
   * Fast start optimizations (preloading manifests, downloading init segs and media segments in parallel, loading first A/V segments and then pausing or holding in memory, API to adjust starting buffer before playback begins). (Will, 20 min)
-  * Error checking/reporting with regards to gaps in the media stream, where currently the player will just stall go into an infinite download loop until the user seeks again. (Dave, 15 min)
+  * Error checking/reporting with regards to gaps in the media stream, where currently the player will just stall go into an infinite download loop until the user seeks again. (Dave/Howard, 15 min)
   * Build system changes. Migration to webpack (10 min)
   * CTA WAVE Device Playback specification tests - what is missing? (Thomas, 10 min)
 
@@ -23,7 +23,7 @@
   * Low Latency - Switch-down logic. How it works today, anticipated problems, how can we solve? (Will, 20 min)
   * Low-Latency DASH updates to guidelines - player recommendations and requirements (Thomas, 10 min)
   * Player APIs - do we need something consistent? (Thomas, 10 min)
-  * Better type management. Use of Flow.js. Types would allow for errors to be caught on compile (Dave, 20 min)
+  * Better type management. Use of Flow.js. Types would allow for errors to be caught on compile (Dave/Howard, 20 min)
   * Better organization of documentation. Getting started guides (Jesús, 10 min)
   * Whats the next? DASH-IF version 5. Roadmap (15 min)
   * Ideas to promote dash.js (Jesús, 15 min)
