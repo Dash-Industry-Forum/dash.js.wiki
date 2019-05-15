@@ -30,7 +30,7 @@
   * New W3C Media Capabilities API (Bertrand, 10 min)
   * Dash.js extension capabilities. Network request filters (15 min)
 
-19:00 – 21:00: Group Dinner at “Opera Italiana”, http://www.opera-italiana.com/en.html
+18:00 – 21:00: Group Dinner at "Schnitzelei“, https://schnitzelei.de/charlottenburg/en/
 
 
 
