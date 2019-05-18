@@ -4,10 +4,9 @@
 09:30 – 12:30: Morning session
   * Introductions (10 min)
   * Dash.js project. Status & some numbers (Jesús, 10 min)
-  * Version 3. Architectural review. Demos (Jesús, 30 min)
+  * Version 3. Architectural review. Demos. Release schedule (Jesús, 30 min)
   * Version 3. Moving from version 2 to version 3. Documentation requirements. (Jeff, 15 min)
   * Version 3. New settings module. Any phase of retro-compatibility / deprecation before v3? (15 min)
-  * Error recovery mechanisms added to dash.js (Jesús, 20 min)
   * Low Latency - Switch-down logic. How it works today, anticipated problems, how can we solve? (Will, 20 min)
   * Error checking/reporting with regards to gaps in the media stream, where currently the player will just stall go into an infinite download loop until the user seeks again. (Dave/Howard, 15 min)
   * Build system changes. Migration to webpack (10 min)
