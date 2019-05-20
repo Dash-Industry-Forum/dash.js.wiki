@@ -39,7 +39,7 @@
   * Offline playback support. Status & Demo (Bertrand, 20 min)
   * Multi period status. Dynamic Ads Insertion demo (MediaTailor + MediaPackage + dash.js) (Jesús, 30 min)
   * Low-Latency - Join time - how to minimize (Will, 15 min)
-
+  * Bandwidth estimation for Low Latency (Ali)
   * Player APIs - do we need something consistent? (Thomas, 10 min)
   * Fast start optimizations (preloading manifests, downloading init segs and media segments in parallel, loading first A/V segments and then pausing or holding in memory, API to adjust starting buffer before playback begins). (Will, 20 min)
   * Better type management. Use of Flow.js. Types would allow for errors to be caught on compile (Dave/Howard, 20 min)
