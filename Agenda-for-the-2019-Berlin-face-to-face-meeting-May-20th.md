@@ -11,7 +11,7 @@
   * Error checking/reporting with regards to gaps in the media stream, where currently the player will just stall go into an infinite download loop until the user seeks again. (Dave/Howard, 15 min)
   * Build system changes. Migration to webpack (10 min)
   * CTA WAVE Device Playback specification tests - what is missing? (Thomas, 10 min)
-  * Team Photo!
+  
 
 12:30 – 13:30: Lunch, Networking
 
@@ -29,6 +29,7 @@
   * Event Processing Model - how to get this into dash.js? (Thomas, 10 min)
   * New W3C Media Capabilities API (Bertrand, 10 min)
   * Dash.js extension capabilities. Network request filters (15 min)
+  * Team Photo!
 
 18:00 – 21:00: Group Dinner at "Schnitzelei“, https://schnitzelei.de/charlottenburg/en/
 
