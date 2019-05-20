@@ -18,10 +18,13 @@
     * Enable jumpGaps by default
     * Raise an event when a gap longer than small gap is detected. Report next buffer position in the buffer so user can do a seek if he decides to continue the playback
   * Build system changes. Migration to webpack (10 min)
-    * Migration document when swithing from grunt to webpack
+    * Migration document when switching from grunt to webpack
     * Add all commands to npm instead of using grunt commands directly
     * Providing ES6 compatible output in the building process
   * CTA WAVE Device Playback specification tests - what is missing? (Thomas, 10 min)
+    * Building a set of tests for devices and players to verify how well they work at specific circunstances (playing two segments in a row, switching bitrate)
+    * Asking for people that are having problems with specific devices
+    * CTA Wave has a github to which new issues can be reported (Url to be added)
   
 
 12:30 – 13:30: Lunch, Networking
