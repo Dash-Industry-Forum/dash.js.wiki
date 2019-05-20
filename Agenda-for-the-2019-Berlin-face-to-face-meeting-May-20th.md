@@ -57,7 +57,10 @@
       * Download just the manifest
       * Downloads manifest + init segments
       * Download manifest + init segments + content segments (what we have today)
-    * Whenever we are ok with the buffer and we know we have enough bw, download init segments of all renditions so they are ready whenever they are needed
+    * Whenever we are ok with the buffer and we know we have enough bw, download init segments of all renditions 
+so they are ready whenever they are needed
+    * When selecting startup bitrate, try to use manifest download throughput to take a decision  
+    * Check what happens when someone sets a time server that is not responding
   * Better type management. Use of Flow.js. Types would allow for errors to be caught on compile (Dave/Howard, 20 min)
   * Better organization of documentation. Getting started guides (Jesús, 10 min)
   * Whats the next? DASH-IF version 5. Roadmap (15 min)
