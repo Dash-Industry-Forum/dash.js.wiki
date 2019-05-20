@@ -6,10 +6,21 @@
   * Dash.js project. Status & some numbers (Jesús, 10 min)
   * Version 3. Architectural review. Demos. Release schedule (Jesús, 30 min)
   * Version 3. Moving from version 2 to version 3. Documentation requirements. (Jeff, 15 min)
+    * Add a reference to samples page in dash.js reference player, readme and wiki
   * Version 3. New settings module. Any phase of retro-compatibility / deprecation before v3? (15 min)
+    * You are calling a deprecated API. Remove methods from the documentation. Every deprecated method pointing to the same method that just raise an exception indicating the method was deprecated.
+    * Document the possible exception so people is aware.
   * Low Latency - Switch-down logic. How it works today, anticipated problems, how can we solve? (Will, 20 min)
+    * Optimization - Video adaptation switch to be similar to how it works for multiperiod
+    * Makes sense to keep a buffer for fetch requests so they don't push anything in the buffer until a level of seconds is reached
+    * Possible solutions - Prepare a special adaptation to allow switch emergencies
   * Error checking/reporting with regards to gaps in the media stream, where currently the player will just stall go into an infinite download loop until the user seeks again. (Dave/Howard, 15 min)
+    * Enable jumpGaps by default
+    * Raise an event when a gap longer than small gap is detected. Report next buffer position in the buffer so user can do a seek if he decides to continue the playback
   * Build system changes. Migration to webpack (10 min)
+    * Migration document when swithing from grunt to webpack
+    * Add all commands to npm instead of using grunt commands directly
+    * Providing ES6 compatible output in the building process
   * CTA WAVE Device Playback specification tests - what is missing? (Thomas, 10 min)
   
 
