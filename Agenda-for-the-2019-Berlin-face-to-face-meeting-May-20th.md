@@ -51,6 +51,13 @@
   * Player APIs - do we need something consistent? (Thomas, 10 min)
     * Makes sense standarized api offered by Media Players?
   * Fast start optimizations (preloading manifests, downloading init segs and media segments in parallel, loading first A/V segments and then pausing or holding in memory, API to adjust starting buffer before playback begins). (Will, 20 min)
+    * Request init segment and first segments in parallel
+    * Supports init segments defined in the MPD
+    * Introduce the concept of mode for prefetch:
+      * Download just the manifest
+      * Downloads manifest + init segments
+      * Download manifest + init segments + content segments (what we have today)
+    * Whenever we are ok with the buffer and we know we have enough bw, download init segments of all renditions so they are ready whenever they are needed
   * Better type management. Use of Flow.js. Types would allow for errors to be caught on compile (Dave/Howard, 20 min)
   * Better organization of documentation. Getting started guides (Jesús, 10 min)
   * Whats the next? DASH-IF version 5. Roadmap (15 min)
