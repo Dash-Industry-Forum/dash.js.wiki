@@ -11,6 +11,7 @@
   * Error checking/reporting with regards to gaps in the media stream, where currently the player will just stall go into an infinite download loop until the user seeks again. (Dave/Howard, 15 min)
   * Build system changes. Migration to webpack (10 min)
   * CTA WAVE Device Playback specification tests - what is missing? (Thomas, 10 min)
+  * Team Photo!
 
 12:30 – 13:30: Lunch, Networking
 
