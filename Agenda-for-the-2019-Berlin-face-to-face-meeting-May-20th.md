@@ -45,7 +45,9 @@
     * Show time label when moving over the seeking bar
     * Document stylesheets of controlbar so it can be easily customized (colors of components, what elements to show, etc)
   * Low-Latency - Join time - how to minimize (Will, 15 min)
+    * Review startup time process and minimize the time it takes to start playback. Find measures to reduce join time for low latency streams
   * Bandwidth estimation for Low Latency (Ali)
+    * Ali's to share source code with the implementation so we can start integrating it into dash.js v3
   * Player APIs - do we need something consistent? (Thomas, 10 min)
   * Fast start optimizations (preloading manifests, downloading init segs and media segments in parallel, loading first A/V segments and then pausing or holding in memory, API to adjust starting buffer before playback begins). (Will, 20 min)
   * Better type management. Use of Flow.js. Types would allow for errors to be caught on compile (Dave/Howard, 20 min)
