@@ -15,7 +15,6 @@
 12:30 – 13:30: Lunch, Networking
 
 13:30 – 17:00: Afternoon session
-  * Event Processing Model - how to get this into dash.js? (Thomas, 10 min)
   * Offline playback support. Status & Demo (Bertrand, 20 min)
   * Multi period status. Dynamic Ads Insertion demo (MediaTailor + MediaPackage + dash.js) (Jesús, 30 min)
   * Low-Latency - Join time - how to minimize (Will, 15 min)
@@ -26,6 +25,7 @@
   * Better organization of documentation. Getting started guides (Jesús, 10 min)
   * Whats the next? DASH-IF version 5. Roadmap (15 min)
   * Ideas to promote dash.js (Jesús, 15 min)
+  * Event Processing Model - how to get this into dash.js? (Thomas, 10 min)
   * New W3C Media Capabilities API (Bertrand, 10 min)
   * Dash.js extension capabilities. Network request filters (15 min)
 
