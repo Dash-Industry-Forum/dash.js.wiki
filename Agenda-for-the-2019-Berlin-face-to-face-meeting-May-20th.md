@@ -49,12 +49,21 @@
   * Bandwidth estimation for Low Latency (Ali)
     * Ali's to share source code with the implementation so we can start integrating it into dash.js v3
   * Player APIs - do we need something consistent? (Thomas, 10 min)
+    * Makes sense standarized api offered by Media Players?
   * Fast start optimizations (preloading manifests, downloading init segs and media segments in parallel, loading first A/V segments and then pausing or holding in memory, API to adjust starting buffer before playback begins). (Will, 20 min)
   * Better type management. Use of Flow.js. Types would allow for errors to be caught on compile (Dave/Howard, 20 min)
   * Better organization of documentation. Getting started guides (Jesús, 10 min)
   * Whats the next? DASH-IF version 5. Roadmap (15 min)
   * Ideas to promote dash.js (Jesús, 15 min)
   * Event Processing Model - how to get this into dash.js? (Thomas, 10 min)
+    * Make APIS for events not depend on if we are using events in mpd or inband events
+    * Possibility of subscribe to events and get info about them before timestamp of the event has reached
+    * Possibility of subscribe to a events with a specific schema and value
+    * Mechanism to avoid dispatching equivalent events
+    * Use the same interface for timed metadata
+    * Pass more information in the event (timestamp, duration, etc). Whatever info is part of the event should be 
+communicated to the app level
+    * Thomas will collect all the spec docs and will share
   * New W3C Media Capabilities API (Bertrand, 10 min)
   * Dash.js extension capabilities. Network request filters (15 min)
   * Team Photo!
