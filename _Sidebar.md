@@ -8,7 +8,7 @@
 * [Dash.js 2.0 Migration Doc](https://github.com/Dash-Industry-Forum/dash.js/wiki/Migration-2.0)
 
 ### Samples
-Virew the latest [sample players and example implementations](http://reference.dashif.org/dash.js/latest/samples/index.html).
+View the latest [sample players and example implementations](http://reference.dashif.org/dash.js/latest/samples/index.html).
 
 ### Minimum Test vectors
 * [Smoke test files](https://github.com/Dash-Industry-Forum/dash.js/wiki/Minimum-Test-Vectors-each-PR-should-not-break)
