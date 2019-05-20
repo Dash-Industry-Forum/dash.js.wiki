@@ -62,8 +62,19 @@ so they are ready whenever they are needed
     * When selecting startup bitrate, try to use manifest download throughput to take a decision  
     * Check what happens when someone sets a time server that is not responding
   * Better type management. Use of Flow.js. Types would allow for errors to be caught on compile (Dave/Howard, 20 min)
+    * Look to move to Typescript (Dash.js v4)
+    * In the middle, use Flow.js
   * Better organization of documentation. Getting started guides (Jesús, 10 min)
+    * Show just modules
+    * Do not include modules that do not provide functionality to users
+    * API reference for developers, API reference for users
   * Whats the next? DASH-IF version 5. Roadmap (15 min)
+    * Events
+    * Multiperiod
+    * Low Latency
+    * Initialization sets
+    * Pre-rolls for live streaming
+    * Mixture of live content and vod content
   * Ideas to promote dash.js (Jesús, 15 min)
   * Event Processing Model - how to get this into dash.js? (Thomas, 10 min)
     * Make APIS for events not depend on if we are using events in mpd or inband events
