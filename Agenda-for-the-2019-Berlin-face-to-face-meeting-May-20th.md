@@ -76,6 +76,8 @@ so they are ready whenever they are needed
     * Pre-rolls for live streaming
     * Mixture of live content and vod content
   * Ideas to promote dash.js (Jesús, 15 min)
+    * Keep track of companies using dash.js. Email the group to get consent
+    * IBC innovation board (Jesús)
   * Event Processing Model - how to get this into dash.js? (Thomas, 10 min)
     * Make APIS for events not depend on if we are using events in mpd or inband events
     * Possibility of subscribe to events and get info about them before timestamp of the event has reached
@@ -86,7 +88,10 @@ so they are ready whenever they are needed
 communicated to the app level
     * Thomas will collect all the spec docs and will share
   * New W3C Media Capabilities API (Bertrand, 10 min)
+    * Start exploring Media Capabilities API integration (Firefox & Chrome)
+    * Method for checking if browser would be able to play the content of a given manifest
   * Dash.js extension capabilities. Network request filters (15 min)
+    * Axel to participate in the definition of this
   * Team Photo!
 
 18:00 – 21:00: Group Dinner at "Schnitzelei“, https://schnitzelei.de/charlottenburg/en/
