@@ -25,7 +25,13 @@
     * Building a set of tests for devices and players to verify how well they work at specific circunstances (playing two segments in a row, switching bitrate)
     * Asking for people that are having problems with specific devices
     * CTA Wave has a github to which new issues can be reported (Url to be added)
-  
+    * Jesús to concentrate issues that make sense for CTA Wave and report them
+  * Low-Latency DASH updates to guidelines - player recommendations and requirements (Thomas, 10 min)
+    * Idea to decouple Media time from availabilityStartTime  
+    * Timing information in the MPD and embedded in the segments
+    * TargetLatency and max playback rate to be defined in the service description (MPD)
+    * minLatency (don't configure the client to fall below this), maxLatency (if go beyond it, stop the service) targetLatency
+    * In low latency, don't wait 100ms in the scheduler before requesting the next segment. We should request the next segment just after the current one has been received.
 
 12:30 – 13:30: Lunch, Networking
 
@@ -33,7 +39,7 @@
   * Offline playback support. Status & Demo (Bertrand, 20 min)
   * Multi period status. Dynamic Ads Insertion demo (MediaTailor + MediaPackage + dash.js) (Jesús, 30 min)
   * Low-Latency - Join time - how to minimize (Will, 15 min)
-  * Low-Latency DASH updates to guidelines - player recommendations and requirements (Thomas, 10 min)
+
   * Player APIs - do we need something consistent? (Thomas, 10 min)
   * Fast start optimizations (preloading manifests, downloading init segs and media segments in parallel, loading first A/V segments and then pausing or holding in memory, API to adjust starting buffer before playback begins). (Will, 20 min)
   * Better type management. Use of Flow.js. Types would allow for errors to be caught on compile (Dave/Howard, 20 min)
