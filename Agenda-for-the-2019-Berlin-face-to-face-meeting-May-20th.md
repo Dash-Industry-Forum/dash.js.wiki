@@ -39,6 +39,11 @@
 13:30 – 17:00: Afternoon session
   * Offline playback support. Status & Demo (Bertrand, 20 min)
   * Multi period status. Dynamic Ads Insertion demo (MediaTailor + MediaPackage + dash.js) (Jesús, 30 min)
+    * Add a new method to the controlbar that easily allows to activate/deactivate seeking. Take into account the possibility of deactivating seeking for specific time positions (or after specific time positions)
+    * Review UI of live mode for controlbar
+    * Show time as a range in localtime format 01:00:00 AM ------------------------ 03:00:00AM
+    * Show time label when moving over the seeking bar
+    * Document stylesheets of controlbar so it can be easily customized (colors of components, what elements to show, etc)
   * Low-Latency - Join time - how to minimize (Will, 15 min)
   * Bandwidth estimation for Low Latency (Ali)
   * Player APIs - do we need something consistent? (Thomas, 10 min)
