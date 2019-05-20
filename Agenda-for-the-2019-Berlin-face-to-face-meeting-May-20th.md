@@ -32,6 +32,7 @@
     * TargetLatency and max playback rate to be defined in the service description (MPD)
     * minLatency (don't configure the client to fall below this), maxLatency (if go beyond it, stop the service) targetLatency
     * In low latency, don't wait 100ms in the scheduler before requesting the next segment. We should request the next segment just after the current one has been received.
+    * DASHIF LL CR to be available after DASH-IF meeting this week
 
 12:30 – 13:30: Lunch, Networking
 
