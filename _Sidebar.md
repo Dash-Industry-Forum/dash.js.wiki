@@ -5,7 +5,7 @@
 * [Dash.js API Docs](http://cdn.dashjs.org/latest/jsdoc/index.html)
 * [FAQ](https://github.com/Dash-Industry-Forum/dash.js/wiki/FAQ)
 * [How to Release Dash.js](https://github.com/Dash-Industry-Forum/dash.js/wiki/release-procedure)
-* [Dash.js 2.0 Migration Doc](https://github.com/Dash-Industry-Forum/dash.js/wiki/Migration-2.0)
+* [Dash.js 3.0 Migration Doc](https://github.com/Dash-Industry-Forum/dash.js/wiki/Migration-3.0)
 
 ### Samples
 View the latest [sample players and example implementations](http://reference.dashif.org/dash.js/latest/samples/index.html).
