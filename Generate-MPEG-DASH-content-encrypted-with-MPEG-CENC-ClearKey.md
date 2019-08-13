@@ -30,7 +30,7 @@ Ok, we have our content ready and encrypted. It is the time of packaging it as a
 This will produce the MPEG-DASH packaged version of our file in the `output` folder.
 
 ## How to play our stream in dash.js
-Easiest path is using [dash.js ClearKey example](https://github.com/Dash-Industry-Forum/dash.js/blob/development/samples/drm/clearkey.html) as a reference and change the clearkey configuration to match our own key and kid parameters. To do that, we first need to define our key and key parameters as base64 strings. I used this (web based tool)[https://cryptii.com/pipes/binary-to-base64] to do the transformation but feel free to use your preferred method. 
+Easiest path is using [dash.js ClearKey example](https://github.com/Dash-Industry-Forum/dash.js/blob/development/samples/drm/clearkey.html) as a reference and change the clearkey configuration to match our own key and kid parameters. To do that, we first need to define our key and key parameters as base64 strings. I used this [web based tool](https://cryptii.com/pipes/binary-to-base64) to do the transformation but feel free to use your preferred method. 
 * key: 87237D20A19F58A740C05684E699B4AA -> hyN9IKGfWKdAwFaE5pm0qg
 * kid: A16E402B9056E371F36D348AA62BB749 -> oW5AK5BW43HzbTSKpiu3SQ
 
