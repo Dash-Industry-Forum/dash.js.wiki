@@ -1,5 +1,3 @@
-# How to create DASH manifests
-
 Open Source encoders and packagers like FFmpeg and MP4Box DASH can be used to generate DASH (test) content that covers a wide range of DASH features. A few resources on the web that document how to use these tools is gathered in the following:
 
 * [DASH support in MP4Box](https://gpac.wp.imt.fr/mp4box/dash/)
