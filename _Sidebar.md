@@ -22,4 +22,4 @@ View the latest [sample players and example implementations](http://reference.da
 * [Building an Open Source DASH-AVC/264 Player](https://www.youtube.com/watch?v=med4nzDf9dw)
 * [How to: Creating a DASH-264 Player](https://www.youtube.com/watch?v=pnAwx2MVHu0)
 * [Adaptive Bit Rate video delivery (MPEG-DASH)](https://www.youtube.com/watch?v=OV7oGpbcXdk)
-* [What is MPEG-DASH?](http://www.streamingmedia.com/Articles/Editorial/What-Is-.../What-is-MPEG-DASH-79041.aspx)
+* [What is MPEG-DASH?](https://www.streamingmedia.com/Articles/ReadArticle.aspx?ArticleID=79041)
