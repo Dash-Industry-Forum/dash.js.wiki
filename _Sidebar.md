@@ -18,7 +18,7 @@ View the latest [sample players and example implementations](http://reference.da
 
 ### Background Info
 * [How to create DASH manifests](https://github.com/Dash-Industry-Forum/dash.js/wiki/How-to-create-DASH-manifests)
-* [Embedding an adaptive streaming video within your HTML5 application](http://blogs.msdn.com/b/interoperability/archive/2014/01/03/mpeg-dash-tutorial-embedding-an-adaptive-streaming-video-within-your-html5-application.aspx)
+* [Embedding an adaptive streaming video within your HTML5 application](https://docs.microsoft.com/de-de/archive/blogs/interoperability/mpeg-dash-tutorial-embedding-an-adaptive-streaming-video-within-your-html5-application)
 * [Building an Open Source DASH-AVC/264 Player](https://www.youtube.com/watch?v=med4nzDf9dw)
 * [How to: Creating a DASH-264 Player](https://www.youtube.com/watch?v=pnAwx2MVHu0)
 * [Adaptive Bit Rate video delivery (MPEG-DASH)](https://www.youtube.com/watch?v=OV7oGpbcXdk)
