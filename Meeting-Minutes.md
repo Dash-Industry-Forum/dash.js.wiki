@@ -1,5 +1,26 @@
-We have decided to cancel the regularly scheduled dash.js call. Most of communication is done through Slack in a more dynamic and agile way and there was not too much participation in our conference calls (a bit restricted due to timezone differences). 
+### Monthly Call
+We have decided to have a monthly call to coordinate all the ongoing activities in dash.js and highlight potential features and issues which are relevant for the upcoming sprints. 
 
+Dial in data:
+Monthly dash.js call
+Hosted by DASH-IF Administration
+ 
+Thursday, Feb 6, 2020 8:00 am | 1 hour | (UTC-08:00) Pacific Time (US & Canada)
+Occurs the first Thursday of every month effective 2/6/2020 from 4:00 PM to 5:00 PM, (UTC+00:00) Dublin, Edinburgh, Lisbon, London
+Meeting number: 620 804 298
+Password: PYy2b82VaUb
+https://dashif.my.webex.com/dashif.my/j.php?MTID=m5c982616c4b6929893fd8f63dd22cb66
+ 
+Join by video system
+Dial 620804298@dashif.my.webex.com
+You can also dial 173.243.2.68 and enter your meeting number.
+ 
+Join by phone
++1-510-338-9438 USA Toll
+Access code: 620 804 298
+
+### Slack
+In addition, most of communication is done through Slack in a more dynamic and agile way.
 So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsites.net/). Community behind dash.js will be happy to attend any of your questions/concerns. 
 
 
