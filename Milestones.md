@@ -1,5 +1,6 @@
 ## Milestone v3.1
 
+![Implementation Plan v3.1](https://dash.fokus.fraunhofer.de/tests/dsi/dashjs-milestones/v3.1.png)
 
 ## Milestone v1.5
 * BaseURL
