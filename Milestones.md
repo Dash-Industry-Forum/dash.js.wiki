@@ -1,6 +1,17 @@
 ## Milestone v3.1
 
-![Implementation Plan v3.1](https://dash.fokus.fraunhofer.de/tests/dsi/dashjs-milestones/v3.1.png)
+* Robust Multiperiod Support [Feature/Bugfix]
+  * Collect a wide set of testvectors
+  * Create a spreadsheet to collect test results for all vectors
+  * Test the vectors against the latest dash.js version to isolate problematic vectors
+  * Apply fixes based on specific test vectors
+* Offline Playback [Code Review]
+   * Review implementation made by Orange
+* General bugfixing/improvements
+   * Restructure Wiki
+   * Review Pull requests
+   * Work on open issues
+   * Review/Test RC 3.0.2
 
 See also: [Link](https://groups.google.com/forum/#!topic/dashjs/h9oS_WjiAlE)
 
