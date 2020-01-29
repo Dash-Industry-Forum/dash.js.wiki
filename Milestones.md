@@ -2,6 +2,8 @@
 
 ![Implementation Plan v3.1](https://dash.fokus.fraunhofer.de/tests/dsi/dashjs-milestones/v3.1.png)
 
+See also:[Link](https://groups.google.com/forum/#!topic/dashjs/h9oS_WjiAlE)
+
 ## Milestone v1.5
 * BaseURL
 * Box Parser
