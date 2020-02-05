@@ -1,5 +1,8 @@
 ## Milestone v3.1
 
+Note: Some of the features mentioned below will be work items for multiple milestones as they have a high complexity and a wide scope.
+
+* Issue/Pull request tracking: [https://github.com/Dash-Industry-Forum/dash.js/milestone/34](https://github.com/Dash-Industry-Forum/dash.js/milestone/34)
 * Robust Multiperiod Support [Feature/Bugfix]
   * Collect a wide set of testvectors
   * Create a spreadsheet to collect test results for all vectors
@@ -12,6 +15,9 @@
    * Review Pull requests
    * Work on open issues
    * Review/Test RC 3.0.2
+* Implement Common-Media-Client-Data specification
+
+
 
 See also: [Link](https://groups.google.com/forum/#!topic/dashjs/h9oS_WjiAlE)
 
