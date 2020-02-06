@@ -34,6 +34,28 @@ Dial 620804298.dashif.my@lync.webex.com
 In addition, most of communication is done through Slack in a more dynamic and agile way.
 So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsites.net/). Community behind dash.js will be happy to attend any of your questions/concerns. 
 
+## Minutes February 6th, 2020
+
+Attendees:  Betrand Berthelot, Martin Lasak, Daniel Silhavy 
+
+* dash.js v 3.0.2 has been released on 5th Feb
+  * Changes: https://github.com/Dash-Industry-Forum/dash.js/releases/tag/v3.0.2
+* Sync with Thomas Stockhammer and Ece Öztürk regarding dash.js and test vector activities
+  * Align labeling for both projects.
+  * Spend some to identify multiperiod use cases/scenarios in order to provide the appropriate test vectors. 
+* Upcoming Milestone 
+  * Url: https://github.com/Dash-Industry-Forum/dash.js/milestone/34
+  * Scope: https://github.com/Dash-Industry-Forum/dash.js/wiki/Milestones
+  * Google Groups with Gantt chart: https://groups.google.com/forum/#!topic/dashjs/h9oS_WjiAlE
+* Functional Tests 
+  * Need to work again and should be extended in the future. This will save us a lot of time for manual testing and prevents regression
+* Promotion
+  * Promote 500$ competition on Github and ?
+  * Add companies which use the player to landing page on Github. Check for legal problems.
+* Features
+  * Orange is working on Chromecast support. They will provide a sender and a receiver sample application.
+* General
+  * Orange to merge their pull requests directly which does not require a code review.
 
 ## Minutes September 25th, 2018
 Attendees: Dan, Tobbe, Nico, J. Oliva
