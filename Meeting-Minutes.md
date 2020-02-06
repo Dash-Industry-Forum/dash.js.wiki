@@ -5,19 +5,30 @@ Dial in data:
 Monthly dash.js call
 Hosted by DASH-IF Administration
  
-Thursday, Feb 6, 2020 8:00 am | 1 hour | (UTC-08:00) Pacific Time (US & Canada)
-Occurs the first Thursday of every month effective 2/6/2020 from 4:00 PM to 5:00 PM, (UTC+00:00) Dublin, Edinburgh, Lisbon, London
-Meeting number: 620 804 298
-Password: PYy2b82VaUb
-https://dashif.my.webex.com/dashif.my/j.php?MTID=m5c982616c4b6929893fd8f63dd22cb66
- 
-Join by video system
-Dial 620804298@dashif.my.webex.com
-You can also dial 173.243.2.68 and enter your meeting number.
- 
+When it's time, join the Webex meeting here. 
+
+Meeting number (access code): 620 804 298 
+
+Meeting password: PYy2b82VaUb
+
+Occurs the second Thursday of every month effective Thursday, February 13, 2020 from 4:00 PM to 5:00 PM, (UTC+00:00) Dublin, Edinburgh, Lisbon, London 
+4:00 pm | (UTC+00:00) Dublin, Edinburgh, Lisbon, London | 1 hr 
+
+Join meeting
+
 Join by phone
+Tap to call in from a mobile device (attendees only)
 +1-510-338-9438 USA Toll
-Access code: 620 804 298
+
+Global call-in numbers
+
+Join from a video system or application
+Dial 620804298@dashif.my.webex.com
+
+You can also dial 173.243.2.68 and enter your meeting number.
+
+Join using Microsoft Lync or Microsoft Skype for Business
+Dial 620804298.dashif.my@lync.webex.com
 
 ### Slack
 In addition, most of communication is done through Slack in a more dynamic and agile way.
