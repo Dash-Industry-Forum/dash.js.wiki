@@ -1,3 +1,23 @@
+## Milestone v3.1.0
+
+Note: Some of the features mentioned below will be work items for multiple milestones as they have a high complexity and a wide scope.
+
+* Issue/Pull request tracking: [https://github.com/Dash-Industry-Forum/dash.js/milestone/35](https://github.com/Dash-Industry-Forum/dash.js/milestone/35)
+* Robust Multiperiod Support [Feature/Bugfix]
+  * Collect a wide set of testvectors
+  * Create a spreadsheet to collect test results for all vectors
+  * Test the vectors against the latest dash.js version to isolate problematic vectors
+  * Apply fixes based on specific test vectors
+* Robust Live Segment Timeline playback
+* Offline Playback [Code Review]
+   * Review implementation made by Orange
+* General bugfixing/improvements
+   * Restructure Wiki
+   * Review Pull requests
+   * Work on open issues
+   * Review/Test RC 3.0.2
+
+
 ## Milestone v3.0.3
 
 Note: Some of the features mentioned below will be work items for multiple milestones as they have a high complexity and a wide scope.
