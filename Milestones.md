@@ -1,4 +1,4 @@
-## Milestone v3.1
+## Milestone v3.0.3
 
 Note: Some of the features mentioned below will be work items for multiple milestones as they have a high complexity and a wide scope.
 
