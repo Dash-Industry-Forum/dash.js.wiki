@@ -4,35 +4,41 @@ We have decided to have a monthly call to coordinate all the ongoing activities 
 Dial in data:
 Monthly dash.js call
 Hosted by DASH-IF Administration
- 
-When it's time, join the Webex meeting here. 
 
+Webex Url: [https://dashif.my.webex.com/dashif.my/j.php?MTID=m248a205a3e55f1ecc0d8fc102fbdd873](https://dashif.my.webex.com/dashif.my/j.php?MTID=m248a205a3e55f1ecc0d8fc102fbdd873)
 Meeting number (access code): 620 804 298 
-
 Meeting password: PYy2b82VaUb
 
 Occurs the second Thursday of every month effective Thursday, February 13, 2020 from 4:00 PM to 5:00 PM, (UTC+00:00) Dublin, Edinburgh, Lisbon, London 
 4:00 pm | (UTC+00:00) Dublin, Edinburgh, Lisbon, London | 1 hr 
 
-Join meeting
-
-Join by phone
-Tap to call in from a mobile device (attendees only)
-+1-510-338-9438 USA Toll
-
-Global call-in numbers
-
-Join from a video system or application
-Dial 620804298@dashif.my.webex.com
-
-You can also dial 173.243.2.68 and enter your meeting number.
-
-Join using Microsoft Lync or Microsoft Skype for Business
-Dial 620804298.dashif.my@lync.webex.com
 
 ### Slack
 In addition, most of communication is done through Slack in a more dynamic and agile way.
 So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsites.net/). Community behind dash.js will be happy to attend any of your questions/concerns. 
+
+## Minutes March 13th, 2020
+
+Attendees:  Will Law, Betrand Berthelot, Ali Begen, Daniel Silhavy
+
+* dash.js v 3.0.3 released on 12th March
+   * Changes & Features:  https://github.com/Dash-Industry-Forum/dash.js/releases
+   * Regarding sequential requests in dash.js and the "nor" attribute of CMCD spec: Put decision logic for next request in separate function which can be called regardless whether an actual request is made or not.
+* Sync with Thomas and Ece regarding dash.js and test vector activities
+   * Aligned labeling for both projects
+   * Working on defining multiperiod testcases to be tested against dash.js. Thomas aligns with IOP spec.
+* Milestone 3.1.0
+   * Url: https://github.com/Dash-Industry-Forum/dash.js/milestone/35
+   * Scope: https://github.com/Dash-Industry-Forum/dash.js/wiki/milestones
+   * Gantt chart: Hard to keep up to date in Google Groups, better ideas for a tool? --> Skip this for now, scope in Wiki is sufficient.
+   * Testing: Looking into Selenium tests, Browserstack paid account might be required. We will check after setting up the tests on local machines.
+   * Align with all activities: Jesus working on Gap management and Multiperiod
+   * Orange: Chromecast support (sample sender and receiver application) planned for April or May
+   * Make sample page more prominent on Readme.md and Wiki
+* General
+   * Orange merged small changes directly
+   * Deadline for pull requests for the dash.js award ends on May 1st. 
+   * Setup a Doodle poll for potential F2F in Istanbul since MWS was canceled this year. Leave users the option to comment, as we all have new travel policies at the moment.
 
 ## Minutes February 6th, 2020
 
