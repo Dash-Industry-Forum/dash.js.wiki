@@ -17,6 +17,37 @@ Occurs the second Thursday of every month effective Thursday, February 13, 2020 
 In addition, most of communication is done through Slack in a more dynamic and agile way.
 So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsites.net/). Community behind dash.js will be happy to attend any of your questions/concerns. 
 
+## Minutes April 9th, 2020
+Attendees: Ali Begen, William Frantz, Martin Lasak, Vinay Rosenberg, Daniel Silhavy
+
+* dash.js v 3.1.0 release on April 14th, RC published on April 7th 
+    * Offline playback
+    * Multiperiod & Live improvements
+        * Startup logic: Calculate start period to avoid seek in the beginning, MSE reinitialization, and unneccessary download of init segments
+        * Improve live edge calculation
+    * Improve/fix functional tests
+* Sync with Thomas and Ece regarding dash.js and test vector activities
+    * Feedback for LL spec, IOP v5 and additional documents
+    * Minimal set of test vectors for smoke testing
+* Milestone 3.1.1
+    * Spend this sprint on small bugfixes/features and refactoring
+    * We need to reduce the complexity of the player, especially these parts:
+        * Multi Period transition, see problems described here: https://github.com/Dash-Industry-Forum/dash.js/issues/2946
+        * Segment requesting and scheduling
+        * Remove Grunt and move to Webpack, reduce building complexity
+    * Improve Wiki and Github landing page
+    * Low Latency algorithm
+        * Ali implemented new low latency algorithm. He will provide source code.
+* General
+    * No F2F this year, no DASH-IF F2F in Europe. Will be a virtual meeting
+    * Paid tools
+        * Browserstack
+        * Sketchboard
+    * Set up a Kanban aligned with Github.
+    * Two papers on dash.js at MMSys 20
+    * Dash.js Award – Formal procedure 
+
+
 ## Minutes March 13th, 2020
 
 Attendees:  Will Law, Betrand Berthelot, Ali Begen, Daniel Silhavy
