@@ -28,6 +28,7 @@ So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsi
     * WiP: Building/Linting
         * Update of node dependencies/remove outdated dependencies
         * Move to Webpack
+        * Run Git linting hooks only for Git push, not on each commit
     * Fix functional tests in Edge
     * Minor bug fixes and optimizations
     * Reload of static manifests
