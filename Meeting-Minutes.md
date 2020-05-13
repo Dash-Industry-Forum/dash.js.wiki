@@ -16,6 +16,46 @@ Occurs the second Thursday of every month effective Thursday, February 13, 2020 
 In addition, most of communication is done through Slack in a more dynamic and agile way.
 So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsites.net/). Community behind dash.js will be happy to attend any of your questions/concerns. 
 
+## Minutes May 13th, 2020
+* dash.js v 3.1.1 RC on May 15th [Link](https://github.com/Dash-Industry-Forum/dash.js/milestone/36) 
+    * Live Edge calculation improvements: If no valid segment was found at the target live edge do not start from the beginning of the DVR window. Rather play as closely to the target live edge as possible.
+    * Restructured Readme
+    * Fixed DASH event handling
+        * Timing of inline events was implemented wrong. 
+        * Events at period boundaries were not started
+    * XLink bugfix, resolution was not working due to missing dependency
+    * Code refactoring, remove circular dependencies
+    * WiP: Building/Linting
+        * Update of node dependencies/remove outdated dependencies
+        * Move to Webpack
+    * Fix functional tests in Edge
+    * Minor bug fixes and optimizations
+    * Reload of static manifests
+    * IOP Test Asset coordination call
+        * Provide list of used MPD parameters in dash.js
+        * Upcoming: Update list of smoke vectors
+        * Asked for WebM SegmentBase teststream
+* Milestone 3.1.2 [Link](https://github.com/Dash-Industry-Forum/dash.js/milestone/37)
+    * Further debugging of multiperiod streams → Gaps between periods
+    * Further improvements of live edge calculation
+        * Live delay as a multiple of fragment duration
+        * Low latency live delay calculation should not be treated separately → see MediaPlayerModel
+    * Further refactoring/code simplification 
+    * Remove circular dependencies
+    * Feature: Version 1 events
+    * Bugfixes
+    * Chromecast receiver/sender?
+* Low Latency algorithm
+     * Ali send LL algorithm, PR against latest version upcoming
+     * Unified Streaming LL algorithm
+* General
+    * Prepare dash.js award recommendations after release of 3.1.1
+    * Paid tools
+        * Browserstack
+        * Sketchboard
+* Two papers on dash.js at MMSys 20
+* TU Berlin Student projects
+
 ## Minutes April 9th, 2020
 Attendees: Ali Begen, William Frantz, Martin Lasak, Vinay Rosenberg, Daniel Silhavy
 
