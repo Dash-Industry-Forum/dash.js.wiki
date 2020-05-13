@@ -9,7 +9,7 @@ Webex Url: [https://dashif.my.webex.com/dashif.my/j.php?MTID=m248a205a3e55f1ecc0
 Meeting number (access code): 620 804 298 
 Meeting password: PYy2b82VaUb
 
-Occurs the second Thursday of every month effective Thursday, February 13, 2020 from 5:00 PM to 6:00 PM, Berlin timezone 
+Occurs the second Thursday of every month effective Thursday, February 13, 2020 from 5:00 PM to 6:00 PM, Berlin (Germany) timezone. 
 
 
 ### Slack
