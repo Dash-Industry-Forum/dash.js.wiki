@@ -16,7 +16,9 @@ Occurs the second Thursday of every month effective Thursday, February 13, 2020 
 In addition, most of communication is done through Slack in a more dynamic and agile way.
 So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsites.net/). Community behind dash.js will be happy to attend any of your questions/concerns. 
 
-## Minutes May 13th, 2020
+## Minutes May 14th, 2020
+Attendees: Thomas Stockhammer, Bertrand Berthelot, Theo Karagkioules, Babak, Daniel Silhavy
+
 * dash.js v 3.1.1 RC on May 15th [Link](https://github.com/Dash-Industry-Forum/dash.js/milestone/36) 
     * Live Edge calculation improvements: If no valid segment was found at the target live edge do not start from the beginning of the DVR window. Rather play as closely to the target live edge as possible.
     * Restructured Readme
@@ -25,7 +27,7 @@ So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsi
         * Events at period boundaries were not started
     * XLink bugfix, resolution was not working due to missing dependency
     * Code refactoring, remove circular dependencies
-    * WiP: Building/Linting
+    * WiP: Building/Linting [Link](https://github.com/Dash-Industry-Forum/dash.js/pull/3253)
         * Update of node dependencies/remove outdated dependencies
         * Move to Webpack
         * Run Git linting hooks only for Git push, not on each commit
@@ -41,11 +43,15 @@ So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsi
     * Further improvements of live edge calculation
         * Live delay as a multiple of fragment duration
         * Low latency live delay calculation should not be treated separately → see MediaPlayerModel
+    * Improved caption interface in the MediaPlayer API: [Link](https://github.com/Dash-Industry-Forum/dash.js/pull/3245)
     * Further refactoring/code simplification 
+    * Fix race condition with signal end of stream and late addition of a new period to the MPD
     * Remove circular dependencies
     * Feature: Version 1 events
     * Bugfixes
+    * Smoke vector testing after each commit
     * Chromecast receiver/sender?
+    * How to structure the reference streams? By provider or use case? --> FOKUS to come up with a proposal
 * Low Latency algorithm
      * Ali send LL algorithm, PR against latest version upcoming
      * Unified Streaming LL algorithm
