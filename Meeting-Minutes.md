@@ -17,7 +17,7 @@ In addition, most of communication is done through Slack in a more dynamic and a
 So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsites.net/). Community behind dash.js will be happy to attend any of your questions/concerns. 
 
 ## Minutes May 14th, 2020
-Attendees: Thomas Stockhammer, Bertrand Berthelot, Theo Karagkioules, Babak, Daniel Silhavy
+Attendees: Thomas Stockhammer, Bertrand Berthelot, Theo Karagkioules, Babak, Martin Lasak, Daniel Silhavy
 
 * dash.js v 3.1.1 RC on May 15th [Link](https://github.com/Dash-Industry-Forum/dash.js/milestone/36) 
     * Live Edge calculation improvements: If no valid segment was found at the target live edge do not start from the beginning of the DVR window. Rather play as closely to the target live edge as possible.
