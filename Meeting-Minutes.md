@@ -16,6 +16,72 @@ Occurs the second Thursday of every month effective Thursday, February 13, 2020 
 In addition, most of communication is done through Slack in a more dynamic and agile way.
 So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsites.net/). Community behind dash.js will be happy to attend any of your questions/concerns. 
 
+## Minutes June 18th, 2020
+Attendees: Will Law, Bertrand Berthelot, Rufael Mekuria, Theo Karagkioules, Boy van Dijk, Daniel Silhavy
+
+### Current sprint v3.1.2
+  * https://github.com/Dash-Industry-Forum/dash.js/milestones/37
+  * Deadline extended to July 24, 2020 due to vacation and number of open issues
+  * 24 open issues, 35 closed issues, 59% complete
+  * Closed Issues
+     * Major refactor, remove circular dependencies
+     * Add NPVR support: Transition from dynamic to static manifest
+     * Simplify API usage for fragmented text
+     * Further live delay optimization
+       * Calculate fragment length based on @maxSegmentDuration or choose maximum segment duration (audio,video,text)
+     * Fix pssh parsing, remove whitespaces and newlines
+     * Thumbnail selection in Akamai toolbar
+     * Improvements and bugfixes
+     * Prepared set of smoke test vectors 
+       * https://docs.google.com/spreadsheets/d/1iH3fRtqoKz-kBQ3po4ZUf9dkEwPNzoE7PrRwZgg7s0E/edit#gid=0
+       * Unified and Akamai are able to provide additional livestreams to include
+* Open issues
+  * Further debugging of multiperiod streams → Gaps between periods
+  * Update of node modules and external dependencies
+  * SegmentTimeline seek within DVR window and seek back to live causes crash
+  * Review Chromecast support 
+  * Restructure reference streams
+  * Low latency optimization / debugging
+### General
+* First dash.js award goes to Nicolas Angot 🥳 🎉🏆
+* Sketchboard available:
+  * https://sketchboard.me/ZCcekemVsvOV#/boards
+* MMSys presentations and paper:
+  * https://dl.acm.org/doi/proceedings/10.1145/3339825
+  * https://www.youtube.com/channel/UCwvjZr9CfdbphqCpIiBG6Pg?app=desktop
+* Low latency Twitch challenge
+  * Unified will check if it is possible to contribute their LL algorithm back to dash.js
+### IOP Testasset coordination call
+* Participants: Thomas Stockhammer, Ece Öztürk, Rufael Mekuria 
+* Working on multiperiod test cases and corresponding test vectors
+* Discussing low latency test cases and corresponding test vectors
+  * ProducerReferenceTime
+  * Resync Representations
+* Align IOP5 specification APIs and dash.js APIs
+* Discuss list of smoke vectors
+
+### Discussion on open issues
+
+* https://github.com/Dash-Industry-Forum/dash.js/issues/3263
+  * Description: How does dash.js calculate the DVR window if timeshiftBufferDepth is not defined?
+  * Specification
+    * If timeshiftBufferDepth is not set it is defined as „Infinite“
+  * Problem
+    * Some manifests use SegmentTimeline $number or $time, no timeshiftBufferDepth and have an availabilityStartTime of 01-01-1970. 
+    * In a concrete example: An increasing TSBD was used which lead to problems on multiple players.
+  * Proposed solution
+    1. Use the available segments in the SegmentTimeline in order to define the DVR window. 
+    2. AST should be set according to the start time, a fixed TSBD can be used then.
+      * DVRWindow.start = Max(Now-TSBD , AST(Period@start))
+  * Question
+    * What to do with SegmentTemplate manifests? --> Invalid content
+    * Is this described behavior standard conform? --> Yes
+  * Result
+    * Agreed to work with approach a) and use the segments in the manifest to calculate the DRV window
+* https://github.com/Dash-Industry-Forum/dash.js/issues/3259
+  * No reset of specific low latency parameters found so far
+  * Problem does not occur for video only, further investigate why audio only causes waiting events although enough data is available in the MSE
+
 ## Minutes May 14th, 2020
 Attendees: Thomas Stockhammer, Bertrand Berthelot, Theo Karagkioules, Babak Taraghi, Martin Lasak, Daniel Silhavy
 
