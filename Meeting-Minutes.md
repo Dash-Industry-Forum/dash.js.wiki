@@ -16,6 +16,81 @@ Occurs the second Thursday of every month effective Thursday, February 13, 2020 
 In addition, most of communication is done through Slack in a more dynamic and agile way.
 So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsites.net/). Community behind dash.js will be happy to attend any of your questions/concerns. 
 
+## Minutes July 16th, 2020
+Attendees: Theo Karagkioules, Will Law, Bertrand Berthelot, Sander Saares, Andy Rosen, Ali Begen, Cooper Pope, Nicolas Weil, Dan Sparacio, Daniel Silhavy
+
+### Current sprint v3.1.2
+* https://github.com/Dash-Industry-Forum/dash.js/milestones
+* 4 open issues, 66 closed issues, 94% complete
+* Release 24th July, Release candidate 17th July
+* Closed Issues
+    * Major refactor, remove circular dependencies
+    * Add NPVR support: Transition from dynamic to static manifest
+    * Simplify API usage for fragmented text
+    * Use local storage to save selected text tracks (similar to audio language)
+    * Thumbnail selection in Akamai toolbar
+    * Calculate DVR window for SegmentTimeline manifests based on segments in the MPD if TSBD is missing.
+    * Define a threshold which controls catchup mechanism for low latency streams
+    * Fix/Improve startup logic using #t parameter in url, see C.4 MPD anchors
+    * Fix pssh parsing, remove whitespaces and newlines
+    * Fix live seeking on non browser devices (buffer required before native seek on videoelement)
+    * Further live delay optimization: Calculate fragment length based on @maxSegmentDuration or choose maximum segment duration (audio,video,text)
+    * Fix race condition in reference client (latency attributes were overwritten)
+    * Restructured and cleaned list of reference streams in reference client
+    * Remove profiles from mimeType Attribute ('video/mp4 profiles="cmfc,cfhd“‘)
+    * Add JSDoc for DashAdapter and DashMetrics
+    * Fix reset of quality in InsufficientBuffer rule
+    * Fix SegmentTimeline seek within DVR window and seek back to live 
+    * Add framerate to monitoring example
+* Open issues
+    * Further debugging of multiperiod streams → Small improvements, still ongoing
+    * Update of node modules and external dependencies -> Move to 3.1.3
+    * Review Chromecast support  -> Move to 3.1.3
+    * Low latency optimization / debugging -> Ongoing
+### Next sprint 3.1.3
+* Planned release: 21st-28th August
+* Main issues
+    * Multiperiod (Elemental and CBS content)
+    * Low latency algorithms
+        * LoL: https://github.com/Dash-Industry-Forum/dash.js/pull/3313 
+        * L2A-LL: https://github.com/Dash-Industry-Forum/dash.js/issues/3231 
+        * Decided to integrate both algorithms and choose the best one as default
+    * Finalize update of all dependencies
+    * Clearkey without keys being specified in the protData. License server url specified in <dashif:laurl>https://drm-clearkey-testvectors.axtest.net/AcquireLicense</dashif:laurl>
+    * Support for DASH events version 1 (different timing than version 0)
+    * Chromecast receiver/sender
+    * (Student project: Xlink onRequest)
+### Discussion on default UTC timing source
+* Description: How does the player handle situations in which no UTC timing source is provided?
+* Current behavior: 
+    * Use Akamai UTC server as fallback: http://time.akamai.com/?iso&ms
+    * Check for Date Header when requesting the manifest
+* Decision
+    * Use Akamai default UTC timing server, but signal a warning
+    * Consider adding more warnings when not being compliant to the specification
+### Discussion on target latency threshold
+* See https://github.com/Dash-Industry-Forum/dash.js/issues/3300
+* Decision: Daniel and Will to bring this up in IOP. Might be worth to add this to the Service Descriptor element https://github.com/Dash-Industry-Forum/DASH-IF-IOP/issues/399
+### Clearkey with with server to receive keys
+* Related/similar to HLS AES-128
+* Receive keys from clearkey server using predefined request format
+* More information / examples
+    * https://drm-clearkey-testvectors.axtest.net/AcquireLicense
+    * https://www.w3.org/TR/encrypted-media/#clear-key-license-format
+    * https://drm-clearkey-testvectors.axtest.net/diagnostics 
+* Will to collect information and open up an issue on Github
+
+
+
+
+
+
+
+
+
+
+ 
+
 ## Minutes June 18th, 2020
 Attendees: Will Law, Bertrand Berthelot, Rufael Mekuria, Theo Karagkioules, Boy van Dijk, Daniel Silhavy
 
