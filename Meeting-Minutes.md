@@ -16,6 +16,78 @@ Occurs the second Thursday of every month effective Thursday, February 13, 2020 
 In addition, most of communication is done through Slack in a more dynamic and agile way.
 So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsites.net/). Community behind dash.js will be happy to attend any of your questions/concerns. 
 
+## Minutes August 13th, 2020
+
+Attendees: Will Law, Ali Begen, Dan Sparacio, Nicolas Weil, Stefan Pham, Daniel Silhavy
+
+### General
+* dash.js 3.1.2 released 24th July : https://github.com/Dash-Industry-Forum/dash.js/releases/tag/v3.1.2
+### Current sprint 3.1.3 
+* https://github.com/Dash-Industry-Forum/dash.js/milestone/38
+* Multiperiod
+    * Main changes (https://github.com/Dash-Industry-Forum/dash.js/pull/3360)
+       * dash.js now prebuffers multiple upcoming periods. The problem before was that dash.js was only prebuffering a single period which lead to problems and playback stalling for short periods
+       * Prebuffering of the new period now starts when audio and video of the previous period are finished buffering
+       * While prebuffering the new period the Sourcebuffer.timestampOffset was overwritten by the current period. This is fixed now.
+       * Use appendWindowStart and appendWindowEnd to set buffer ranges according to Period@start and period durations.
+       * Improve gap handling: Do not wait for playback to stall but instead actively jump over gaps in the timeline prior to reaching them
+       * Adjusted the InsufficientBufferRule in order to set the same buffer target for audio and video. This enables us to prebuffer multiple periods as we wait for all buffers to be filled before starting the prebuffering.
+       * Added support for period switch when the upcoming periods can not be prebuffered. In this case stream will stall and the gap handler will jump to the end of the current period, initiating a period switch to the upcoming period.
+       * Transition will not be as smooth as when the content is prebuffered
+       * Added gap jump at playback start
+       * Avoid endless loop if no live edge could be calculated because of a missing DVR window for ad periods.
+       * Fixed various minor issues for instance related to rounding of values
+    * Open issues / tests
+        * Multiperiod with DRM
+        * Multiperiod with Texttracks
+        * Metric reporting
+        * Intelligent prebuffering: prebuffer same audio and text languages. 
+    * Testvectors
+        * Elemental -> Tested, Niolas to check if we can link the vectors in the ref client? Nicolas Weil to provide DRM protected
+        * Unified -> Tested, some are open
+        * Community -> Tested
+        * DASH-IF Live Sim -> Tested, asked for specific use cases (XLink, Multiperiod Live with texttrack)
+        * Will / NBC -> Geo restriction problems, Will checks for EU friendly stream
+        * Dan / CBS -> Geo restriction problems. Daniel to provide detailed information
+        * Multi Audio, Multi Text
+        * Hulu Zach: Daniel to send over the nightly branch url.Provide multiperiod test urls?
+    * Please provide test vectors and/or test existing vectors against the nightly branch: http://reference.dashif.org/dash.js/nightly/samples/
+* Clearkey via license server https://github.com/Dash-Industry-Forum/dash.js/issues/3343
+     * Provide clearkey server in the MPD and fetch the content keys from that server
+     * PoC implemented and ready for testing with cenc and cbcs content: https://github.com/Dash-Industry-Forum/dash.js/tree/feature-clearkeyByServer
+     * Will to provide a formal document for the IOP group
+     * Will question: Check if the player validates the range for byte range requests after segment has been loaded. Akamai might be able to provide a sample for static content with byte range requests.
+     * Decided to include this feature in 3.1.3
+     * Relevant links with further description
+         * https://github.com/Dash-Industry-Forum/ClearKey-Content-Protection
+         * https://drm-clearkey-testvectors.axtest.net/AcquireLicense
+         * https://www.w3.org/TR/encrypted-media/#clear-key-license-format
+         * https://drm-clearkey-testvectors.axtest.net/diagnostics
+* Low Latency algorithms
+     * L2A-LL Unified Streaming / Theo : 
+         * PR: https://github.com/Dash-Industry-Forum/dash.js/pull/3340
+         * Paper: https://dl.acm.org/doi/pdf/10.1145/3339825.3397042
+     * LoL Algorithm by Ali and his students
+         * PR : https://github.com/Dash-Industry-Forum/dash.js/pull/3313
+         * Paper: https://dl.acm.org/doi/pdf/10.1145/3339825.3397043 
+     * Next steps
+         * Check both papers and the PRs
+     * Will: Bitrate oscillation for multi bitrate, might be solved by these algorithms
+* Common Media Client Data
+     * Spec is finalized
+     * Adjust implementation in 3.1.4
+     * Will to provide copy of spec and summarize required changes
+* Discusstion items
+     * Clearkey questions
+         * https://github.com/Dash-Industry-Forum/ClearKey-Content-Protection/issues/2
+         * https://github.com/Dash-Industry-Forum/ClearKey-Content-Protection/issues/1
+         * Email to Security group: Sander, Laurent
+* Multiperiod Slack discussion
+     * Check with Thomas on IOP wording
+     * Problem: From my understanding it is not possible to simply replace upcoming periods in the MPD. So for example in a multiperiod ad insertion scenario the content provider can not announce a future content period and simply replace this period with an ad period before its presentation starts.  
+I found this in the IOP guidelines:  In addition, updates in the MPD only extend the timeline. This means that information provided in a previous version of the MPD shall not be invalidated in an updated MPD. Reason is, i saw a manifest for which a future period was replaced with an ad period. This lead to problems in the timing model of dash.js. In this case dash.js had 2 periods for the same timespan
+Possible solution: After each MPD update filter existing periods in the internal variable of the player. All periods which are not in the MPD anymore and have a start time greater than Date.now() are removed/replaced.
+
 ## Minutes July 16th, 2020
 Attendees: Theo Karagkioules, Will Law, Bertrand Berthelot, Sander Saares, Andy Rosen, Ali Begen, Cooper Pope, Nicolas Weil, Dan Sparacio, Daniel Silhavy
 
