@@ -7,7 +7,7 @@ Hosted by DASH-IF Administration
 
 * Meeting number: 126 592 1089
 * Password: PYy2b82VaUb
-* hhttps://dashif.my.webex.com/dashif.my/j.php?MTID=m248a205a3e55f1ecc0d8fc102fbdd873
+* [https://dashif.my.webex.com/dashif.my/j.php?MTID=m248a205a3e55f1ecc0d8fc102fbdd873](https://dashif.my.webex.com/dashif.my/j.php?MTID=m248a205a3e55f1ecc0d8fc102fbdd873)
 * Occurs the second Thursday of every month effective Thursday, February 13, 2020 from 5:00 PM to 6:00 PM, Berlin (Germany) timezone. 
 
 
