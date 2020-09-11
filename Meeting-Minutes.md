@@ -15,6 +15,70 @@ Hosted by DASH-IF Administration
 In addition, most of communication is done through Slack in a more dynamic and agile way.
 So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsites.net/). Community behind dash.js will be happy to attend any of your questions/concerns. 
 
+## Minutes 10th September 2020
+ 
+
+* Attendees: Aki Nieminen, Theo Karagkioules, Will Law, Bertrand Berthelot, Daniel Silhavy
+
+* dash.js 3.1.3
+  * Released on 08-09-2020
+  * Release notes: https://github.com/Dash-Industry-Forum/dash.js/releases/tag/v3.1.3 
+  * Main changes/features
+    * Major improvements for multiperiod and gap handling
+    * Support for Clearkey license acquisition via license server
+    * Support for version 1 events
+    * Use the segments in the SegmentTimeline as a reference for the DVR window. This behavior can be adjusted via settings parameter
+    * Various bugfixes
+* dash.js 3.1.4 and upcoming versions
+  * Target release date for 3.1.4 : 13-10-2020 https://github.com/Dash-Industry-Forum/dash.js/milestone/39
+  * Main features
+     * Low latency algorithms
+       * L2A-LL Unified Streaming / Theo :
+         * PR: https://github.com/Dash-Industry-Forum/dash.js/pull/3340
+         * Paper: https://dl.acm.org/doi/pdf/10.1145/3339825.3397042
+       * LoL Algorithm by Ali, Roger and his students
+         * LoL+ : LoL on steroids
+         * PR : https://github.com/Dash-Industry-Forum/dash.js/pull/3313
+         * Paper: https://dl.acm.org/doi/pdf/10.1145/3339825.3397043 
+      * Multiperiod improvements
+         * Fix calculation of segment availability range / DVR window
+           * Current timing model in dash.js limits availability range to a single period
+           * Availability range can overlap multiple periods, especially when short periods are present (ads, ad slates)
+           * DVRMetric are also affected 
+           * Crucial change to timing model, needs some work
+           * Possibly wrong implementation of availabilityTimeOffset
+         * Transition between encrypted and non encrypted periods. 
+           * When is a reinit of the sourcebuffers required? 
+           * Testcontent provided by Elemental and CBS
+         * Multiperiod with different subtitles
+           * We use a virtual sourcebuffer for STPP and WVTT. How can we reuse these?
+           * Testcontent provided by Unified Streaming
+         * Additional test content
+           * Work on ad-insertion guidelines will result in new test vectors
+  * CMCD updates
+    * Update CMCD implementation according to the latest spec
+    * Will to provide an issue on Github
+    * Ideally add to the current sprint
+    * Interesting keys
+      * Startup flag to indicate rep switch
+      * Rebuffer flag 
+  * Various other features / improvements
+    * Merge Chromecast sender/receiver sample provided by Orange
+    * Add support for Dash events with dispatch type "onRequest"
+    * Merge/Check updated node modules
+    * Enhance functional tests with audio switch, subtitle switch
+    * Orange working on refactoring the event bus to improve dispatching of the events
+    * Various improvements, see open issues 
+* Discussion items
+  * Sent Clearkey related questions to Sander and Laurent, waiting for feedback
+  * WebComponent for DASH playback based on dash.js: https://github.com/muxinc/dash-video-element 
+    * Should we move/add this to the dash.js repository
+    * Will to get back to Steve if we can integrate that in the main repository
+  * Bertrand:
+    * Manifest parsing improvements. Computation time on low end devices is very high
+    * Write an own parser, Orange planning to work on that
+    * Ideally only parsing the differences between two manifests, kinda similar to MPD Patch
+
 ## Minutes August 13th, 2020
 
 Attendees: Will Law, Ali Begen, Dan Sparacio, Nicolas Weil, Stefan Pham, Daniel Silhavy
