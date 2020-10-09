@@ -15,6 +15,66 @@ Hosted by DASH-IF Administration
 In addition, most of communication is done through Slack in a more dynamic and agile way.
 So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsites.net/). Community behind dash.js will be happy to attend any of your questions/concerns. 
 
+## Minutes 9th October 2020
+
+Attendees: Will Law, Theo Karagkioules, Nicolas Weil, Bertrand Berthelot, Daniel Silhavy
+
+### Release planning 
+* Larger release by mid/end of November, version 3.2.0
+* Potential patch release by end of 2020, version 3.2.1
+ 
+### Main features version 3.2.0
+ 
+#### Rewriting of the timing model / Multiperiod related work
+* Ongoing pull request: https://github.com/Dash-Industry-Forum/dash.js/pull/3413 
+* Main changes
+  * The DVR window is no longer bound to period boundaries. This enables seeking in between the periods for live multiperiod streams and avoids incorrect seeks when the player checks if the playtime is in the DVR window. The latter happened quite a lot for very short periods.
+  * Seeking in multiperiod streams leads to a race condition when pruning the buffer and adjusting the fragments in the Fragments model --> needs to be fixed
+  * The availabilityTimeOffset is now used correctly. We can prebuffer content according to the availabilityTimeOffset.
+  * The calculation of the AST and AET is fixed and done according to IOP v 4.3
+  * The buffer level is not limited to period boundaries and takes the maximum allowed gap size into consideration
+  * It is possible to use the t attributes in SegmentTimeline as anchor for DVRwindow.end. Calculation is done for all periods within the timeshiftbuffer
+  * Do not limit the starttime to segment boundaries. Instead allow starting in within a segment to be closer to the target live delay
+  * Reinitialize source buffers when switching from non DRM periods to DRM periods for the first time. Otherwise we encounter buffer errors
+* Multiperiod with multiple audio tracks
+  * Audio track switch is not working properly --> to be fixed
+* Multiperiod with different subtitles
+  * We use a virtual sourcebuffer for STPP and WVTT. How can we reuse these?
+  * Testcontent provided by Unified Streaming
+
+#### CMCD updates
+* Implemented latest changes of the spec: https://github.com/Dash-Industry-Forum/dash.js/pull/3420
+* Question:
+  * Buffer starvation and Startup are also media type specific? --> yes
+  * Should the license requests also be enhanced? Object type cryptographic key, license or certificate does not go to the CDN? --> Also report to license server
+* Missing values
+  * Next request object - nor
+  * Next range request - nrr
+  * Check again what would be the effort for this
+  * Do we know ahead if we are switching up/down? Down might be harder because we can not anticipate.
+
+#### Low latency algorithms
+* L2A-LL Unified Streaming / Theo :
+  * PR: https://github.com/Dash-Industry-Forum/dash.js/pull/3340
+  * WiP Branch: https://github.com/ThAlKa/dash.js --> Currently making minor changes
+  * Paper: https://dl.acm.org/doi/pdf/10.1145/3339825.3397042
+* LoL Algorithm by Ali, Roger and his students
+  * LoL+ : LoL on steroids
+  * PR : https://github.com/Dash-Industry-Forum/dash.js/pull/3313
+  * Paper: https://dl.acm.org/doi/pdf/10.1145/3339825.3397043 
+
+#### Various other features / improvements
+* Improve XML parsing: https://github.com/Dash-Industry-Forum/dash.js/pull/3412
+* Merge Chromecast sender/receiver sample provided by Orange: https://github.com/Dash-Industry-Forum/dash.js/pull/3264
+* Add support for Dash events with dispatch type "onRequest": https://github.com/Dash-Industry-Forum/dash.js/pull/3411
+* Merge/Check updated node modules: https://github.com/Dash-Industry-Forum/dash.js/pull/3253
+* Enhance functional tests with audio switch, subtitle switch
+* Refactoring the event bus to improve dispatching of the events: https://github.com/Dash-Industry-Forum/dash.js/pull/3372
+* Does anyone have a dash.js version which works with DRM on Samsung 2016 TVs?
+
+#### Discussion Items
+* Hosted reference client page very slow sometimes. Will Law to contact hoster.
+
 ## Minutes 10th September 2020
  
 
