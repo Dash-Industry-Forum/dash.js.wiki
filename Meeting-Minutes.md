@@ -10,7 +10,7 @@ Hosted by DASH-IF Administration
 * [https://dashif.my.webex.com/dashif.my/j.php?MTID=m248a205a3e55f1ecc0d8fc102fbdd873](https://dashif.my.webex.com/dashif.my/j.php?MTID=m248a205a3e55f1ecc0d8fc102fbdd873)
 * Occurs the second Thursday of every month effective Thursday, February 13, 2020 from 5:00 PM to 6:00 PM, Berlin (Germany) timezone. 
 
-* Next call: Thursday, November 12th 05:00pm - 06:00pm CET
+* Next call: Thursday, December 10th 04:00pm - 05:00pm CET
 
 ### Slack
 In addition, most of communication is done through Slack in a more dynamic and agile way.
