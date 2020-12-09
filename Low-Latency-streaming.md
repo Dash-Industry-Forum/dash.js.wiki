@@ -32,7 +32,7 @@ The lower the latency the more opportunities for “in play betting” within th
 
 The Common Media Application Format introduces the concept of "chunks". A CMAF chunk has multiple "moof" and "mdat" boxes, allowing the client to access the media data before the segment is completely finished. The benefits of the chunked mode become more obvious when looking at a concrete example:
 
-<img src="https://websites.fraunhofer.de/video-dev/wp-content/uploads/2019/12/latency-segments-2-1536x1196.png" height="500" />
+<img src="https://websites.fraunhofer.de/video-dev/wp-content/uploads/2019/12/latency-segments-2-1536x1196.png" height="400" />
 
 So let’s assume we have 8 second segments and we are currently 3 seconds into segment number four. For classic media segments, this leaves us with two options:
 
@@ -49,7 +49,20 @@ dash.js supports CMAF low latency streaming since version 2.6.8. For that reason
 * [Example using the L2ALL ABR algorithm](http://reference.dashif.org/dash.js/nightly/samples/low-latency/l2all_index.html)
 * [Example using the LoL+ ABR algorithm](http://reference.dashif.org/dash.js/nightly/samples/low-latency/lolp_index.html)
 
-The following Sections will explain 
+### dash.js configuration
+
+The following Sections below will give a detailed explanation on L2ALL and LoL+. However, some parameters are valid for all low latency algorithms:
+
+Parameter | Description 
+--- | --- 
+lowLatencyEnabled | Enable low latency mode
+liveDelay | Lowering this value will lower latency but may decrease the player's ability to build a stable buffer. 
+minDrift | Minimum latency deviation allowed before activating catch-up mechanism. 
+maxDrift | Maximum latency deviation allowed before dash.js to do a seeking to live position
+playbackRate | Maximum catch-up rate, as a percentage, for low latency live streams.
+latencyThreshold | The maximum threshold for which live catch up is applied. For instance, if this value is set to 8 seconds, then live catchup is only applied if the current live latency is equal or below 8 seconds. The reason behind this parameter is to avoid an increase of the playback rate if the user seeks within the DVR window.
+
+### dash.js requirements
 
 # ABR for low latency
 
