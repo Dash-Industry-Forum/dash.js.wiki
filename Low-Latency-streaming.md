@@ -306,11 +306,15 @@ TDB
 ## Articles
 * [Daniel Silhavy - dash.js – Low Latency Streaming with CMAF](https://websites.fraunhofer.de/video-dev/dash-js-low-latency-streaming-with-cmaf/)
 * [Will Law - Using LL-HLS with byte-range addressing to achieve interoperability in low latency streaming](https://blogs.akamai.com/2020/11/using-ll-hls-with-byte-range-addressing-to-achieve-interoperability-in-low-latency-streaming.html)
+* [Theo Karagkioules,R. Mekuria,Dirk  Griffioen, Arjen  Wagenaar - Online learning for low-latency adaptive streaming](https://dl.acm.org/doi/pdf/10.1145/3339825.3397042)
+* [May Lim, Mehmet N Akcay, Abdelhak  Bentaleb, Ali C. Begen, R. Zimmermann - When they go high, we go low: low-latency live streaming in dash.js with LoL](https://dl.acm.org/doi/abs/10.1145/3339825.3397043)
+
 
 ## Videos
 * [Will Law - Chunky Monkey](https://www.youtube.com/watch?v=BYRjZNUgzFc&list=PLkyaYNWEKcOfARqEht42i1P4kBemzEV2V&index=11)
+* [Theo Karagkioules,R. Mekuria,Dirk  Griffioen, Arjen  Wagenaar - Online learning for low-latency adaptive streaming](https://www.youtube.com/watch?v=NV7a8k2AfYg)
+* [May Lim, Mehmet N Akcay, Abdelhak  Bentaleb, Ali C. Begen, R. Zimmermann - When they go high, we go low: low-latency live streaming in dash.js with LoL](https://www.youtube.com/watch?v=9xU582WomTg)
 
 # Bibliography
-* [1] [DASH-IF - Report on Low-Latency Live Service with DASH]
-(https://docs.google.com/document/d/1WW4b586znnn8gQ9wvd1uj_7iKzAW-Wf5QargrCtVGnQ)
-* [2] [Daniel Silhavy - dash.js – Low Latency Streaming with CMAF ] (https://websites.fraunhofer.de/video-dev/dash-js-low-latency-streaming-with-cmaf/)
+* [1] [DASH-IF - Report on Low-Latency Live Service with DASH](https://docs.google.com/document/d/1WW4b586znnn8gQ9wvd1uj_7iKzAW-Wf5QargrCtVGnQ)
+* [2] [Daniel Silhavy - dash.js – Low Latency Streaming with CMAF ](https://websites.fraunhofer.de/video-dev/dash-js-low-latency-streaming-with-cmaf/)
