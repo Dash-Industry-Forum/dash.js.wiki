@@ -173,7 +173,7 @@ For instance, the download time for a segment with six second duration will be a
 dash.js offers two different modes for low latency throughput estimation
 
 #### Default throughput estimation
-For every segment that is downloaded the default algorithm saves the timestamp and the length of bytes received throughout the download process. The data packets do not arrive at moof boundaries. For instance a single "data burst" might contain multiple moof/mdat pairs. For every "data burst" and entry in the corresponding array is created:
+For every segment that is downloaded the default algorithm saves the timestamp and the length of bytes received throughout the download process. The data packets do not arrive at moof boundaries. For instance a single "data burst" might contain multiple moof/mdat pairs. For every data point an entry in the corresponding array is created:
 
 ````
  downloadedData.push({
@@ -184,7 +184,60 @@ For every segment that is downloaded the default algorithm saves the timestamp a
 
 After the download of a segment is completed, the array above is cleared and the throughput is calculated in the following way:
 
+````
+    function _calculateDownloadedTimeByBytesReceived(downloadedData, bytesReceived) {
+            downloadedData = downloadedData.filter(data => data.bytes > ((bytesReceived / 4) / downloadedData.length));
+            if (downloadedData.length > 1) {
+                let time = 0;
+                const avgTimeDistance = (downloadedData[downloadedData.length - 1].ts - downloadedData[0].ts) / downloadedData.length;
+                downloadedData.forEach((data, index) => {
+                    // To be counted the data has to be over a threshold
+                    const next = downloadedData[index + 1];
+                    if (next) {
+                        const distance = next.ts - data.ts;
+                        time += distance < avgTimeDistance ? distance : 0;
+                    }
+                });
+                return time;
+            }
+    }
+```` 
+
+1. In the first step the downloadedData array is filtered and all entries that do not have a certain size are removed. 
+2. In the next step the average time distance between two consecutive data points is calculated
+3. If time distance between two consecutive data points is smaller than the average time distance the time distance is added to the total download time
+4. The total download time is used to calculate the throughput as described before. Using this approach the download time is no longer equal to the duration of the segment.
+
+
 #### Moof based throughput estimation
+
+In contrast to the default throughput algorithm, the moof based throughput estimation is based on saving the download time for each CMAF chunk. For that reason, the start and the endtime of each chunk, starting with a moof box and ending with an mdat box are saved:
+
+````
+// Store the start time of each chunk download                             
+const flag1 = boxParser.parsePayload(['moof'], remaining, offset);
+if (flag1.found) {
+   
+   // Store the beginning time of each chunk download 
+   startTimeData.push({
+       ts: performance.now(),
+       bytes: value.length
+   });
+}
+
+const boxesInfo = boxParser.findLastTopIsoBoxCompleted(['moov', 'mdat'], remaining, offset);
+      if (boxesInfo.found) {
+         const end = boxesInfo.lastCompletedOffset + boxesInfo.size;
+
+         // Store the end time of each chunk download 
+         endTimeData.push({
+             ts: performance.now(), 
+             bytes: remaining.length
+         });
+}
+````
+
+
 
 #### dash.js configuration
 
