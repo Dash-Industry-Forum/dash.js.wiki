@@ -185,22 +185,22 @@ For every segment that is downloaded the default algorithm saves the timestamp a
 After the download of a segment is completed, the array above is cleared and the throughput is calculated in the following way:
 
 ```javascript
-    function _calculateDownloadedTimeByBytesReceived(downloadedData, bytesReceived) {
-            downloadedData = downloadedData.filter(data => data.bytes > ((bytesReceived / 4) / downloadedData.length));
-            if (downloadedData.length > 1) {
-                let time = 0;
-                const avgTimeDistance = (downloadedData[downloadedData.length - 1].ts - downloadedData[0].ts) / downloadedData.length;
-                downloadedData.forEach((data, index) => {
-                    // To be counted the data has to be over a threshold
-                    const next = downloadedData[index + 1];
-                    if (next) {
-                        const distance = next.ts - data.ts;
-                        time += distance < avgTimeDistance ? distance : 0;
+function _calculateDownloadedTimeByBytesReceived(downloadedData, bytesReceived) {
+     downloadedData = downloadedData.filter(data => data.bytes > ((bytesReceived / 4) / downloadedData.length));
+     if (downloadedData.length > 1) {
+           let time = 0;
+           const avgTimeDistance = (downloadedData[downloadedData.length - 1].ts - downloadedData[0].ts) / downloadedData.length;
+           downloadedData.forEach((data, index) => {
+           // To be counted the data has to be over a threshold
+           const next = downloadedData[index + 1];
+              if (next) {
+                   const distance = next.ts - data.ts;
+                   time += distance < avgTimeDistance ? distance : 0;
                     }
                 });
-                return time;
-            }
+           return time;
     }
+}
 ```
 
 1. In the first step the downloadedData array is filtered and all entries that do not have a certain size are removed. 
@@ -239,17 +239,17 @@ const boxesInfo = boxParser.findLastTopIsoBoxCompleted(['moov', 'mdat'], remaini
 The download time of the segment is calculated the following way:
 
 ```javascript
-    function _calculateDownloadedTimeByMoofParsing(startTimeData, endTimeData) {
-            let datum, datumE;
-            // Filter the first and last chunks in a segment in both arrays [StartTimeData and EndTimeData]
-            datum = startTimeData.filter((data, i) => i > 0 && i < startTimeData.length - 1);
-            datumE = endTimeData.filter((dataE, i) => i > 0 && i < endTimeData.length - 1);
-            // Compute the download time of a segment based on the filtered data [last chunk end time - first chunk beginning time]
-            if (datum.length > 1) {
-                let segDownloadtime = datumE[datumE.length - 1].ts - datum[0].ts;
-                return segDownloadtime;
-            }
-    }
+function _calculateDownloadedTimeByMoofParsing(startTimeData, endTimeData) {
+      let datum, datumE;
+      // Filter the first and last chunks in a segment in both arrays [StartTimeData and EndTimeData]
+      datum = startTimeData.filter((data, i) => i > 0 && i < startTimeData.length - 1);
+      datumE = endTimeData.filter((dataE, i) => i > 0 && i < endTimeData.length - 1);
+      // Compute the download time of a segment based on the filtered data [last chunk end time - first chunk beginning time]
+      if (datum.length > 1) {
+         let segDownloadtime = datumE[datumE.length - 1].ts - datum[0].ts;
+         return segDownloadtime;
+     }
+}
 ```
 
 #### dash.js configuration
