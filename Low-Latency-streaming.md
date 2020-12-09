@@ -64,7 +64,7 @@ latencyThreshold | The maximum threshold for which live catch up is applied. For
 
 The corresponding API call looks the following:
 
-````
+```javascript
 player.updateSettings({
     streaming: {
          lowLatencyEnabled: true, 
@@ -77,7 +77,7 @@ player.updateSettings({
           }
     }
 });
-````
+```
 
 Please check the [API documentation](http://cdn.dashjs.org/latest/jsdoc/module-Settings.html) for additional information.
 
@@ -175,16 +175,16 @@ dash.js offers two different modes for low latency throughput estimation
 #### Default throughput estimation
 For every segment that is downloaded the default algorithm saves the timestamp and the length of bytes received throughout the download process. The data packets do not arrive at moof boundaries. For instance a single "data burst" might contain multiple moof/mdat pairs. For every data point an entry in the corresponding array is created:
 
-````
+```javascript
  downloadedData.push({
     ts: Date.now(), // timestamp when the data arrived
     bytes: value.length // length of the data
 });
-````
+```
 
 After the download of a segment is completed, the array above is cleared and the throughput is calculated in the following way:
 
-````
+```javascript
     function _calculateDownloadedTimeByBytesReceived(downloadedData, bytesReceived) {
             downloadedData = downloadedData.filter(data => data.bytes > ((bytesReceived / 4) / downloadedData.length));
             if (downloadedData.length > 1) {
@@ -201,7 +201,7 @@ After the download of a segment is completed, the array above is cleared and the
                 return time;
             }
     }
-```` 
+```
 
 1. In the first step the downloadedData array is filtered and all entries that do not have a certain size are removed. 
 2. In the next step the average time distance between two consecutive data points is calculated
@@ -213,7 +213,7 @@ After the download of a segment is completed, the array above is cleared and the
 
 In contrast to the default throughput algorithm, the moof based throughput estimation is based on saving the download time for each CMAF chunk. For that reason, the start and the endtime of each chunk, starting with a moof box and ending with an mdat box are saved:
 
-````
+```javascript
 // Store the start time of each chunk download                             
 const flag1 = boxParser.parsePayload(['moof'], remaining, offset);
 if (flag1.found) {
@@ -234,11 +234,11 @@ const boxesInfo = boxParser.findLastTopIsoBoxCompleted(['moov', 'mdat'], remaini
              bytes: remaining.length
          });
 }
-````
+```
 
 The download time of the segment is calculated the following way:
 
-````
+```javascript
     function _calculateDownloadedTimeByMoofParsing(startTimeData, endTimeData) {
             let datum, datumE;
             // Filter the first and last chunks in a segment in both arrays [StartTimeData and EndTimeData]
@@ -250,7 +250,7 @@ The download time of the segment is calculated the following way:
                 return segDownloadtime;
             }
     }
-````
+```
 
 #### dash.js configuration
 
@@ -261,7 +261,7 @@ The desired throughput calculation mode can be selected by changing the respecti
 ABR_FETCH_THROUGHPUT_CALCULATION_DOWNLOADED_DATA | Moof based throughput estimation
 ABR_FETCH_THROUGHPUT_CALCULATION_MOOF_PARSING | Default throughput estimation
 
-````
+```javascript
 player.updateSettings({
   streaming: {
      abr: {
@@ -269,7 +269,7 @@ player.updateSettings({
      }
   }
 })
-````
+```
 
 ## Challenge 2: Maintaining a consistent live edge
 
