@@ -85,8 +85,8 @@ Please check the [API documentation](http://cdn.dashjs.org/latest/jsdoc/module-S
 In order to use dash.js in low latency mode the following requirements have to be fullfilled:
 
 #### Client requirements
-* The [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) must be supported on the client browser.
-* The server must support [HTTP 1.1 Chunked transfer encoding](https://en.wikipedia.org/wiki/Chunked_transfer_encoding)
+> * The [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) must be supported on the client browser.
+> * The server must support [HTTP 1.1 Chunked transfer encoding](https://en.wikipedia.org/wiki/Chunked_transfer_encoding)
 
 #### Server and content requirements
 The content and the manifest must be conditioned to support CMAF low latency chunks
