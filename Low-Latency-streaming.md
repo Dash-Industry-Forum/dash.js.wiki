@@ -93,29 +93,110 @@ The content and the manifest must be conditioned to support CMAF low latency chu
 
 The manifest must contain two additional attributes
 * @availabilityTimeComplete: specifies if all segments of all associated representations are complete at the adjusted availability start time. If the value is set to false, then it may be inferred by the client that the segment is available at its announced location prior to completion.
-    * @availabilityTimeOffset (ATO): provides the time in how much earlier segments are available compared to their computed availability start time (AST).
+* @availabilityTimeOffset (ATO): provides the time in how much earlier segments are available compared to their computed availability start time (AST).
  
-The segments must contain multiple CMAF chunks. This will result in multiple "moof" and "mdat" boxes per segment. 
+The segments must contain multiple CMAF chunks. This will result in multiple "moof" and "mdat" boxes per segment. Example
 
-# ABR for low latency
+````
+[styp] size=8+16
+[prft] size=8+24
+[moof] size=8+96
+  [mfhd] size=12+4
+    sequence number = 827234
+  [traf] size=8+72
+    [tfhd] size=12+16, flags=20038
+      track ID = 1
+      default sample duration = 1001
+      default sample size = 15704
+      default sample flags = 1010000
+    [tfdt] size=12+8, version=1
+      base media decode time = 828060233
+    [trun] size=12+12, flags=5
+      sample count = 1
+      data offset = 112
+      first sample flags = 2000000
+[mdat] size=8+15704
+[prft] size=8+24
+[moof] size=8+92
+  [mfhd] size=12+4
+    sequence number = 827235
+  [traf] size=8+68
+    [tfhd] size=12+16, flags=20038
+      track ID = 1
+      default sample duration = 1001
+      default sample size = 897
+      default sample flags = 1010000
+    [tfdt] size=12+8, version=1
+      base media decode time = 828061234
+    [trun] size=12+8, flags=1
+      sample count = 1
+      data offset = 108
+[mdat] size=8+897
+[prft] size=8+24
+[moof] size=8+92
+  [mfhd] size=12+4
+    sequence number = 827236
+  [traf] size=8+68
+    [tfhd] size=12+16, flags=20038
+      track ID = 1
+      default sample duration = 1001
+      default sample size = 7426
+      default sample flags = 1010000
+    [tfdt] size=12+8, version=1
+      base media decode time = 828062235
+    [trun] size=12+8, flags=1
+      sample count = 1
+      data offset = 108
+[mdat] size=8+7426
+````
 
-## Problems
+# Challenges in low latency streaming
+Compared to ABR algorithms for "classic" live streaming an ABR algorithm for low latency streaming has to overcome additional challenges.
 
-## ABR algorithms
+## Challenge 1: Throughput estimation
+Common throughput based ABR algorithms calculate the available bandwidth on the client side using the download time for a segment:
 
-### LoL+
+````
+Calculated Throughput = (Segment@Bitrate*Segment@duration) / DownloadTime
+
+Example: 
+
+Calculated Throughput = (6Mbit/s * 6s) / 3s = 12 Mbit/s
+````
+
+The concept described above is a problem for clients operating in low latency mode. Since segments are transferred via HTTP 1.1 Chunked transfer encoding the download time a segment is similar to its duration. The download of a segment is started prior to its completion. Therefore, the data arrives in small chunks at the client side . For instance, the download time for a segment with six second duration will be approximately six seconds. There will be idle times in which no data is transferred from the server to the client. However, the connection remains open while the client waits for new data. The total download time includes these idle times. Consequently, the total download time is not a good indicator for the available bandwidth on the client side.
+
+### Low latency throughput estimation in dash.js
+
+#### Default throughput estimation
+
+#### Moof based throughput estimation
 
 #### dash.js configuration
 
-### L2A
+## Challenge 2: Maintaining a consistent live edge
 
-#### dash.js configuration
+When playing in low latency mode the client needs to maintain a consistent live edge allowing only small deviations compared to the target latency. 
 
-## Playback catchup
+### Maintaining a consistent live edge in dash.js
 
 ### dash.js configuration
 
-## Throughput estimation
+
+# Low latency ABR algorithms in dash.js
+
+## LoL+
+TBD
+
+### Tuning parameters
+TBD
+### dash.js configuration
+
+## L2A
+TBD
+
+### Tuning parameters
+TDB
 
 ### dash.js configuration
 
