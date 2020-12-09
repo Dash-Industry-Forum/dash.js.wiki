@@ -62,7 +62,40 @@ maxDrift | Maximum latency deviation allowed before dash.js to do a seeking to l
 playbackRate | Maximum catch-up rate, as a percentage, for low latency live streams.
 latencyThreshold | The maximum threshold for which live catch up is applied. For instance, if this value is set to 8 seconds, then live catchup is only applied if the current live latency is equal or below 8 seconds. The reason behind this parameter is to avoid an increase of the playback rate if the user seeks within the DVR window.
 
+The corresponding API call looks the following:
+
+````
+player.updateSettings({
+    streaming: {
+         lowLatencyEnabled: true, 
+         liveDelay: 4,
+         liveCatchup: {
+            minDrift: 0.02,
+            maxDrift: 0
+            playbackRate: 0.5,
+            latencyThreshold: 60    
+          }
+    }
+});
+````
+
+Please check the [API documentation](http://cdn.dashjs.org/latest/jsdoc/module-Settings.html) for additional information.
+
 ### dash.js requirements
+In order to use dash.js in low latency mode the following requirements have to be fullfilled:
+
+#### Client requirements
+* The [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) must be supported on the client browser.
+* The server must support [HTTP 1.1 Chunked transfer encoding](https://en.wikipedia.org/wiki/Chunked_transfer_encoding)
+
+#### Server requirements
+The content and the manifest must be conditioned to support CMAF low latency chunks
+
+The manifest must contain two additional attributes
+* @availabilityTimeComplete: specifies if all segments of all associated representations are complete at the adjusted availability start time. If the value is set to false, then it may be inferred by the client that the segment is available at its announced location prior to completion.
+    * @availabilityTimeOffset (ATO): provides the time in how much earlier segments are available compared to their computed availability start time (AST).
+ 
+The segments must contain multiple CMAF chunks. This will result in multiple "moof" and "mdat" boxes per segment. 
 
 # ABR for low latency
 
