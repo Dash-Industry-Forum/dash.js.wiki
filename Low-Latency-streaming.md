@@ -258,8 +258,8 @@ The desired throughput calculation mode can be selected by changing the respecti
 
  Value | Mode 
  --- | ---
-ABR_FETCH_THROUGHPUT_CALCULATION_DOWNLOADED_DATA | Moof based throughput estimation
-ABR_FETCH_THROUGHPUT_CALCULATION_MOOF_PARSING | Default throughput estimation
+ABR_FETCH_THROUGHPUT_CALCULATION_DOWNLOADED_DATA | Default throughput estimation
+ABR_FETCH_THROUGHPUT_CALCULATION_MOOF_PARSING | Moof based throughput estimation
 
 ```javascript
 player.updateSettings({
