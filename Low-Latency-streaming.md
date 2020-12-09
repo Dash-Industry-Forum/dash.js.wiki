@@ -164,7 +164,7 @@ Example:
 Calculated Throughput = (6Mbit/s * 6s) / 3s = 12 Mbit/s
 ````
 
-The concept described above is a problem for clients operating in low latency mode. Since segments are transferred via HTTP 1.1 Chunked transfer encoding the download time a segment is similar to its duration. The download of a segment is started prior to its completion. Therefore, the data arrives in small chunks at the client side . 
+The concept described above is a problem for clients operating in low latency mode. Since segments are transferred via HTTP 1.1 Chunked transfer encoding the download time of a segment is often times similar to its duration. The download of a segment is started prior to its completion. Therefore, the data is still generated on the server side and arrives in small chunks at the client side . 
 
 For instance, the download time for a segment with six second duration will be approximately six seconds. There will be idle times in which no data is transferred from the server to the client. However, the connection remains open while the client waits for new data. The total download time includes these idle times. Consequently, the total download time is not a good indicator for the available bandwidth on the client side.
 
