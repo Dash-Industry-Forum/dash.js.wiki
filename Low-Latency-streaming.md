@@ -88,7 +88,7 @@ In order to use dash.js in low latency mode the following requirements have to b
 * The [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) must be supported on the client browser.
 * The server must support [HTTP 1.1 Chunked transfer encoding](https://en.wikipedia.org/wiki/Chunked_transfer_encoding)
 
-#### Server requirements
+#### Server and content requirements
 The content and the manifest must be conditioned to support CMAF low latency chunks
 
 The manifest must contain two additional attributes
@@ -164,11 +164,25 @@ Example:
 Calculated Throughput = (6Mbit/s * 6s) / 3s = 12 Mbit/s
 ````
 
-The concept described above is a problem for clients operating in low latency mode. Since segments are transferred via HTTP 1.1 Chunked transfer encoding the download time a segment is similar to its duration. The download of a segment is started prior to its completion. Therefore, the data arrives in small chunks at the client side . For instance, the download time for a segment with six second duration will be approximately six seconds. There will be idle times in which no data is transferred from the server to the client. However, the connection remains open while the client waits for new data. The total download time includes these idle times. Consequently, the total download time is not a good indicator for the available bandwidth on the client side.
+The concept described above is a problem for clients operating in low latency mode. Since segments are transferred via HTTP 1.1 Chunked transfer encoding the download time a segment is similar to its duration. The download of a segment is started prior to its completion. Therefore, the data arrives in small chunks at the client side . 
+
+For instance, the download time for a segment with six second duration will be approximately six seconds. There will be idle times in which no data is transferred from the server to the client. However, the connection remains open while the client waits for new data. The total download time includes these idle times. Consequently, the total download time is not a good indicator for the available bandwidth on the client side.
 
 ### Low latency throughput estimation in dash.js
 
+dash.js offers two different modes for low latency throughput estimation
+
 #### Default throughput estimation
+For every segment that is downloaded the default algorithm saves the timestamp and the length of bytes received throughout the download process. The data packets do not arrive at moof boundaries. For instance a single "data burst" might contain multiple moof/mdat pairs. For every "data burst" and entry in the corresponding array is created:
+
+````
+ downloadedData.push({
+    ts: Date.now(), // timestamp when the data arrived
+    bytes: value.length // length of the data
+});
+````
+
+After the download of a segment is completed, the array above is cleared and the throughput is calculated in the following way:
 
 #### Moof based throughput estimation
 
