@@ -71,7 +71,7 @@ player.updateSettings({
          liveDelay: 4,
          liveCatchup: {
             minDrift: 0.02,
-            maxDrift: 0
+            maxDrift: 0,
             playbackRate: 0.5,
             latencyThreshold: 60    
           }
