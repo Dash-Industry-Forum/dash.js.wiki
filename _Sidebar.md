@@ -6,7 +6,7 @@
 * [FAQ](https://github.com/Dash-Industry-Forum/dash.js/wiki/FAQ)
 * [How to Release Dash.js](https://github.com/Dash-Industry-Forum/dash.js/wiki/release-procedure)
 * [Dash.js 3.0 Migration Doc](https://github.com/Dash-Industry-Forum/dash.js/wiki/Migration-3.0)
-* [Low Latency streaming] (https://github.com/Dash-Industry-Forum/dash.js/wiki/Low-Latency-streaming)
+* [Low Latency streaming](https://github.com/Dash-Industry-Forum/dash.js/wiki/Low-Latency-streaming)
 
 ### Samples
 View the latest [sample players and example implementations](http://reference.dashif.org/dash.js/latest/samples/index.html).
