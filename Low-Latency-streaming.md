@@ -217,7 +217,6 @@ In contrast to the default throughput algorithm, the moof based throughput estim
 // Store the start time of each chunk download                             
 const flag1 = boxParser.parsePayload(['moof'], remaining, offset);
 if (flag1.found) {
-   
    // Store the beginning time of each chunk download 
    startTimeData.push({
        ts: performance.now(),
@@ -236,8 +235,11 @@ const boxesInfo = boxParser.findLastTopIsoBoxCompleted(['moov', 'mdat'], remaini
          });
 }
 ````
+
+The download time of the segment is calculated the following way:
+
+````
     function _calculateDownloadedTimeByMoofParsing(startTimeData, endTimeData) {
-        try {
             let datum, datumE;
             // Filter the first and last chunks in a segment in both arrays [StartTimeData and EndTimeData]
             datum = startTimeData.filter((data, i) => i > 0 && i < startTimeData.length - 1);
@@ -245,18 +247,29 @@ const boxesInfo = boxParser.findLastTopIsoBoxCompleted(['moov', 'mdat'], remaini
             // Compute the download time of a segment based on the filtered data [last chunk end time - first chunk beginning time]
             if (datum.length > 1) {
                 let segDownloadtime = datumE[datumE.length - 1].ts - datum[0].ts;
-                // Send SegDownlaodtime to ThroughputHistory.js for SWMA based throughout measurements
                 return segDownloadtime;
             }
-            return null;
-        } catch (e) {
-            return null;
-        }
     }
 ````
 
-
 #### dash.js configuration
+
+The desired throughput calculation mode can be selected by changing the respective settings parameter:
+
+ Value | Mode 
+ --- | ---
+ABR_FETCH_THROUGHPUT_CALCULATION_DOWNLOADED_DATA | Moof based throughput estimation
+ABR_FETCH_THROUGHPUT_CALCULATION_MOOF_PARSING | Default throughput estimation
+
+````
+player.updateSettings({
+streaming: {
+   abr: {
+     fetchThroughputCalculationMode: Constants.ABR_FETCH_THROUGHPUT_CALCULATION_DOWNLOADED_DATA
+   }
+}
+})
+````
 
 ## Challenge 2: Maintaining a consistent live edge
 
