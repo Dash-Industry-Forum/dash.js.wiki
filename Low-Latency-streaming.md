@@ -263,11 +263,11 @@ ABR_FETCH_THROUGHPUT_CALCULATION_MOOF_PARSING | Default throughput estimation
 
 ````
 player.updateSettings({
-streaming: {
-   abr: {
+  streaming: {
+     abr: {
      fetchThroughputCalculationMode: Constants.ABR_FETCH_THROUGHPUT_CALCULATION_DOWNLOADED_DATA
-   }
-}
+     }
+  }
 })
 ````
 
