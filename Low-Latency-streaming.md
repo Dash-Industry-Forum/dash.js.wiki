@@ -236,7 +236,24 @@ const boxesInfo = boxParser.findLastTopIsoBoxCompleted(['moov', 'mdat'], remaini
          });
 }
 ````
-
+    function _calculateDownloadedTimeByMoofParsing(startTimeData, endTimeData) {
+        try {
+            let datum, datumE;
+            // Filter the first and last chunks in a segment in both arrays [StartTimeData and EndTimeData]
+            datum = startTimeData.filter((data, i) => i > 0 && i < startTimeData.length - 1);
+            datumE = endTimeData.filter((dataE, i) => i > 0 && i < endTimeData.length - 1);
+            // Compute the download time of a segment based on the filtered data [last chunk end time - first chunk beginning time]
+            if (datum.length > 1) {
+                let segDownloadtime = datumE[datumE.length - 1].ts - datum[0].ts;
+                // Send SegDownlaodtime to ThroughputHistory.js for SWMA based throughout measurements
+                return segDownloadtime;
+            }
+            return null;
+        } catch (e) {
+            return null;
+        }
+    }
+````
 
 
 #### dash.js configuration
