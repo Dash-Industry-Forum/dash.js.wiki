@@ -51,7 +51,7 @@ dash.js supports CMAF low latency streaming since version 2.6.8. For that reason
 
 ### dash.js configuration
 
-The following Sections below will give a detailed explanation on L2ALL and LoL+. However, some parameters are valid for all low latency algorithms:
+The following Sections below will give a detailed explanation on L2ALL and LoL+. Some parameters are valid for all low latency algorithms:
 
 Parameter | Description 
 --- | --- 
