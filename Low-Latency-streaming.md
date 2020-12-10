@@ -419,8 +419,33 @@ function _calculateNewPlaybackRateLolP(liveCatchUpPlaybackRate, currentLiveLaten
 
 If the buffer level is smaller than the buffer level defined in `playbackBufferMin` the playback rate is decreased. If the buffer is "safe", the playback rate is adjusted depending on the latency. 
 
+#### Calculating the new playback rate
+Both catchup mechanisms share a common method to determine the calculation of the new playback rate:
 
+```javascript
+const s = (cpr * 2) / (1 + Math.pow(Math.E, -d));
+newRate = (1 - cpr) + s;
+```
 
+* `cpr` is defined as the catchup `playbackRate`
+* `d` is defined as a multiple of the delta latency or the delta buffer
+* `Math.E` represents the base of natural logarithms, e, approximately 2.718.
+
+If the current live latency is greater larger than the target latency `d` is positive, otherwise `d` is negative. Consequently, if the playback rate needs to be incremented to reach the target latency the equation `Math.pow(Math.E, -d)` will result in values smaller than 1. For negative `d` values, situations in which the playback rate should be decreased, the equation `Math.pow(Math.E, -d)` will result in values greater than 1.
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Exp.svg/2880px-Exp.svg.png" height="400" />
+ 
+As an example consider a situation in which the target latency is set to 2 seconds and the current latency equals 5 seconds:
+
+```formula
+cpr = 0.5
+delta latency = current latency - target latency = 5 - 2 = 3
+d = delta latency * 5 = 3 * 5 = 15 
+s = (cpr * 2) / (1 + Math.pow(Math.E, -d)) = (0.5 * 2) / (1 + 3.0590232050182605e-7) = 0.999999694097773
+new rate = (1 - cpr) + s = (1 - 0.5) + 0.999999694097773 = 1.499999694097773
+```
+
+The new rate will always stay within the target boundaries `1 +/- 0.5`
 
 #### dash.js configuration
 
