@@ -21,7 +21,6 @@ Typical use cases include gamers, musicians and other performers where in some p
 
 
 ### Use case: Sports betting
-
 A provider wants to offer a live stream that will be used for wagering within an event. 
 The content must be delivered with low latency and more importantly within a well-defined sync across endpoints so customers trust the game is fair. There are in some cases legal considerations, for example the content cannot be shown if it is more than X seconds behind live.
 
@@ -29,7 +28,6 @@ Visual and aural quality are secondary in priority in these scenarios to sync an
 The lower the latency the more opportunities for “in play betting” within the game/event. This in turn increases revenue potential from a game/event [1].
 
 ## CMAF low latency streaming 
-
 The Common Media Application Format introduces the concept of "chunks". A CMAF chunk has multiple "moof" and "mdat" boxes, allowing the client to access the media data before the segment is completely finished. The benefits of the chunked mode become more obvious when looking at a concrete example:
 
 <img src="https://websites.fraunhofer.de/video-dev/wp-content/uploads/2019/12/latency-segments-2-1536x1196.png" height="400" />
@@ -42,7 +40,6 @@ So let’s assume we have 8 second segments and we are currently 3 seconds into 
 With CMAF chunks, on the other hand, we are able to play segment four before it is completely available. In the example above, we have CMAF chunks with a 1 second duration, which leads to eight chunks per segment. Let’s assume that only the first chunk contains an IDR frame and therefore we always need to start the playback from the beginning of a segment. Being three seconds into segment four leaves us with 3 seconds of latency. That’s much better than what we achieved with classic segments. We can also fast decode the first chunks and play even closer to the live edge [2].
 
 ## CMAF low latency streaming with dash.js
-
 dash.js supports CMAF low latency streaming since version 2.6.8. For that reason, multiple samples are available:
 
 * [Basic example using Throughput and BOLA based ABR](http://reference.dashif.org/dash.js/nightly/samples/low-latency/index.html)
@@ -50,7 +47,6 @@ dash.js supports CMAF low latency streaming since version 2.6.8. For that reason
 * [Example using the LoL+ ABR algorithm](http://reference.dashif.org/dash.js/nightly/samples/low-latency/lolp_index.html)
 
 ### dash.js configuration
-
 The following Sections below will give a detailed explanation on L2ALL and LoL+. Some parameters are valid for all low latency algorithms:
 
 Parameter | Description 
@@ -169,7 +165,6 @@ The concept described above is a problem for clients operating in low latency mo
 For instance, the download time for a segment with six second duration will be approximately six seconds. There will be idle times in which no data is transferred from the server to the client. However, the connection remains open while the client waits for new data. The total download time includes these idle times. Consequently, the total download time is not a good indicator for the available bandwidth on the client side.
 
 ### Low latency throughput estimation in dash.js
-
 dash.js offers two different modes for low latency throughput estimation
 
 #### Default throughput estimation
@@ -210,7 +205,6 @@ function _calculateDownloadedTimeByBytesReceived(downloadedData, bytesReceived) 
 
 
 #### Moof based throughput estimation
-
 In contrast to the default throughput algorithm, the moof based throughput estimation is based on saving the download time for each CMAF chunk. For that reason, the start and the endtime of each chunk, starting with a moof box and ending with an mdat box are saved:
 
 ```javascript
@@ -272,12 +266,84 @@ player.updateSettings({
 ```
 
 ## Challenge 2: Maintaining a consistent live edge
-
 When playing in low latency mode the client needs to maintain a consistent live edge allowing only small deviations compared to the target latency. 
 
 ### Maintaining a consistent live edge in dash.js
+In order to maintain a consistent live edge dash.js either adjusts the playback rate of the video (catchup mechanism), or performs a seek back to the live edge.
 
-### dash.js configuration
+#### Default catchup mechanism
+In order to determine whether the catchup mechanism should be enabled the following logic is applied:
+
+```javascript
+function _defaultNeedToCatchUp(currentLiveLatency, liveDelay, liveCatchupLatencyThreshold, minDrift) {
+    try {
+        const latencyDrift = Math.abs(currentLiveLatency - liveDelay);
+
+        return latencyDrift > minDrift && (isNaN(liveCatchupLatencyThreshold) || currentLiveLatency <= liveCatchupLatencyThreshold);
+    } catch (e) {
+        return false;
+    }
+}
+```
+
+The latency drift is compared against the minimum allowed drift `minDrift`. In addition, the catchup mechanism is only applied if the current live latency is smaller than the defined threshold in `latencyThreshold` (see dash.js configuration above). 
+
+In case the catchup mechanism is applied the new playback rate is calculated the following way:
+
+```javascript
+function _calculateNewPlaybackRateDefault(liveCatchUpPlaybackRate, currentLiveLatency, liveDelay, bufferLevel, currentPlaybackRate) {
+    const cpr = liveCatchUpPlaybackRate;
+    const deltaLatency = currentLiveLatency - liveDelay;
+    const d = deltaLatency * 5;
+
+    // Playback rate must be between (1 - cpr) - (1 + cpr)
+    // ex: if cpr is 0.5, it can have values between 0.5 - 1.5
+    const s = (cpr * 2) / (1 + Math.pow(Math.E, -d));
+    let newRate = (1 - cpr) + s;
+    // take into account situations in which there are buffer stalls,
+    // in which increasing playbackRate to reach target latency will
+    // just cause more and more stall situations
+    if (playbackStalled) {
+        // const bufferLevel = getBufferLevel();
+        if (bufferLevel > liveDelay / 2) {
+            // playbackStalled = false;
+            playbackStalled = false;
+        } else if (deltaLatency > 0) {
+            newRate = 1.0;
+        }
+    }
+
+    // don't change playbackrate for small variations (don't overload element with playbackrate changes)
+    if (Math.abs(currentPlaybackRate - newRate) <= minPlaybackRateChange) {
+        newRate = null;
+    }
+
+    return {
+        newRate: newRate
+    };
+}
+```
+
+Note that the new playback rate must differ from the current playback rate by a hardcoded threshold:
+
+```
+minPlaybackRateChange = isSafari ? 0.25 : 0.02;
+```
+
+In addition, if the latency delta exceeds the threshold defined in `maxDrift` a seek is performed:
+
+```javascript
+if (settings.get().streaming.liveCatchup.maxDrift > 0 && !isLowLatencySeekingInProgress &&
+    deltaLatency > settings.get().streaming.liveCatchup.maxDrift) {
+    logger.info('Low Latency catchup mechanism. Latency too high, doing a seek to live point');
+    isLowLatencySeekingInProgress = true;
+    seekToLive();
+}
+```
+
+#### LoL+ based catchup mechanism
+
+#### dash.js configuration
 
 
 # Low latency ABR algorithms in dash.js
