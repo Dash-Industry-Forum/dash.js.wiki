@@ -342,6 +342,85 @@ if (settings.get().streaming.liveCatchup.maxDrift > 0 && !isLowLatencySeekingInP
 ```
 
 #### LoL+ based catchup mechanism
+The LoL+ based catchup mechanism follows the same principles as the default catchup mechanism. In the first step dash.js checks if the catchup mechanism should be applied:
+
+```javascript
+function _lolpNeedToCatchUpCustom(currentLiveLatency, liveDelay, minDrift, currentBuffer, playbackBufferMin, liveCatchupLatencyThreshold) {
+    try {
+        const latencyDrift = Math.abs(currentLiveLatency - liveDelay);
+
+        return (isNaN(liveCatchupLatencyThreshold) || currentLiveLatency <= liveCatchupLatencyThreshold) && (latencyDrift > minDrift || currentBuffer < playbackBufferMin);
+    } catch (e) {
+        return false;
+    }
+}
+```
+Compared to the default catchup mechanism, the LoL+ based catchup check uses `playbackBufferMin`. If either the latency drift is larger then the minimum allowed drift `minDrift` or the current buffer length is smaller than the minimum buffer `playbackBufferMin` the catchup mode is activated. 
+
+> Note that a change of playback rate can also mean that the playback rate is **decreased**. This can be useful to avoid buffer underruns.
+
+The new playback rate is calculated in the following way:
+
+```javascript
+function _calculateNewPlaybackRateLolP(liveCatchUpPlaybackRate, currentLiveLatency, liveDelay, minDrift, playbackBufferMin, bufferLevel, currentPlaybackRate) {
+    const cpr = liveCatchUpPlaybackRate;
+    let newRate;
+
+    // Hybrid: Buffer-based
+    if (bufferLevel < playbackBufferMin) {
+        // Buffer in danger, slow down
+        const deltaBuffer = bufferLevel - playbackBufferMin;  // -ve value
+        const d = deltaBuffer * 5;
+
+        // Playback rate must be between (1 - cpr) - (1 + cpr)
+        // ex: if cpr is 0.5, it can have values between 0.5 - 1.5
+        const s = (cpr * 2) / (1 + Math.pow(Math.E, -d));
+        newRate = (1 - cpr) + s;
+
+        logger.debug('[LoL+ playback control_buffer-based] bufferLevel: ' + bufferLevel + ', newRate: ' + newRate);
+    } else {
+        // Hybrid: Latency-based
+        // Buffer is safe, vary playback rate based on latency
+
+        // Check if latency is within range of target latency
+        const minDifference = 0.02;
+        if (Math.abs(currentLiveLatency - liveDelay) <= (minDifference * liveDelay)) {
+            newRate = 1;
+        } else {
+            const deltaLatency = currentLiveLatency - liveDelay;
+            const d = deltaLatency * 5;
+
+            // Playback rate must be between (1 - cpr) - (1 + cpr)
+            // ex: if cpr is 0.5, it can have values between 0.5 - 1.5
+            const s = (cpr * 2) / (1 + Math.pow(Math.E, -d));
+            newRate = (1 - cpr) + s;
+        }
+
+        logger.debug('[LoL+ playback control_latency-based] latency: ' + currentLiveLatency + ', newRate: ' + newRate);
+    }
+
+    if (playbackStalled) {
+        if (bufferLevel > liveDelay / 2) {
+            playbackStalled = false;
+        }
+    }
+
+    // don't change playbackrate for small variations (don't overload element with playbackrate changes)
+    if (Math.abs(currentPlaybackRate - newRate) <= minPlaybackRateChange) {
+        newRate = null;
+    }
+
+    return {
+        newRate: newRate
+    };
+}
+
+``` 
+
+If the buffer level is smaller than the buffer level defined in `playbackBufferMin` the playback rate is decreased. If the buffer is "safe", the playback rate is adjusted depending on the latency. 
+
+
+
 
 #### dash.js configuration
 
