@@ -259,7 +259,7 @@ ABR_FETCH_THROUGHPUT_CALCULATION_MOOF_PARSING | Moof based throughput estimation
 player.updateSettings({
   streaming: {
      abr: {
-     fetchThroughputCalculationMode: Constants.ABR_FETCH_THROUGHPUT_CALCULATION_DOWNLOADED_DATA
+       fetchThroughputCalculationMode: Constants.ABR_FETCH_THROUGHPUT_CALCULATION_DOWNLOADED_DATA
      }
   }
 })
@@ -449,6 +449,22 @@ The new rate will always stay within the target boundaries `1 +/- 0.5`
 
 #### dash.js configuration
 
+The desired catchup mechanism can be selected by changing the respective settings parameter:
+
+ Value | Mode 
+ --- | ---
+LIVE_CATCHUP_MODE_DEFAULT | Default catchup mechanism
+LIVE_CATCHUP_MODE_LOLP | LoL+ based catchup mechanism
+
+```javascript
+player.updateSettings({
+  streaming: {
+     liveCatchup: {
+       mode: Constants.LIVE_CATCHUP_MODE_DEFAULT
+     }
+  }
+})
+```
 
 # Low latency ABR algorithms in dash.js
 
