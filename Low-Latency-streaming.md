@@ -344,7 +344,7 @@ function _lolpNeedToCatchUpCustom(currentLiveLatency, liveDelay, minDrift, curre
     }
 }
 ```
-Compared to the default catchup mechanism, the LoL+ based catchup check uses `playbackBufferMin`. If either the latency drift is larger then the minimum allowed drift `minDrift` or the current buffer length is smaller than the minimum buffer `playbackBufferMin` the catchup mode is activated. 
+Compared to the default catchup mechanism, the LoL+ based catchup check uses `playbackBufferMin`. If either the latency drift is larger than the minimum allowed drift `minDrift` or the current buffer length is smaller than the minimum buffer `playbackBufferMin` the catchup mode is activated. 
 
 > Note that a change of playback rate can also mean that the playback rate is **decreased**. This can be useful to avoid buffer underruns.
 
