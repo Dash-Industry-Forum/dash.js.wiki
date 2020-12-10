@@ -330,17 +330,6 @@ Note that the new playback rate must differ from the current playback rate by a 
 minPlaybackRateChange = isSafari ? 0.25 : 0.02;
 ```
 
-In addition, if the latency delta exceeds the threshold defined in `maxDrift` a seek is performed:
-
-```javascript
-if (settings.get().streaming.liveCatchup.maxDrift > 0 && !isLowLatencySeekingInProgress &&
-    deltaLatency > settings.get().streaming.liveCatchup.maxDrift) {
-    logger.info('Low Latency catchup mechanism. Latency too high, doing a seek to live point');
-    isLowLatencySeekingInProgress = true;
-    seekToLive();
-}
-```
-
 #### LoL+ based catchup mechanism
 The LoL+ based catchup mechanism follows the same principles as the default catchup mechanism. In the first step dash.js checks if the catchup mechanism should be applied:
 
@@ -464,6 +453,19 @@ player.updateSettings({
      }
   }
 })
+```
+
+#### Seeking to the live edge 
+
+In addition, both catchup algorithms share a common logic to seek back to the live edge. If the latency delta exceeds the threshold defined in `maxDrift` the seek is performed:
+
+```javascript
+if (settings.get().streaming.liveCatchup.maxDrift > 0 && !isLowLatencySeekingInProgress &&
+    deltaLatency > settings.get().streaming.liveCatchup.maxDrift) {
+    logger.info('Low Latency catchup mechanism. Latency too high, doing a seek to live point');
+    isLowLatencySeekingInProgress = true;
+    seekToLive();
+}
 ```
 
 # Low latency ABR algorithms in dash.js
