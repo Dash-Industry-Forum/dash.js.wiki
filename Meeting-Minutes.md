@@ -10,11 +10,112 @@ Hosted by DASH-IF Administration
 * [https://dashif.my.webex.com/dashif.my/j.php?MTID=m248a205a3e55f1ecc0d8fc102fbdd873](https://dashif.my.webex.com/dashif.my/j.php?MTID=m248a205a3e55f1ecc0d8fc102fbdd873)
 * Occurs the second Thursday of every month effective Thursday, February 13, 2020 from 5:00 PM to 6:00 PM, Berlin (Germany) timezone. 
 
-* Next call: Thursday, December 10th 04:00pm - 05:00pm CET
+* Next call: Thursday, January 14th 05:00pm - 06:00pm CET
 
 ### Slack
 In addition, most of communication is done through Slack in a more dynamic and agile way.
 So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsites.net/). Community behind dash.js will be happy to attend any of your questions/concerns. 
+
+## Minutes 11th December 2020
+
+Participants:  Will Law, Daniel Silhavy
+
+### dash.js 3.2.0
+#### Release planning 
+* Code freeze on 4th December
+* Release on 11th December
+* Detailed release notes: https://groups.google.com/g/dashjs/c/1vCw7agxAao
+* Release testing
+  * CircleCI: https://app.circleci.com/pipelines/github/Dash-Industry-Forum/dash.js
+  * Manual testing: https://docs.google.com/spreadsheets/d/1dRt2hhX0RjSDlW2X2hRb9YEnR_PU_08sV-ESF-YSMbo/edit#gid=1990767387
+
+#### Low latency algorithms
+* L2A-LL Unified Streaming / Theo :
+  * Paper: https://dl.acm.org/doi/pdf/10.1145/3339825.3397042
+  * Presentation: https://www.youtube.com/watch?v=NV7a8k2AfYg
+* LoL Algorithm by Ali, Roger and their students
+  * Paper: https://dl.acm.org/doi/abs/10.1145/3339825.3397043
+  * Presentation: https://www.youtube.com/watch?v=9xU582WomTg
+* Sample sites 
+  * http://reference.dashif.org/dash.js/nightly/samples/low-latency/l2all_index.html
+  * http://reference.dashif.org/dash.js/nightly/samples/low-latency/lolp_index.html
+  * Also available in the reference UI
+* Started a documentation on low latency streaming and the new algorithms
+  * https://github.com/Dash-Industry-Forum/dash.js/wiki/Low-Latency-streaming
+  * Please also collect any test results you have: https://docs.google.com/spreadsheets/d/1dRt2hhX0RjSDlW2X2hRb9YEnR_PU_08sV-ESF-YSMbo/edit#gid=220322418
+* Daniel: Reach out to Torbjörn if smaller segment duration is possible on the Livesim stream
+* Will: To check segment duration of single bitrate stream with Peter
+* Daniel, all: Check performance with different network conditions
+* Daniel: Increase factor for catchup threshold
+
+#### CMCD updates
+* Implemented latest changes of the spec: https://github.com/Dash-Industry-Forum/dash.js/pull/3420
+* Missing values
+  * Next request object - nor -> WiP
+  * Next range request - nnr -> WiP
+* PR: https://github.com/fraunhoferfokus/dash.js/tree/feature-cmcd-spec-update
+
+#### Refactoring of the Event Bus
+* Merged
+* PR by Orange/Bertrand: https://github.com/Dash-Industry-Forum/dash.js/pull/3372
+* Add the ability to listen for a specific streamId and/or specific media type
+* Avoids unnecessary checks in the event handlers
+* Identified small regression: Fixed here: https://github.com/Dash-Industry-Forum/dash.js/pull/3454 
+
+#### Various other features / improvements
+* Migration to Intern v4: https://github.com/Dash-Industry-Forum/dash.js/pull/3428 
+* Add support for Dash events with dispatch type "onRequest": https://github.com/Dash-Industry-Forum/dash.js/pull/3411
+* Chromecast sender/receiver sample: https://github.com/Dash-Industry-Forum/dash.js/pull/3264
+* Live catchup for non low-latency streams
+
+### dash.js 3.2.1
+
+#### Release planing
+* Code freeze on 6th February
+* Milestone: https://github.com/Dash-Industry-Forum/dash.js/milestone/40 
+
+#### Rewriting of the timing model / Multiperiod related work
+* Ongoing pull request: https://github.com/Dash-Industry-Forum/dash.js/pull/3413 
+* Timing changes
+  * The DVR window is no longer bound to period boundaries. This enables seeking in between the periods for live multiperiod streams and avoids incorrect seeks when the player checks if the playtime is in the DVR window. The latter happened quite a lot for very short periods.
+  * The availabilityTimeOffset is now used correctly. We can prebuffer content according to the availabilityTimeOffset.
+  * Reworked availability time calculation. We are not managing an availability window anymore but instead use UTC times to calculate the AST and AET according to IOP and MPEG specs. 
+  * Fixed an issue with the gap handling in dynamic content: Do not jump the gap instantly, but wait for the duration of the gap before seeking. Otherwise we do not maintain a consistent live edge.
+  * Buffering/Stream switch logic
+  * The current logic to determine whether an AdaptationSet has finished buffering introduces artificial gaps
+    * Started to rework this logic, see slides for detailed explanation
+  * Seeking logic
+  * Prebuffering multiple periods and enabling seek between multiple periods within the DVR window leads to problems with the current seeking and buffer pruning logic. In the worst case playback stalls
+    * Started to rework this logic and move the coordination to the StreamController as the managing entity
+    * Still work in progress
+* Multiperiod with multiple audio tracks
+  * Fixed audio track switch for multiperiod content with multiple audio languages
+  * Main issue was caused by prebuffering multiple periods in advance. If a audio track switch is performed, the prebuffered language in the upcoming periods needs to be discarded.
+  * Also fixed an issue when changing the language and seeking between periods
+* Multiperiod with different subtitles
+  * We use a virtual sourcebuffer for STPP and WVTT. How can we reuse these?
+  * Testcontent provided by Unified Streaming
+* Problems
+  * Large changes in s single PR caused by the dependency between the changes 
+  * Example: Reworking of the timing model -> Ability to seek between periods in the DVR window -> Seeking problems
+
+#### MPD Patching
+* Zack from Hulu has been working on MPD patching and is about to open a PR
+https://github.com/technogeek00/dash.js/tree/v3-mpd-patch-updates 
+
+#### Other features
+* Test low latency algorithms with different network conditions
+* Included in one of the upcoming releases
+  * Improve XML parsing: https://github.com/Dash-Industry-Forum/dash.js/pull/3412
+  * Merge/Check updated node modules: https://github.com/Dash-Industry-Forum/dash.js/pull/3253
+  * Enhance functional tests with audio switch, subtitle switch
+  * PSSH naming in MPEG DASH version 5
+
+#### Discussion items
+* Usage of MSE in webworkers: https://wolenetz.github.io/mse-in-workers-demo/mse-in-workers-demo.html
+* New W3C APIs: https://mile-high.video/files/mhv2020/session-7/Session-7-8_Wolenetz.pdf
+* Good talk on MPD optimizations by Alex Giladi: https://mile-high.video/files/mhv2020/session-4/Session-4-5_Giladi.pdf
+* Cool Demuxed talk on web components in players (also discussing dash.js): Steve Heffernan : It's time to rebuild your player with web components -> Add to sample Section 
 
 ## Minutes 12th November 2020
 
