@@ -239,10 +239,18 @@ function _calculateDownloadedTimeByMoofParsing(startTimeData, endTimeData) {
     datum = startTimeData.filter((data, i) => i > 0 && i < startTimeData.length - 1);
     datumE = endTimeData.filter((dataE, i) => i > 0 && i < endTimeData.length - 1);
     // Compute the download time of a segment based on the filtered data [last chunk end time - first chunk beginning time]
+    let segDownloadTime = 0;
     if (datum.length > 1) {
-        let segDownloadtime = datumE[datumE.length - 1].ts - datum[0].ts;
-        return segDownloadtime;
+        for (let i = 0; i < datum.length; i++) {
+            if (datum[i] && datumE[i]) {
+                let chunkDownladTime = datumE[i].ts - datum[i].ts;
+                segDownloadTime += chunkDownladTime;
+            }
+        }
+
+        return segDownloadTime;
     }
+    return null;
 }
 ```
 
