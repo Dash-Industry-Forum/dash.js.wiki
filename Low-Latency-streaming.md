@@ -479,12 +479,74 @@ if (settings.get().streaming.liveCatchup.maxDrift > 0 && !isLowLatencySeekingInP
 # Low latency ABR algorithms in dash.js
 
 ## LoL+
-TBD
+LoL+ is designed as a series of sophisticated yet robust player improvements for low latency live (LLL) streaming. LoL+ consists of five essential modules: 
+1) The bitrate selection module implements a learning-based ABR algorithm to choose a suitable bitrate at each segment download. The ABR algorithm is based on an SOM model that considers multiple QoE metrics as well as bandwidth variability. 
+2) The playback speed control module implements a hybrid algorithm that considers both the current latency and buffer level to control the playback speed. 
+3) The throughput measurement module accurately calculates the throughout by removing the idle times between the chunks of a segment through a three-step algorithm. 
+4) The QoE evaluation module computes the QoE considering five key metrics: selected bitrate, number of bitrate switches, rebuffering duration, latency and playback speed.   
+5) Lastly, the weight selection module implements a two-step dynamic weight assignment for the SOM model features. We also added manual (equal value of 0.4 each) and random (based on Xavier formula) weight assignment for the SOM model features for comparison. 
+
+The modules can be found in the following files (as of dash.js v3.2):
+1.	Bitrate selection module (i.e., ABR algorithm):
+	`dash.js/src/streaming/rules/abr/lolp/LoLpRule.js` and
+	`LearningAbrController.js`
+2.	Playback speed control module:
+	`dash.js/src/streaming/controllers/PlaybackController.js`
+3.	Throughput measurement module: 
+	`dash.js/src/streaming/net/FetchLoader.js`
+4.	QoE evaluation module:
+	`dash.js/src/streaming/rules/abr/lolp/LoLpQoeInfo.js` and `dash.js/src/streaming/rules/abr/lolp/LoLpQoEEvaluator.js` 
+5.	Weight selection module:
+	`dash.js/src/streaming/rules/abr/lolp/LoLpWeightSelector.js`
+
+### dash.js configuration
+How to enable each of the LoL+ modules:
+
+```javascript
+// Code snippet from the samples Section `lolp_index.html`
+player.updateSettings({
+    streaming: {
+        stallThreshold: 0.05,    // used in BufferController for more accurate stall tracking in low-latency live streaming
+        lowLatencyEnabled: true,
+        abr: {
+            useDefaultABRRules: true,
+            ABRStrategy: 'abrLoLP',    // to enable LoLp bitrate selection module
+            fetchThroughputCalculationMode: 'abrFetchThroughputCalculationMoofParsing'    // to enable LoLp throughput measurement module
+        },
+        liveCatchup: {    // to enable LoLp playback speed control module
+            playbackBufferMin: playbackBufferMin,
+            mode: 'liveCatchupModeLoLP'
+        }
+    }
+});
+```
+Note: The weight selection module is used in the bitrate selection module and does not need to be enabled separately.
 
 ### Tuning parameters
-TBD
-### dash.js configuration
+Parameter | Description | Recommended value
+--- | --- | ---
+liveDelay | Lowering this value will lower latency but may decrease the player's ability to build a stable buffer. Note that this value affects several dash.js components (in addition to the calculation of playback rate), such as deriving which segment to request based on deviation from the live edge. | 1.5s-2s
+minDrift | Minimum latency deviation allowed before activating catch-up mechanism. | 0.05s
+playbackRate | Maximum catch-up rate, as a percentage, for low latency live streams. | 0.3 (i.e., 0.7x-1.3x). 
+playbackBufferMin | Minimum buffer allowed before activating buffer-based playback speed control (in place of latency-based). | 0.5s
 
+The corresponding API call looks the following:
+
+```javascript
+player.updateSettings({
+    streaming: {
+         liveDelay: 2,
+         liveCatchup: {
+            minDrift: 0.05,
+            playbackRate: 0.3,
+            playbackBufferMin: 0.5    
+          }
+    }
+});
+```
+
+### Advanced tuning parameters
+The parameters below are available but not advised to be changed. For advanced users, please refer to the paper [3] for further details on these parameters. The following parameters are not exposed in the Settings object and have to be changed in the respective classes.
 ## L2A
 TBD
 
@@ -523,3 +585,4 @@ Low Latency (Multi-Rate) (livesim-chunked) | 8s | 1s | https://livesim.dashif.or
 # Bibliography
 * [1] [DASH-IF - Report on Low-Latency Live Service with DASH](https://docs.google.com/document/d/1WW4b586znnn8gQ9wvd1uj_7iKzAW-Wf5QargrCtVGnQ)
 * [2] [Daniel Silhavy - dash.js – Low Latency Streaming with CMAF ](https://websites.fraunhofer.de/video-dev/dash-js-low-latency-streaming-with-cmaf/)
+* [3] Abdelhak Bentaleb, Mehmet N. Akcay, May Lim, Ali C. Begen, R. Zimmermann - Catching the Moment with LoL + in Twitch-Like Low-Latency Live Streaming Platforms (currently under review, email <bentaleb@comp.nus.edu.sg> for an advance copy)
