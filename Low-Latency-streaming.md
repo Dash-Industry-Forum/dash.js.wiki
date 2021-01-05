@@ -77,6 +77,18 @@ player.updateSettings({
 
 Please check the [API documentation](http://cdn.dashjs.org/latest/jsdoc/module-Settings.html) for additional information.
 
+### MPD specific low latency parameters
+It is also possible to configure specific low latency settings via MPD. The required information is encapsulated in a `<ServiceDescription>` element:
+
+```xml
+<ServiceDescription id="0">
+  <Latency max="6000" min="2000" referenceId="0" target="4000" />
+  <PlaybackRate max="1.04" min="0.96" />
+</ServiceDescription>
+```
+
+For more details please refer to the DASH-IF IOP guidelines [4].
+
 ### dash.js requirements
 In order to use dash.js in low latency mode the following requirements have to be fullfilled:
 
@@ -477,6 +489,7 @@ if (settings.get().streaming.liveCatchup.maxDrift > 0 && !isLowLatencySeekingInP
 ```
 
 # Low latency ABR algorithms in dash.js
+With dash.js version 3.2.0 two low latency specific algorithms were implemented. A description of both algorithms LoL+ and L2A can found in the following.
 
 ## LoL+
 LoL+ is designed as a series of sophisticated yet robust player improvements for low latency live (LLL) streaming. LoL+ consists of five essential modules: 
@@ -648,3 +661,4 @@ Low Latency (Multi-Rate) (livesim-chunked) | 8s | 1s | https://livesim.dashif.or
 * [1] [DASH-IF - Report on Low-Latency Live Service with DASH](https://docs.google.com/document/d/1WW4b586znnn8gQ9wvd1uj_7iKzAW-Wf5QargrCtVGnQ)
 * [2] [Daniel Silhavy - dash.js – Low Latency Streaming with CMAF ](https://websites.fraunhofer.de/video-dev/dash-js-low-latency-streaming-with-cmaf/)
 * [3] Abdelhak Bentaleb, Mehmet N. Akcay, May Lim, Ali C. Begen, R. Zimmermann - Catching the Moment with LoL + in Twitch-Like Low-Latency Live Streaming Platforms (currently under review, email <bentaleb@comp.nus.edu.sg> for an advance copy)
+* [4] [DASH-IF DASH Live Services](https://dashif.org/docs/CR-Low-Latency-Live-r8.pdf)
