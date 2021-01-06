@@ -535,6 +535,9 @@ player.updateSettings({
 ```
 Note: The weight selection module is used in the bitrate selection module and does not need to be enabled separately.
 
+### LoL+ example
+An example for low latency streaming with LoL+ can be found [here](http://reference.dashif.org/dash.js/nightly/samples/low-latency/lolp_index.html)
+
 ### Tuning parameters
 Parameter | Description | Recommended value
 --- | --- | ---
@@ -623,12 +626,34 @@ Note: The QoE evaluation module is provided but QoE score is not used as a SOM f
 
 
 ## L2A
-TBD
+In the context of adaptive streaming, an ABR algorithm aims at seamlessly adjusting (or adapting) the rate of the media stream, to compensate for changing network conditions. Additionally, a buffer is typically deployed to protect the client from abrupt changes in the communication channel (throughput, jitter etc.), or temporal misestimations of the ABR algorithm. Since long buffer queues compound delay of the media rendering process, low-latency streaming requires very short buffers, that in turn offer less protection against channel state estimation errors. Such errors are propagated to the ABR decisions, that in turn can have a detrimental effect on streaming experience.
+
+Therefore the goal of  Learn2Adapt-LowLatency (L2A-LL), a low-latency ABR, is to strike a favorable balance between keeping the buffer as short as possible, while provisioning against its complete depletion. This is achieved by selecting the highest sustainable bitrate for each video fragment, that does not completely consume the buffer budget available at the time of request. L2A-LL is, in essence, an optimization solution with the objective of minimizing latency, while at the same time maximizing achievable video bitrate and ensuring uninterrupted and stable streaming. 
+
+L2A-LL formulates the ABR optimization problem under an online (machine) learning framework, based on convex optimization. First, the streaming client is modelled by a learning agent, whose objective is to minimize the average buffer displacement of a streaming session. Second, certain requirements regarding the decision set (available bitrates) and constraint functions are fulfilled by a) allowing the learning agent to make decisions on the video bitrate of each fragment, according to a probability distribution and by b) deriving an appropriate constraint function associated with the upper bound of the buffer queue, that adheres to time averaging constraints.
+
+### Basic dash.js configuration
+How to enable L2A:
+
+```javascript
+player.updateSettings({
+    streaming: {
+        lowLatencyEnabled: true,
+        abr: {
+            useDefaultABRRules: true,
+            ABRStrategy: 'abrL2A',    // to enable LoLp bitrate selection module
+            fetchThroughputCalculationMode: 'abrFetchThroughputCalculationMoofParsing'    // to enable LoLp throughput measurement module
+        }
+    }
+});
+
+```
 
 ### Tuning parameters
 TDB
 
-### dash.js configuration
+### L2A example
+An example for low latency streaming with L2A can be found [here](http://reference.dashif.org/dash.js/nightly/samples/low-latency/l2all_index.html) 
 
 # Test streams
 
