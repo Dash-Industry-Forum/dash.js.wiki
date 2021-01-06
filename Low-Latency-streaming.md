@@ -649,8 +649,14 @@ player.updateSettings({
 
 ```
 
-### Tuning parameters
-TDB
+### Advanced Tuning parameters
+The following changes are for experienced users and need to be made in `streaming/rules/abr/L2ARule.js`. Please check the paper[5] for further details.
+
+Line | Parameter | Description | Conclusion
+--- | --- | --- | ---
+306 | const horizon=4 | **Optimization horizon**: This parameter is used to specify the amount of steps required to achieve convergence. In live streaming settings this parameter must be kept low for stable performance. The selected value has been verified experimentally and alteration is not suggested. This parameter is used in lines 307 and 308, at the calculation of the 'vl' and 'alpha' parameters respectively. The calculation of 'vl' and 'alpha' are according to the theoretical performance guarantees as specified in the MMSys Publication[5]. Higher 'vl' values make the algorithm more aggressive in the bitrate selection and 'alpha' is the step size of the gradient descent approach of the learning process. | higher 'horizon' leads to more aggressive bitrate selection (higher 'vl') and less exploration (large 'alpha'). Not advisable for live streaming scenarios with short buffers.
+322 | const react = 2 | **Reactiveness to volatility** (abrupt throughput drops). This parameter is used to recalibrate the 'l2AParameter.Q'. Higher values make the algorithm more conservative. The chosen value has been experimentally selected and alteration is not suggested. |  Higher 'react' results in a more conservative algorithm (higher l2AParameter.Q). Caution: 'react' values higher than the selected (react=2) may make the algorithm select lowest bitrate for extended periods, until recovery of the l2AParameter.Q (updated at every fragment download)
+
 
 ### L2A example
 An example for low latency streaming with L2A can be found [here](http://reference.dashif.org/dash.js/nightly/samples/low-latency/l2all_index.html) 
@@ -687,3 +693,4 @@ Low Latency (Multi-Rate) (livesim-chunked) | 8s | 1s | https://livesim.dashif.or
 * [2] [Daniel Silhavy - dash.js – Low Latency Streaming with CMAF ](https://websites.fraunhofer.de/video-dev/dash-js-low-latency-streaming-with-cmaf/)
 * [3] Abdelhak Bentaleb, Mehmet N. Akcay, May Lim, Ali C. Begen, R. Zimmermann - Catching the Moment with LoL + in Twitch-Like Low-Latency Live Streaming Platforms (currently under review, email <bentaleb@comp.nus.edu.sg> for an advance copy)
 * [4] [DASH-IF DASH Live Services](https://dashif.org/docs/CR-Low-Latency-Live-r8.pdf)
+* [5] [Theo Karagkioules,R. Mekuria,Dirk  Griffioen, Arjen  Wagenaar - Online learning for low-latency adaptive streaming](https://dl.acm.org/doi/pdf/10.1145/3339825.3397042)
