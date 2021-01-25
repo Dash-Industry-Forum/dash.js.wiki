@@ -7,9 +7,9 @@ Due to the precautions regarding COVID-19, the dash.js award will be presented o
 ## Monetary prizes
 We will announce three winners with the following monetary prizes: 
 
-1st place: USD 750
-2nd place: USD 500
-3rd place: USD 250
+* 1st place: USD 750
+* 2nd place: USD 500
+* 3rd place: USD 250
 
 Note: In the case of ties, the monetary prize would be redistributed accordingly. 
 
