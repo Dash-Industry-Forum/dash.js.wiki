@@ -14,4 +14,4 @@ We will announce three winners with the following monetary prizes:
 Note: In the case of ties, the monetary prize would be redistributed accordingly. 
 
 ## How to participate
-If you would like to recommend a specific contribution or highlight the work of a specific developer, then please send their name, Github handle, and optionally specific contributions to [daniel.silhavy@fokus.fraunhofer.de](mailto:daniel.silhavy@fokus.fraunhofer.de) prior to August 25th 2021.
+If you would like to recommend a specific contribution or highlight the work of a specific developer, then please send their name, Github handle, and optionally specific contributions to [daniel.silhavy@fokus.fraunhofer.de](mailto:daniel.silhavy@fokus.fraunhofer.de) **prior to August 25th 2021**.
