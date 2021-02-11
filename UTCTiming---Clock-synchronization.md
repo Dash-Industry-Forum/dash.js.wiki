@@ -200,17 +200,19 @@ An example of a full configuration object looks the following:
 ```javascript
 player.updateSettings({
   streaming: {
-    backgroundAttempts: 2,
-    timeBetweenSyncAttempts: 30,
-    maximumTimeBetweenSyncAttempts: 600,
-    minimumTimeBetweenSyncAttempts: 2,
-    timeBetweenSyncAttemptsAdjustmentFactor: 2,
-    maximumAllowedDrift: 100,
-    enableBackgroundSyncAfterSegmentDownloadError: true,
-    defaultTimingSource: {
-        scheme: 'urn:mpeg:dash:utc:http-xsdate:2014',
-        value: 'http://time.akamai.com/?iso&ms'
-   }
+    utcSynchronization: {
+      backgroundAttempts: 2,
+      timeBetweenSyncAttempts: 30,
+      maximumTimeBetweenSyncAttempts: 600,
+      minimumTimeBetweenSyncAttempts: 2,
+      timeBetweenSyncAttemptsAdjustmentFactor: 2,
+      maximumAllowedDrift: 100,
+      enableBackgroundSyncAfterSegmentDownloadError: true,
+      defaultTimingSource: {
+          scheme: 'urn:mpeg:dash:utc:http-xsdate:2014',
+          value: 'http://time.akamai.com/?iso&ms'
+      }
+    }
   }
 })
 ```
