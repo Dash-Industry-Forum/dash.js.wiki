@@ -29,10 +29,10 @@ Participants:  Iraj Sodagar, Dan Sparacio, David Evans, Martin Lasak, Phillip Ma
 * https://github.com/technogeek00/dash.js/tree/v3-mpd-patch-updates 
 * PR is merged
 * Still missing teststreams. Asked Zacks contact at Harmonic but did not respond.
-* @Daniel: Bring up topic in DASH-IF again.
-* @Daniel: Ask Tobbe if he can spend time on this. Consider spending time on this instead of focusing on dash.js for one sprint.
-* @Daniel: Ask Zack if he can share his LiveSim integration
-* Might add this to the LiveSim, then check if it can be a standalone service.
+  * @Daniel: Bring up topic in DASH-IF again.
+  * @Daniel: Ask Tobbe if he can spend time on this. Consider spending time on this instead of focusing on dash.js for one sprint.
+  * @Daniel: Ask Zack if he can share his LiveSim integration
+  * Might add this to the LiveSim, then check if it can be a standalone service.
 
 #### CMCD Updates
 * PR: https://github.com/Dash-Industry-Forum/dash.js/pull/3508
