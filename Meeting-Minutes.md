@@ -16,6 +16,111 @@ Hosted by DASH-IF Administration
 In addition, most of communication is done through Slack in a more dynamic and agile way.
 So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsites.net/). Community behind dash.js will be happy to attend any of your questions/concerns. 
 
+## Minutes 11th February 2021
+Participants:  Iraj Sodagar, Dan Sparacio, David Evans, Martin Lasak, Phillip Maness, Will Law, Daniel Silhavy
+
+### dash.js 3.2.1
+* Code freeze 16th February 21
+* Relase 23rd Feb 21
+* https://github.com/Dash-Industry-Forum/dash.js/milestone/40
+
+#### MPD Patching
+* Zack from Hulu has been working on MPD patching 
+* https://github.com/technogeek00/dash.js/tree/v3-mpd-patch-updates 
+* PR is merged
+* Still missing teststreams. Asked Zacks contact at Harmonic but did not respond.
+* @Daniel: Bring up topic in DASH-IF again.
+* @Daniel: Ask Tobbe if he can spend time on this. Consider spending time on this instead of focusing on dash.js for one sprint.
+* @Daniel: Ask Zack if he can share his LiveSim integration
+* Might add this to the LiveSim, then check if it can be a standalone service.
+
+#### CMCD Updates
+* PR: https://github.com/Dash-Industry-Forum/dash.js/pull/3508
+* Added CMCD metrics 'nor' and 'nrr'
+* Added CMCD object type 'tt' for ISOBMFF timed text tracks
+* Added CMCD metrics to license requests
+* RTP calculation
+  * Available as static value and as a configurable rtpSafetyFactor (multiply minimum required bandwidth to keep buffer > 0 by safety factor). Defaults to 5
+  * @Daniel: What is the default if both is specified?
+* Will: Testing with onDemand profile, range request including one option requests. As soon as the url has query parameters the browser makes an options requests -> Options request for each request. What happens if we use the headers?
+  * @Daniel: Test if this works if the headers change. If this works we can add headers reporting as part of CMCD.
+  * @Will: Add CMCD headers to Akamai CDN
+
+#### Functional tests
+* Add test for audio track switch
+* Add test for text track switch
+* Added tests for setting initial audio- and text tracks
+* Start single tests from command line
+* WiP: Functional testing of smoke vectors after each commit to development. Need to adjust and update the CircleCI config.
+* Thanks to DASH-IF for the paid CircleCI account
+
+#### UTC Synchronization
+* Issue: https://github.com/Dash-Industry-Forum/dash.js/issues/3521
+* PR: https://github.com/Dash-Industry-Forum/dash.js/pull/3534
+* Documentation: https://github.com/Dash-Industry-Forum/dash.js/wiki/UTCTiming---Clock-synchronization
+* Current dash.js behavior
+  * Initial sync request at the start.
+  * Additional sync requests after each MPD update. Response is ignored -> unnecessary overhead
+  * Current calculation does not account for RTT
+* Improved behavior
+  * Account for RTT
+  * Perform additional confirmation sync requests in the background without increasing startup delay
+  * Perform background sync when 404 occurs
+  * Increase/Decrease time between consecutive sync requests based on drift
+
+#### Various minor bugfixes & improvements
+* Fix wrong Thumbnail url calculation
+* Add missing attributes in TypeScript definition
+* Sort DASH events by scheme ID in order to treat events with same id correctly
+  * @Iraj, @Daniel: Check if InbandEventStream element has a @pto
+* Fix performance issue problems caused by unnecessary EME calls and increasing array/object sizes
+* Filter unsupported AdaptationSets based on codec and EssentialProperty. Added a new class CapabilitiesFilter for that reason
+  * @Iraj: EssentialProperty on MPD level as well. Filter on this level as well. @Daniel: Check this
+* Add highest effiiciency track selection: Based on average bits per pixel 
+* Fix setting of MediaSource@duration attribute: Account for MSE updating status
+
+### Upcoming releases
+
+##### Rewriting of the timing model / Multiperiod related work
+* Ongoing pull request: https://github.com/Dash-Industry-Forum/dash.js/pull/3413 
+* Timing changes
+  * The DVR window is no longer bound to period boundaries. This enables seeking in between the periods for live multiperiod streams and avoids incorrect seeks when the player checks if the playtime is in the DVR window. The latter happened quite a lot for very short periods.
+  * The availabilityTimeOffset is now used correctly. We can prebuffer content according to the availabilityTimeOffset.
+  * Reworked availability time calculation. We are not managing an availability window anymore but instead use UTC times to calculate the AST and AET according to IOP and MPEG specs. 
+  * Fixed an issue with the gap handling in dynamic content: Do not jump the gap instantly, but wait for the duration of the gap before seeking. Otherwise we do not maintain a consistent live edge.
+  * Buffering/Stream switch logic
+  * The current logic to determine whether an AdaptationSet has finished buffering introduces artificial gaps
+    * Started to rework this logic, see slides for detailed explanation
+  * Seeking logic
+  * Prebuffering multiple periods and enabling seek between multiple periods within the DVR window leads to problems with the current seeking and buffer pruning logic. In the worst case playback stalls
+    * Started to rework this logic and move the coordination to the StreamController as the managing entity
+    * Still work in progress
+* Multiperiod with multiple audio tracks
+  * Fixed audio track switch for multiperiod content with multiple audio languages
+  * Main issue was caused by prebuffering multiple periods in advance. If a audio track switch is performed, the prebuffered language in the upcoming periods needs to be discarded.
+  * Also fixed an issue when changing the language and seeking between periods
+* Multiperiod with different subtitles
+  * We use a virtual sourcebuffer for STPP and WVTT. How can we reuse these?
+  * Testcontent provided by Unified Streaming
+* Problems
+  * Large changes in s single PR caused by the dependency between the changes 
+  * Example: Reworking of the timing model -> Ability to seek between periods in the DVR window -> Seeking problems
+
+#### Other features
+* Test low latency algorithms with different network conditions
+  * @Peter to supply results on Akamai tests
+* Included in one of the upcoming releases
+  * Improve XML parsing: https://github.com/Dash-Industry-Forum/dash.js/pull/3412 -> @Bertrand rebased against current dev, @Daniel check for conflicts with MPD Patching
+  * Merge/Check updated node modules: https://github.com/Dash-Industry-Forum/dash.js/pull/3253
+  * PSSH naming in MPEG DASH version 5
+  * Usage of MSE in webworkers: https://wolenetz.github.io/mse-in-workers-demo/mse-in-workers-demo.html
+  * Bertrand: The idea would be to add methods (un)registerLicenseRequest/ResponseFilter() in MediaPlayer
+
+### Discussion items
+ * Discussion on preroll element with Iraj, see slides
+   * Is sequence append mode an option?
+   * Problem might be transition from non DRM to DRM. Might be necessary to reinit the MSE Sourcebuffers Shaka player creates an encrypted init segment to avoid transition errors between non encrypted to encrypted. @Daniel: Check Shaka PR 
+
 ## Minutes 15th January 2021
 
 Participants: Will Law, Theo Karagkioules, Daniel Silhavy
