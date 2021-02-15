@@ -30,7 +30,7 @@ if ((!videoElement || videoElement.onencrypted !== undefined) &&
 ```
 
 ## Licenser server settings
-In order to specify the license server for a specific Key system dash.js defines the following API:
+In order to specify the license server for a specific key system dash.js defines the following API:
 
 ```javascript
 const protData = {
@@ -46,7 +46,7 @@ player.setProtectionData(protData);
 ```
 
 ## Key system priority
-In some cases the underlying platform supports multiple DRM systems, for instance Widevine and Playready. In order to prioritize a specific system in the selection process the `priority` attribute can be used:
+In some cases the underlying platform supports multiple DRM systems, for instance Widevine and Playready. In order to prioritize a specific system in the players selection process the `priority` attribute can be used:
 
 ```javascript
 {
@@ -82,7 +82,9 @@ player.setProtectionData(protData)
 In addition, dash.js allows the modification of the license request payload and the license response body.
 
 ### License request modification
-In order to modify the license request, filter functions can be added and removed dynamically:
+In order to modify the license request, filter functions can be added and removed dynamically.
+
+Note: The filter functions are reset when calling `player.destroy()`. 
 
 ```javascript
 const player = dashjs.MediaPlayer().create();
