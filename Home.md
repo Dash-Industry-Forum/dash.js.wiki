@@ -29,6 +29,12 @@ For help, join our [email list](https://groups.google.com/d/forum/dashjs), [Slac
 
 We also have [mounted players ready to test against](http://reference.dashif.org/dash.js/) if you want to try out your manifest without writing any Javascript. 
 
+Detailed information on specific topics can be found in separate articles:
+
+* [Low latency streaming](https://github.com/Dash-Industry-Forum/dash.js/wiki/Low-Latency-streaming)
+* [Buffer and scheduling logic](https://github.com/Dash-Industry-Forum/dash.js/wiki/Buffer-and-Scheduling-Logic)
+* [UTCTiming Clock synchronization](https://github.com/Dash-Industry-Forum/dash.js/wiki/UTCTiming---Clock-synchronization)
+
 
 ## Quick Start for Users &  Developers
 If you just want a DASH player to use and don't need to see the code or commit to this project, or if you are a developer and want to work with this code base, then please refer to the [readme file of the project](https://github.com/Dash-Industry-Forum/dash.js/blob/development/README.md), which contains details detailed instructions on how to invoke the player in a web page and as well as _set up your build environment to work with the code base_. 
