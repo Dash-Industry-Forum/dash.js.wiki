@@ -1,4 +1,4 @@
-dash.js offers support for playback of DRM protected content. In this context, multiple adjustments can be made
+dash.js offers support for playback of DRM protected content. In this context, multiple adjustments can be made:
 
 ## Different versions of the EME
 
@@ -28,6 +28,107 @@ if ((!videoElement || videoElement.onencrypted !== undefined) &&
    return null;
 }
 ```
+
+## Licenser server settings
+In order to specify the license server for a specific Key system dash.js defines the following API:
+
+```javascript
+const protData = {
+   "com.widevine.alpha": {
+       "serverURL": "https://drm-widevine-licensing.axtest.net/AcquireLicense"
+     },
+   "com.microsoft.playready": {
+       "serverURL": "https://drm-playready-licensing.axtest.net/AcquireLicense"
+     }
+};
+
+player.setProtectionData(protData);
+```
+
+## Key system priority
+In some cases the underlying platform supports multiple DRM systems, for instance Widevine and Playready. In order to prioritize a specific system in the selection process the `priority` attribute can be used:
+
+```javascript
+{
+    "com.widevine.alpha": {
+        "serverURL": "someurl",
+        "priority": 1
+    },
+    "com.microsoft.playready": {
+        "serverURL": "someurl",
+        "priority": 2
+    }
+}
+```
+In this case, dash.js checks for the support of Widevine before Playready.
+
+## DRM specific headers
+License servers might require custom headers in order to provide a valid license. dash.js allows the addition of custom headers:
+
+```javascript
+const protData = {
+   "com.microsoft.playready": {
+        "serverURL": "https://drm-playready-licensing.axtest.net/AcquireLicense",
+        "httpRequestHeaders": {
+             "custom-header": "data"
+        }
+    }
+};
+player.setProtectionData(protData)
+```
+
+
+## Modifying the license payload
+In addition, dash.js allows the modification of the license request payload and the license response body.
+
+### License request modification
+In order to modify the license request, filter functions can be added and removed dynamically:
+
+```javascript
+const player = dashjs.MediaPlayer().create();
+const callback = (payload) => {
+   return new Promise((resolve,reject) => {
+    resolve(payload)
+  })
+}
+player.initialize(video, url, false);
+player.registerLicenseRequestFilter(callback)
+```
+
+```javascript
+player.unregisterLicenseRequestFilter(callback)
+```
+
+The registered functions are called within the `ProtectionController` class before the license request is send to the license server
+
+```javascript
+let licenseRequest = new LicenseRequest(url, reqMethod, responseType, reqHeaders, withCredentials, messageType, sessionId, reqPayload);
+applyFilters(licenseRequestFilters, licenseRequest).then(() => {
+   doLicenseRequest(licenseRequest, LICENSE_SERVER_REQUEST_RETRIES, timeout, onLoad, onAbort, onError);
+});
+```
+
+### License response modification
+In order to modify the license response, filter functions can be added and removed dynamically:
+
+```javascript
+const player = dashjs.MediaPlayer().create();
+const callback = (payload) => {
+   return new Promise((resolve,reject) => {
+    resolve(payload)
+  })
+}
+player.initialize(video, url, false);
+player.registerLicenseResponseFilter(callback)
+```
+
+```javascript
+player.unregisterLicenseResponseFilter(callback)
+```
+
+## Examples
+Multiple samples implementing the functionalities described in this documentation can be found [here](http://reference.dashif.org/dash.js/nightly/samples/) in the DRM secion.
+
 
 ## References
 [1] [dash.js: License acquisition for multiple EME versions](https://websites.fraunhofer.de/video-dev/dash-js-license-acquisition-for-multiple-eme-versions/)
