@@ -129,7 +129,7 @@ player.unregisterLicenseResponseFilter(callback)
 ```
 
 ## Examples
-Multiple samples implementing the functionalities described in this documentation can be found [here](http://reference.dashif.org/dash.js/nightly/samples/) in the DRM secion.
+Multiple samples implementing the functionalities described in this documentation can be found [here](http://reference.dashif.org/dash.js/nightly/samples/) in the DRM section.
 
 
 ## References
