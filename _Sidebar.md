@@ -1,5 +1,6 @@
 ### [Questions](https://groups.google.com/forum/#!forum/dashjs)
-[Please post questions to dash.js Google Group](https://groups.google.com/forum/#!forum/dashjs)
+[dash.js Google Group](https://groups.google.com/forum/#!forum/dashjs)
+[Join #dashjs on Slack!](https://join.slack.com/t/dashif/shared_invite/zt-egme869x-JH~UPUuLoKJB26fw7wj3Gg)
 
 ### Documentation
 * [Dash.js API Docs](http://cdn.dashjs.org/latest/jsdoc/index.html)
