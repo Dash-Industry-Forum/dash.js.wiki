@@ -16,6 +16,99 @@ Hosted by DASH-IF Administration
 In addition, most of communication is done through Slack in a more dynamic and agile way.
 So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsites.net/). Community behind dash.js will be happy to attend any of your questions/concerns. 
 
+## Minutes 12th March 2021
+Participants: Bertrand Berthelot, Sander Saares, Will Law, Nicolas Weil, Stefan Pham, Andy Rosen, Daniel Silhavy
+
+### dash.js 3.3.0
+* Code freeze 31st March 21
+* Relase tbd
+* https://github.com/Dash-Industry-Forum/dash.js/milestone/41 
+* Timing changes lead to large refactor. Might event do a major release 4.0. Probably a 3.2.2 bugfix release and then the major release on top.
+
+#### MPD Patching
+* Still missing teststreams. DASH-IF action: @Zack tries to check his LiveSim implementation
+
+#### CMCD Updates
+* Header implementation: https://github.com/Dash-Industry-Forum/dash.js/pull/3554
+* Switch dynamically based on preflight requests? Maybe add a mode dynamic
+* Don't do both modes in parallel
+
+#### CI/CD/Functional tests
+* Automatic staling of issues using Github stale bot
+  * Change stale message
+  * Increase time until issue is closed
+* Improved CI/CD flow
+  * Added list of smoke vectors which will run after each push to development
+  * Improved CircleCI config, migrated to version 2.1
+  * Run unit tests for pull requests
+  * Run unit tests for pull request against virtually merged development branch
+* Fix execution of functional tests when running locally on Mac Chrome
+* Run Typescript check as part of the build process: "npx typescript"
+
+#### Rewriting of the timing model / Multiperiod related work
+* Ongoing pull request: https://github.com/Dash-Industry-Forum/dash.js/pull/3413 
+* Timing changes
+  * The DVR window is no longer bound to period boundaries. This enables seeking in between the periods for live multiperiod streams and avoids incorrect seeks when the player checks if the playtime is in the DVR window. The latter happened quite a lot for very short periods.
+  * The availabilityTimeOffset is now used correctly. We can prebuffer content according to the availabilityTimeOffset.
+  * Reworked availability time calculation. We are not managing an availability window anymore but instead use UTC times to calculate the AST and AET according to IOP and MPEG specs. 
+  * Fixed an issue with the gap handling in dynamic content: Do not jump the gap instantly, but wait for the duration of the gap before seeking. Otherwise we do not maintain a consistent live edge.
+  * Buffering/Stream switch logic
+  * The current logic to determine whether an AdaptationSet has finished buffering introduces artificial gaps
+    * Started to rework this logic, see slides for detailed explanation
+  * Seeking logic
+  * Prebuffering multiple periods and enabling seek between multiple periods within the DVR window leads to problems with the current seeking and buffer pruning logic. In the worst case playback stalls
+    * Started to rework this logic and move the coordination to the StreamController as the managing entity
+    * Still work in progress
+* Multiperiod with multiple audio tracks
+  * Fixed audio track switch for multiperiod content with multiple audio languages
+  * Main issue was caused by prebuffering multiple periods in advance. If a audio track switch is performed, the prebuffered language in the upcoming periods needs to be discarded.
+  * Also fixed an issue when changing the language and seeking between periods
+* Multiperiod with different subtitles
+  * We use a virtual sourcebuffer for STPP and WVTT. How can we reuse these?
+  * Testcontent provided by Unified Streaming
+* Problems
+  * Large changes in s single PR caused by the dependency between the changes 
+  * Example: Reworking of the timing model -> Ability to seek between periods in the DVR window -> Seeking problems
+
+
+#### Various minor bugfixes & improvements
+* Add API to add custom capability filters. Allows applications to filter Representations or complete AdaptationSets
+* Minor improvements when calculating time relative to DVR window.
+* Sort DASH events by scheme ID in order to treat events with same id correctly
+* @Iraj, @Daniel: Check if InbandEventStream element has a @pto. --> Use SegmentBase PTO
+* @Nicolas: Potential pull request on event handling coming up
+  * Improvement on frame accuracy of the emsg messages
+  * Configurable polling rate
+Upcoming releases
+ 
+#### Other features
+* Test low latency algorithms with different network conditions
+  * @Peter to supply results on Akamai tests
+  * @Sander tested as well
+  * @IRT: Shared some results
+  * @Martin: Started looking into low latency streaming. Verifiy behavior, check for potential dash.js errors
+
+#### Included in one of the upcoming releases
+* Improve XML parsing: https://github.com/Dash-Industry-Forum/dash.js/pull/3412 -> @Bertrand rebased against current dev, @Daniel check for conflicts with MPD Patching
+* Merge/Check updated node modules: https://github.com/Dash-Industry-Forum/dash.js/pull/3253
+* Enhance functional tests with audio switch, subtitle switch
+* PSSH naming in MPEG DASH version 5
+* Usage of MSE in webworkers: https://wolenetz.github.io/mse-in-workers-demo/mse-in-workers-demo.html
+
+#### Discussion items
+* How to handle negative eptDelta and pdDelta with availabilityWindow? We cut of IDR frames if periods are shifted out of the period, leads to gaps. 
+  * Potential solution: Multi video element approach not working on some platforms
+  * @Daniel: Check what is done in MSE v2. Is this supported in the future.
+  * @Daniel, @Will, @Nicolas: Discuss with DASH-IF to adjust the guidelines.
+  * @Daniel: Create a testvector and maybe a small test page?
+* Should we filter Text/Subtitle AdapatationSets with same language?
+* Chromecast v3 support not possible. No custom players allowed. Forced to use internal Shaka player? @Bertrand provided some information that it might be possible to disable platform player and still use dash.js
+* Move the minified files to a different server? Romain provided access to conformance server.
+  * GoDaddy server seems to work fine for now. Postponed this acitivity 
+* @Daniel is supervising project at TU-Berlin. Students implemented new reference UIs. To be provided for testing when project is over.
+Serialize settings via URL
+* @Nicolas: Any preferences regarding the possible configuration parameters
+
 ## Minutes 11th February 2021
 Participants:  Iraj Sodagar, Dan Sparacio, David Evans, Martin Lasak, Phillip Maness, Will Law, Daniel Silhavy
 
