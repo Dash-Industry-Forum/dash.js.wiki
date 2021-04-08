@@ -10,7 +10,7 @@ Hosted by DASH-IF Administration
 * Password: PYy2b82VaUb
 * Occurs the second Thursday of every month effective Thursday, February 13, 2020 from 5:00 PM to 6:00 PM, Berlin (Germany) timezone. 
 
-* Next call: Thursday, February 11th 05:00pm - 06:00pm CET
+* Next call: Thursday, April 8th 05:00pm - 06:00pm CEST
 
 ### Slack
 In addition, most of communication is done through Slack in a more dynamic and agile way.
