@@ -10,11 +10,129 @@ Hosted by DASH-IF Administration
 * Password: PYy2b82VaUb
 * Occurs the second Thursday of every month effective Thursday, February 13, 2020 from 5:00 PM to 6:00 PM, Berlin (Germany) timezone. 
 
-* Next call: Thursday, April 8th 05:00pm - 06:00pm CEST
+* Next call: Thursday, May 13th 05:00pm - 06:00pm CEST
 
 ### Slack
 In addition, most of communication is done through Slack in a more dynamic and agile way.
 So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsites.net/). Community behind dash.js will be happy to attend any of your questions/concerns. 
+
+## Minutes 8th April 2021
+Participants: Will Law, Nicolas Weil, Zachary Cava, Andy Rosen, Daniel Silhavy
+
+### dash.js 3.2.2
+- Code freeze 6th April 21
+- Release 13th April
+- https://github.com/Dash-Industry-Forum/dash.js/milestone/41 
+- https://groups.google.com/g/dashjs/c/WNqdgZF879U 
+
+#### CMCD Updates
+- Added header mode. Can be selected in the reference UI
+- PR: https://github.com/Dash-Industry-Forum/dash.js/pull/3554
+- Issue: https://github.com/Dash-Industry-Forum/dash.js/issues/3537
+- Remaining tasks
+  - Add a mode dynamic Switch dynamically based on preflight requests
+
+#### Functional tests
+- Automatic testing of smoke vectors after each push to development
+- PR: https://github.com/Dash-Industry-Forum/dash.js/pull/3515 
+
+#### Other main changes
+- #3563 Add API to add custom capability filters. Allows applications to filter Representations or complete AdaptationSets
+- Multiple fixes for missing Typescript definitions including static check of Typescript index.d.ts
+- Various bugfixes
+- Automatic staling of issues using Github stale bot
+
+### dash.js 4.0
+- Alpha version: https://reference.dashif.org/dash.js/v4.0.0-alpha/samples/dash-if-reference-player/index.html
+- Set milestone date to 17.5.21. Might be adjusted
+- Based on this PR: https://github.com/Dash-Industry-Forum/dash.js/pull/3413 
+
+#### Timing changes
+
+- The DVR window is no longer bound to period boundaries. This enables seeking in between the periods for live multiperiod streams and avoids incorrect seeks when the player checks if the playtime is in the DVR window. The latter happened quite a lot for very short periods.
+- The availabilityTimeOffset is now used correctly. We can prebuffer content according to the availabilityTimeOffset.
+- Reworked availability time calculation. We are not managing an availability window anymore but instead use UTC times to calculate the AST and AET according to IOP and MPEG specs. 
+- Fixed an issue with the gap handling in dynamic content: Do not jump the gap instantly, but wait for the duration of the gap before seeking. Otherwise we do not maintain a consistent live edge.
+
+#### Buffering/Scheduling/Stream switch logic
+- Reworked and simplified scheduling logic
+- Less logic in SchedulingController and BufferController. Move more logic to StreamProcessor.
+- @Will: Check if we can request the next segment right after the current one has been fetched.
+
+#### Seeking logic
+- Vod: Seeking over multiple periods improved
+- Live: Enabled seeking within DVR window over multiple periods
+- Observed less playback stalls
+
+#### Multiple audio/video tracks
+- Use changeType to support switch between different audio and video AdaptationSets. For instance switch between avc and VP9 or aac and Opus. 
+- Todo: Check what happens with different DRM keys
+
+#### Subtitles / Captions
+- Applied fixes to support multiperiod textswitches.
+- Major changes in TextController, TextBuffer and TextTracks. Move to Factory from Singleton.
+- Changed handling in Controlbar.js
+
+#### Other changes
+- Reintroduced promises. Observer pattern not well suited for async calls. Instead use events only to notify/communicate between classes that don't have a direct connection.
+- Added MediaCapabilitiesAPI to check for codec support. If not available use existing MSE.isTypeSupported logic.
+  - For future improvements: Use additional information from MediaCapabilitiesAPI: smooth, power efficient
+  - @Will: Can be used to check HDR support
+  - @Zack: Bug in Edge, signals HEVC support although not supported
+- Support for "initialBufferTime". Playback will start when buffer level is reached. 
+  - What to do in live cases. We drift of the live edge. Another seek when buffer level is reached?
+  - @all: Current implementation is fine, live delay might slightly increase because of the time it takes to fill the buffer
+- Make ABRController multiperiod compliant.
+- Added JSDoc and more comments
+
+#### Todos
+- Investigate switch between encrypted and non encrypted periods. 
+  - Switch from encrypted to non encrypted works fine
+  - Starting with non encrypted and switching to encrypted causes MSE errors. Current workaround: Reinit MSE before first switch between non encrypted to encrypted
+    - Check if existing encrypted period and use init segment from that period
+    - @Zack: Work in MSE v2 and WAVE https://www.w3.org/wiki/images/8/8c/Mse-eme-v2-use-cases-reqs-wave.pdf
+- Improve/Cleanup Controlbar.js, Mediaplayer.js
+- Fix unit tests
+- Fix linting errors
+- Rebase against current dev branch
+- Check potential improvements for Thumbnail management. Thumbnail Controller is created once Stream is activated. Consequently, Thumbnails of inactive periods are not rendered.
+- Transpile to ES5, promises are currently not transpiled -> Problems on IE11 and older devices
+- Improve documentation after changes are completed. See below gh-pages
+- Improved settings handling. Distinguish between user/app settings and settings adjusted by the player (for instance based on MPD parameters)
+ 
+#### Improved XML parsing
+- PR: https://github.com/Dash-Industry-Forum/dash.js/pull/3412
+- Important comments from Zack in the PR, especially regarding MPD patching. 
+
+#### Low Latency improvements
+- Found issues in the bandwidth estimation. Values are too high leading to buffer underruns and playback stalling
+  - Checking potential fix
+  - Extracted relevant logic from dash.js to test in a simplified standalone player
+- Two new streams from Peter (Akamai)
+  - Multi Bitrate: https://cmafref.akamaized.net/cmaf/live-ull/2006350/akambr/out.mpd
+  - Multi Bitrate CBR: https://cmafref.akamaized.net/cmaf/live-ull/2003074/akacbr/out.mpd
+  - @Will: Bitrate visualizer: https://moctodemo.akamaized.net/tools/bitratevisualizer/
+
+#### Other features
+- Migration to Webpack: https://github.com/Dash-Industry-Forum/dash.js/pull/3596
+- Included in one of the upcoming releases
+  - Merge/Check updated node modules: https://github.com/Dash-Industry-Forum/dash.js/pull/3253
+  - PSSH naming in MPEG DASH version 5
+  - Usage of MSE in webworkers: https://wolenetz.github.io/mse-in-workers-demo/mse-in-workers-demo.html
+  - Improve documentation and Tutorials Section
+
+#### Discussion items
+- Do we need preload functionality (load segments before creating MSE) ? What are the use cases? Ad insertion with multiple player instances?
+- Add gh-pages and move documentation to a separate website? Similar to what Shaka has: https://shaka-player-demo.appspot.com/docs/api/index.html
+- WAVE DPCTF survey on MSE tests. Contact Daniel if you want to participate.
+- Test Content
+  - DRM content with different KIDs within AS and Reps
+    - @Nicolas: Might be able to provide test content with different KIDs between periods 
+    - @Nicolas: Multi track with different key ids might come a bit liter
+- Should we filter Text/Subtitle AdapatationSets with same language? For now added codec check to areTracksEqual
+- Added Github "discussions": https://github.com/Dash-Industry-Forum/dash.js/discussions
+- Reference client: Move to a different server? Outages yesterday
+  - Consider moving to testassets server and add a CNAME
 
 ## Minutes 12th March 2021
 Participants: Bertrand Berthelot, Sander Saares, Will Law, Nicolas Weil, Stefan Pham, Andy Rosen, Daniel Silhavy
