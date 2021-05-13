@@ -689,6 +689,6 @@ Low Latency (Multi-Rate) (livesim-chunked) | 8s | 1s | https://livesim.dashif.or
 # Bibliography
 * [1] [DASH-IF - Report on Low-Latency Live Service with DASH](https://docs.google.com/document/d/1WW4b586znnn8gQ9wvd1uj_7iKzAW-Wf5QargrCtVGnQ)
 * [2] [Daniel Silhavy - dash.js – Low Latency Streaming with CMAF ](https://websites.fraunhofer.de/video-dev/dash-js-low-latency-streaming-with-cmaf/)
-* [3] Abdelhak Bentaleb, Mehmet N. Akcay, May Lim, Ali C. Begen, R. Zimmermann - Catching the Moment with LoL + in Twitch-Like Low-Latency Live Streaming Platforms (currently under review, email <bentaleb@comp.nus.edu.sg> for an advance copy)
+* [3] Abdelhak Bentaleb, Mehmet N. Akcay, May Lim, Ali C. Begen, R. Zimmermann - Catching the Moment with LoL + in Twitch-Like Low-Latency Live Streaming Platforms (to appear in IEEE Trans. Multimedia - [pdf](http://dx.doi.org/10.1109/TMM.2021.3079288))
 * [4] [DASH-IF DASH Live Services](https://dashif.org/docs/CR-Low-Latency-Live-r8.pdf)
 * [5] [Theo Karagkioules,R. Mekuria,Dirk  Griffioen, Arjen  Wagenaar - Online learning for low-latency adaptive streaming](https://dl.acm.org/doi/pdf/10.1145/3339825.3397042)
