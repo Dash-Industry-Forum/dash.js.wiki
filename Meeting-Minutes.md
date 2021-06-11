@@ -16,6 +16,94 @@ Hosted by DASH-IF Administration
 In addition, most of communication is done through Slack in a more dynamic and agile way.
 So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsites.net/). Community behind dash.js will be happy to attend any of your questions/concerns. 
 
+## Minutes 11th June 2021
+
+Participants: Will Law, Peter Chave, Andy Rosen, Ali Begen, Nicolas Weil, Martin Lasak, Bertrand Berthelot, Daniel Silhavy
+
+### dash.js 4.0
+* RC this Monday, 14th June
+* RC test phase for 10-14 days instead of 7 days
+
+#### Rewriting of the timing model / Multiperiod related work
+* Based on this PR: https://github.com/Dash-Industry-Forum/dash.js/pull/3413 
+* See previous meetings for details
+
+#### Latest changes / Important bug fixes
+* Reworked sample Section and add additional samples: http://reference.dashif.org/dash.js/nightly/samples/
+  * Reworked dash.js entry page: http://reference.dashif.org/dash.js/
+  * New samples for ABR and buffer logic: https://reference.dashif.org/dash.js/nightly/samples/
+  * Placed samples in reference UI: http://reference.dashif.org/dash.js/nightly/samples/dash-if-reference-player/index.html
+  * Todo: @Daniel: Link http://reference.dashif.org/ to http://reference.dashif.org/dash.js/
+* Various bug fixes, especially for longterm stability
+  * Use promises for updating the internal info after an MPD update to avoid race conditions 
+  * Fixed a bug that lead to starting the schedule controller twice when the quality is changed
+  * Fix ServiceDescription handling for low latency streams
+  * Fix wrong reference to streamInfo once buffering is completed. This bug caused mediaSource.endOfStream to not being called. Fixed issue in new ad-insertion DASH-IF reference streams
+  * Check if we can start prebuffering after an MPD update. New periods might have been added. : https://github.com/Dash-Industry-Forum/dash.js/issues/3639
+* Memory optimizations
+  * Collect less metrics
+  * Delete appended bytes from chunk information before dispatching to BufferController
+  * Cleanup logs
+  * Remove outdated mediaInfo objects from StreamProcessor after MPD updates
+* Configuration settings to disable/enable
+  * Media Capabilities API
+  * Todo: @Daniel: Consider filing a bug with Apple.
+  * Additional ABR rules: insufficientBufferRule, switchHistoryRule, droppedFramesRule, abandonRequestsRule
+  * Configurable threshold in GapController.js
+* Automatic calculation of the DVR window with the entries from SegmentTimeline as a fallback if no segments can be found in the "standard" DVR window
+* Reference UI
+  * Minor cleanup of the options
+  * Improved DRM parameter section.
+  * Working on new reference UI
+* Support for IE 11 by polyfilling promises
+
+#### Low Latency improvements
+* New ll throughput estimation: https://github.com/Dash-Industry-Forum/dash.js/pull/3660
+* Fixed a bug in the scheduling logic: Buffer target was set to 0.6*livedelay which lead to delayed scheduling.
+* DASH-IF discussion on AST: https://members.dashif.org/wg/Interoperability/document/4587?downloadRevision=active
+* Add new scheduling logic for low latency streams. Can we add this to 4.0? Main concern is it might influence the well tested new logic as it requires separate handling for low latency compare to "standard" live streaming.High priority for 4.1
+* Discussion on fetch AOPI holding chunks in internal buffer: Consider giving a recommendation on chunk size
+Might raise issue in MSE group
+* We also need to consider the protocols. There might be differences between H/1.1, H/2, H3. Framing
+* Potentially switch to a different ABR algorithm by default
+
+
+#### Open issues for 4.0
+* Cleanup index.d.ts
+* In progress
+  * Orange: Refactoring of texttrack handling https://github.com/Dash-Industry-Forum/dash.js/pull/3641
+Improves API: keep only type "text" for all text tracks (removed 'fragmentedText' and 'embeddedText' types)
+you can get all text tracks using MediaPlayer.getTracksFor('text') agnostically to the type of text tracks 
+* Merge ll improvements
+* Merge Lol+ improvements
+
+
+#### Future releases
+* Move unit tests to Karma in order to run them in browser context instead of node.js context
+* Make metric reporting intervals for metrics like buffer level and dropped frames configurable. Lots of dependencies in the internal classes. We need to separate internal classes from DashMetrics.
+* CMCD dynamic mode: Error handling in case headers are not supported.
+* New reference UI
+  * All settings should be available
+  * Export settings via query params
+  * Updated chart library
+  * Sort streams by use case and provider
+  * Up to date Angular version
+* Merge/Check updated node modules: https://github.com/Dash-Industry-Forum/dash.js/pull/3253
+* PSSH naming in MPEG DASH version 5
+* Usage of MSE in webworkers: https://wolenetz.github.io/mse-in-workers-demo/mse-in-workers-demo.html
+* Improve documentation and Tutorials Section
+
+#### Improved XML parsing
+* To be included in 4.1
+* PR: https://github.com/Dash-Industry-Forum/dash.js/pull/3412
+* Important comments from Zack, especially regarding MPD patching. 
+* Orange addresses Zacks comments, Daniel to check
+
+#### Discussion items
+* Daniel to create a list of the items for the upcoming sprints. Would like to discuss this in DASH-IF to align with DASH-IF priorities. 
+* Anyone encountered problems with Playready on Chromium Edge?
+* New DASH-IF workgroup WebRTC + DASH
+
 ## Minutes 8th April 2021
 Participants: Will Law, Nicolas Weil, Zachary Cava, Andy Rosen, Daniel Silhavy
 
