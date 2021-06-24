@@ -4,6 +4,8 @@ With the release of 4.0 we also made changes to some of the core functionality i
 ### dash.js samples
 In order to make it easy for developers to understand the core functionality of dash.js we reworked the sample section of the player. Various samples on features like player setup, live playback, buffer management, ABR configuration, subtitle management can be found [here](http://reference.dashif.org/dash.js/nightly/samples/). The sample section is a very good place to start looking for a specific feature in dash.js.
 
+A good place to test 4.0 is also the [reference client](https://reference.dashif.org/dash.js/nightly/samples/dash-if-reference-player/index.html). It can be used as a template for the integration of dash.js in your own application.
+
 ### dash.js settings
 In order to structure the various settings in dash.js and make it easier for developers to understand the meaning and the scope of a specific setting we restructured the settings object. The complete settings object is depicted below. 
 
