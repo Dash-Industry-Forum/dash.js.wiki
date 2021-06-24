@@ -7,7 +7,9 @@ In order to make it easy for developers to understand the core functionality of 
 ### dash.js settings
 In order to structure the various settings in dash.js and make it easier for developers to understand the meaning and the scope of a specific setting we restructured the settings object. The complete settings object is depicted below. 
 
-As an example, the live delay settings are now grouped in a separate object called `delay`. **Before migrating from dash.js version 3.x to version 4.0 please make sure that your current player settings reflect the new structure of the settings object.**
+As an example, the live delay settings are now grouped in a separate object called `delay`. 
+
+**Before migrating from dash.js version 3.x to version 4.0 please make sure that your current player settings reflect the new structure of the settings object.**
 
 ````javascript
 const defaultSettings = {
