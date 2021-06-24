@@ -5,7 +5,9 @@ With the release of 4.0 we also made changes to some of the core functionality i
 In order to make it easy for developers to understand the core functionality of dash.js we reworked the sample section of the player. Various samples on features like player setup, live playback, buffer management, ABR configuration, subtitle management can be found [here](http://reference.dashif.org/dash.js/nightly/samples/). The sample section is a very good place to start looking for a specific feature in dash.js.
 
 ### dash.js settings
-In order to structure the various settings in dash.js and make it easier for developers to understand the meaning and the scope of a specific setting we restructured the settings object. An example of the complete settings object is depicted below. As an example, the live delay settings are now grouped in a separate object called `delay`. **Before migrating from dash.js version 3.x to version 4.0 please make sure that your current player settings reflect the new structure of the settings object.**
+In order to structure the various settings in dash.js and make it easier for developers to understand the meaning and the scope of a specific setting we restructured the settings object. The complete settings object is depicted below. 
+
+As an example, the live delay settings are now grouped in a separate object called `delay`. **Before migrating from dash.js version 3.x to version 4.0 please make sure that your current player settings reflect the new structure of the settings object.**
 
 ````javascript
 const defaultSettings = {
