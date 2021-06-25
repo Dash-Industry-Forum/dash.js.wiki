@@ -1,6 +1,17 @@
 ## dash.js migration guide - 3.x to 4.0
 With the release of 4.0 we also made changes to some of the core functionality in dash.js. In case you encounter any issue with the new version please create an issue or start a new discussion on Github. Moreover, if you are missing something in this migration guide let us know. 
 
+### npm release
+Due to a configuration error we had to republish version 4.0.0 to npm.js. Since the 4.0.0 tag could not be reused for this purpose we had to rename the release on npm.js to 4.0.0-npm
+
+When installing dash.js 4.0.0 via npm please make sure to use
+
+````
+npm install dashjs@4.0.0-npm
+````
+
+This will be fixed with the next release.
+
 ### dash.js samples
 In order to make it easy for developers to understand the core functionality of dash.js we reworked the sample section of the player. Various samples on features like player setup, live playback, buffer management, ABR configuration, subtitle management can be found [here](http://reference.dashif.org/dash.js/nightly/samples/). The sample section is a very good place to start looking for a specific feature in dash.js.
 
