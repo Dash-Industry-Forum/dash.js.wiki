@@ -16,6 +16,36 @@ Hosted by DASH-IF Administration
 In addition, most of communication is done through Slack in a more dynamic and agile way.
 So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsites.net/). Community behind dash.js will be happy to attend any of your questions/concerns. 
 
+## Minutes 22nd July 2021
+Participants: Andy Rosen, Daniel Silhavy
+
+### dash.js 4.0
+* Released 25th June
+
+### dash.js 4.0.1
+* Prepare RC next week depending on potential bug reports
+* So far various minor bugfixes for
+  * NPM package, avoid build errors as in 4.0.0 
+  * Textrack with SegmentBase
+  * Textrack cues with NaN as timestamps
+  * Quota exceeded errors
+  * Multiperiod
+  * Functional DRM tests for edge
+  * Fix scheduling for download error: Fixed endless retry loop
+  * Do not clear buffer completely when seeking to position 0
+  * Fix detecting target stream when skipping gap at the and of period
+
+* To check:
+  * https://github.com/Dash-Industry-Forum/dash.js/issues/3711
+  * https://github.com/Dash-Industry-Forum/dash.js/issues/3701
+  * https://github.com/Dash-Industry-Forum/dash.js/issues/3707
+ 
+
+### Future releases
+See slides of DASH-IF presentation and discussion thread: https://github.com/Dash-Industry-Forum/dash.js/discussions/3710
+Please contribute to the discussion to align priorities
+
+
 ## Minutes 11th June 2021
 
 Participants: Will Law, Peter Chave, Andy Rosen, Ali Begen, Nicolas Weil, Martin Lasak, Bertrand Berthelot, Daniel Silhavy
