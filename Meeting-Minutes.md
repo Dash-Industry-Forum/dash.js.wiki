@@ -10,11 +10,68 @@ Hosted by DASH-IF Administration
 * Password: PYy2b82VaUb
 * Occurs the second Thursday of every month effective Thursday, February 13, 2020 from 5:00 PM to 6:00 PM, Berlin (Germany) timezone. 
 
-* **Next call: Thursday, August 19th 05:00pm - 06:00pm CEST**
+* **Next call: Thursday, September 9th 05:00pm - 06:00pm CEST**
 
 ### Slack
 In addition, most of communication is done through Slack in a more dynamic and agile way.
 So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsites.net/). Community behind dash.js will be happy to attend any of your questions/concerns. 
+
+## Minutes 19th August 2021
+
+Participants:   Ali Begen, Andy Rosen, Gang Shen, Will Law, Daniel Silhavy
+
+#### dash.js 4.0.1
+* Released on July 30th
+* Various bugfixes and minor improvements for
+  * NPM package, avoid build errors as in 4.0.0 
+  * Textrack with SegmentBase
+  * Textrack cues with NaN as timestamps
+  * Quota exceeded errors
+  * Multiperiod
+  * Add DRMToday option to reference client
+  * Functional DRM tests for edge
+  * Fix scheduling for download error: Fixed endless retry loop
+  * Do not clear buffer completely when seeking to position 0
+  * Fix detecting target stream when skipping gap at the and of period
+* Inform npm users about new dash.js version, move away from 2.x
+ 
+
+### Release planing
+* See https://members.dashif.org/wg/Interoperability/document/4612 for details
+* Planing was discussed in DASH-IF meetings and approved
+* Focus on 
+  * Evaluating and improving the logic to determine the throughput
+  * Continuous multiperiod improvements mainly based on user feedback
+  * Low latency:
+    * ABR improvements
+    * Two papers at MMSys on this topic: Might be contributions to the project
+    * PRFT support
+    * Improved scheduling logic: @Daniel to check the spec again for changes
+  * DRM: ECCP support: @Daniel to check the specification again, Testvector might be required
+  * General
+    * Improve robustness over MSE and download errors
+    * Improved period transition logic @Daniel: Issue ticket in the livesim
+    * New reference UI
+    * Enable low latency based on MPD parameters
+    * Improve settings handling to distinguish between settings coming from the app, the MPD and default settings
+
+### dash.js 4.1.0
+* Improved period transition logic/ DASHHandler logic: https://github.com/Dash-Industry-Forum/dash.js/pull/3727
+* Improved settings handling: https://github.com/Dash-Industry-Forum/dash.js/pull/3688
+* Enable low latency based on MPD parameters: https://github.com/Dash-Industry-Forum/dash.js/pull/3684
+* Fix reinit after reset() has been called: https://github.com/Dash-Industry-Forum/dash.js/pull/3735
+* Minor bugfixes/improvements
+  * Correct reporting of modified urls (CMCD)
+  * Trigger remaining events in EventController
+  * Ignore readystate when resetting the playbackrate
+  * Fix VTT example
+  * CMCD bug: Using quotes for the tokens, Akamai opens an issue 
+* Additional functional tests
+* Open PR: Fix: handle Emulation Prevention Bytes in CEA-608 parsing. Not sure how to validate this
+* Raise issue on https://github.com/Dash-Industry-Forum/Test-Content for potential missing test content
+
+### Other items
+* dash.js awards: Deadline next week, 25th August. Send email to mailing list and Slack, do not extend
 
 ## Minutes 22nd July 2021
 Participants: Andy Rosen, Daniel Silhavy
