@@ -64,7 +64,9 @@ The corresponding API call looks the following:
 player.updateSettings({
     streaming: {
          lowLatencyEnabled: true, 
-         liveDelay: 4,
+          delay: {
+                liveDelay: 4
+         },
          liveCatchup: {
             minDrift: 0.02,
             maxDrift: 0,
