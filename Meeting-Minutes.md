@@ -5,9 +5,10 @@ Dial in data:
 Monthly dash.js call
 Hosted by DASH-IF Administration
 
-* https://dashif.my.webex.com/dashif.my/j.php?MTID=m5c982616c4b6929893fd8f63dd22cb66
-* Meeting number: 620 804 298
-* Password: PYy2b82VaUb
+Meeting link:
+* https://dashif.my.webex.com/dashif.my/j.php?MTID=mc377a1ce36815009ebd7c688a66fcd60
+* Meeting number:2557 611 0549
+* Password:p6vXBcNx523
 * Occurs the second Thursday of every month effective Thursday, February 13, 2020 from 5:00 PM to 6:00 PM, Berlin (Germany) timezone. 
 
 * **Next call: Thursday, September 9th 05:00pm - 06:00pm CEST**
