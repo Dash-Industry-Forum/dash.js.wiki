@@ -65,7 +65,7 @@ player.updateSettings({
     streaming: {
          lowLatencyEnabled: true, 
           delay: {
-                liveDelay: 4
+            liveDelay: 4
          },
          liveCatchup: {
             minDrift: 0.02,
@@ -553,7 +553,9 @@ The corresponding API call looks the following:
 ```javascript
 player.updateSettings({
     streaming: {
-         liveDelay: 2,
+         delay: {
+            liveDelay: 2
+         },
          liveCatchup: {
             minDrift: 0.05,
             playbackRate: 0.3,
