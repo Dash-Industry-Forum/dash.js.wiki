@@ -11,11 +11,73 @@ Meeting link:
 * Password:p6vXBcNx523
 * Occurs the second Thursday of every month effective Thursday, February 13, 2020 from 5:00 PM to 6:00 PM, Berlin (Germany) timezone. 
 
-* **Next call: Thursday, September 9th 05:00pm - 06:00pm CEST**
+* **Next call: Thursday, October 14th 05:00pm - 06:00pm CEST**
 
 ### Slack
 In addition, most of communication is done through Slack in a more dynamic and agile way.
 So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsites.net/). Community behind dash.js will be happy to attend any of your questions/concerns. 
+
+
+## Minutes 10th September 2021
+
+Participants: Will Law, Daniel Silhavy
+
+### dash.js 4.1.0
+* Prepare RC between 17.9 - 22.9, release before end of September
+
+#### Already merged
+* Improved period transition logic/ DASHHandler logic: https://github.com/Dash-Industry-Forum/dash.js/pull/3727
+  * Use information about total number of segments in addition to "simply" checking if the buffer matches the period boundaries.
+  * Use information about upcoming periods to decide when a period is completely buffered
+* Buffer robustness: https://github.com/Dash-Industry-Forum/dash.js/pull/3743
+  * Catch media decode errors, blacklist the segment that caused the error, reset MSE and Sourcebuffers and resume playback from where we left before the error. The broken segment is skipped (as it is blacklisted) and the resulting gap is handled by the GapController.
+* Enable low latency based on MPD parameters: https://github.com/Dash-Industry-Forum/dash.js/pull/3684
+  * Added a new settings flag "lowLatencyEnabledByManifest" with default value set to "true". If "@availabilityTimeComplete" is set to "false" the player will play in low latency mode.
+  * One minor problem: When the user does not set a live delay we start with the standard live delay of 4*segmentDuration. We need the liveDelay prior to identifying the right starting period and checking for the @availabilityTimeComplete attribute.
+* Add support for "@selectionPriority" attribute: https://github.com/Dash-Industry-Forum/dash.js/pull/3751
+  * Asked for official test vector: https://github.com/Dash-Industry-Forum/Test-Content/issues/8 
+* Custom callback function for initial track selection: https://github.com/Dash-Industry-Forum/dash.js/pull/3672
+  * Register your own function to select initial AdaptationSet 
+* CMCD fixes
+  * "nor" value needs to be relative to current segment url and URL encoded: https://github.com/Dash-Industry-Forum/dash.js/pull/3747
+* Fix a bug that lead to wrong calculation of start time in case of a client/server clock drift: https://github.com/Dash-Industry-Forum/dash.js/pull/3759
+* Fix reinit after reset() has been called: https://github.com/Dash-Industry-Forum/dash.js/pull/3735
+* Fix playback start on LG WebOS devices: https://github.com/Dash-Industry-Forum/dash.js/pull/3754
+  * Seeking only possible to positions which are already buffered
+  * Workaround can be disabled via settings flag "enableSeekDecorrelationFix" in case side effects are encountered
+* Minor bugfixes/improvements
+  * Trigger remaining events in EventController
+  * Ignore readystate when resetting the playbackrate
+  * Fix VTT example
+
+#### Work in progress
+* Improved settings handling: https://github.com/Dash-Industry-Forum/dash.js/pull/3688
+  * Distinguish between settings coming from the app and the player/MPD. App settings have a higher priority.
+  * In general: We should not overwrite settings that the application made in the player. 
+* Additional functional tests
+* Open PRs: 
+  * Fix: handle Emulation Prevention Bytes in CEA-608 parsing. 
+  * Fix seek to positions located in a gap
+
+#### Upcoming releases
+* Improve Throughput estimation 
+  * Related: CMCD mtp: https://github.com/Dash-Industry-Forum/dash.js/issues/3740
+  * New API: https://developer.mozilla.org/en-US/docs/Web/API/Resource_Timing_API/Using_the_Resource_Timing_API
+* ECCP support
+* Low latency improvements
+  * Potential new algorithms
+  * PRFT support
+  * Improved scheduling
+* New reference UI
+* CMCD improvements
+  * Whitelist
+  * Custom key/value pairs
+* MSE in webworkers
+
+#### Other discussion items
+* dash.js awards: Daniel sent out candidates and recommendations
+* BBC improved their player, still using dash.js: https://www.bbc.co.uk/blogs/internet/entries/65db5af7-1ec1-4ba5-9f09-4f3c5f632b03
+  * Align with them on prioritites an check for migration to dash.js 4.x 
 
 ## Minutes 19th August 2021
 
