@@ -18,6 +18,91 @@ In addition, most of communication is done through Slack in a more dynamic and a
 So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsites.net/). Community behind dash.js will be happy to attend any of your questions/concerns. 
 
 
+## Minutes 15th October 2021
+
+Participants: Will Law, Bertrand Berthelot, Daniel Silhavy
+
+### Version 4.1.0
+* Released on 24.9.2021
+* Release notes: https://github.com/Dash-Industry-Forum/dash.js/releases/tag/v4.1.0
+* Main changes
+  * Features & Improvements
+    * Optimize multiperiod prebuffering by improving logic to decide whether all segments of a period have been loaded
+    * Improve buffer robustness: Recover from media_decode errors
+    * Enable low latency mode based on MPD parameters (availabilityTimeComplete=false)
+    * Initial track selection
+      * Support for MPD @selectionPriority attribute
+      * Allow for registering a custom function to select the initial track
+    * Gaps
+      * In case of a seek into a gap: Try to find the closest segment to the target time and adjust the seek target accordingly
+      * Fix seeks right before a gap
+* Important bug fixes:
+  * Fix wrong timing calculation for client/server clock drift
+  * Fix initialization after reset has been called
+  * Fix transition from live to static
+  * Fix live playback on WebOS
+
+### Version 4.1.1
+* Release date: 12.11.2021
+* Milestone: https://github.com/Dash-Industry-Forum/dash.js/milestone/45
+* Improved XML parsing
+  * Either new lib: https://github.com/Dash-Industry-Forum/dash.js/pull/3412
+  * or update existing library. We are using an outdates version of x2js: Version 1.20 vs. 3.2.3
+* ABR/ Throughput estimation improvements: https://github.com/Dash-Industry-Forum/dash.js/pull/3776
+  * Currently refactoring and cleaning the code to improve structure: HTTPLoader, XHRLoader, FetchLoader, Throughput History
+  * Next:
+    * Addition of other W3C APIs https://developer.mozilla.org/en-US/docs/Web/API/Resource_Timing_API/Using_the_Resource_Timing_API 
+    * Add additional throughput estimation options
+      * Harmonic mean
+      * Weighted arithmetic mean
+      * tbd: identify other means
+      * Switching down / up: Take the buffer into account, extrapolate last throughput compared to buffer level
+      * Different APIs for the different mean calculation
+    * Test ABR algorithms with different trajectories and new throughput estimation options
+* Improved settings
+  * Distinguish between app, MPD and default player settings: https://github.com/Dash-Industry-Forum/dash.js/pull/3688
+* Additional functional tests
+  * Buffer cleanup/pruning: https://github.com/Dash-Industry-Forum/dash.js/pull/3729 
+  * Initial quality: https://github.com/Dash-Industry-Forum/dash.js/pull/3700
+  * Thumbnails: https://github.com/Dash-Industry-Forum/dash.js/pull/3708
+* Bugfixes/Improvements
+  * Avoid creating multiple instances of HTTPLoader: https://github.com/Dash-Industry-Forum/dash.js/pull/3779
+  * MSS: Do not update manifest if already updating at tracks switching for live streams: https://github.com/Dash-Industry-  
+   Forum/dash.js/pull/3780
+  * Fix exception in GapController: https://github.com/Dash-Industry-Forum/dash.js/commit/a2b96237861154434dcb8bb572d8563c1437a1f4
+  * Fix error when setting scheduleWhilePaused=false: https://github.com/Dash-Industry-Forum/dash.js/pull/3785
+  * Fix issue on track selection: https://github.com/Dash-Industry-Forum/dash.js/pull/3783
+ 
+
+### Upcoming versions
+* MSE in webworkers
+  * Potentially give feedback to Chris before TPAC (25th)
+* Enable low latency mode based on MPD parameters (availabilityTimeComplete=false)
+  * Check latency target and then enable accordingly
+* New reference UI
+* Link from current UI to the new UI
+* CMCD improvements: 
+  * mtp improvements: https://github.com/Dash-Industry-Forum/dash.js/issues/3761
+  * Custom key/value pairs & Whitelist: https://github.com/Dash-Industry-Forum/dash.js/issues/3740
+* ECCP support
+* Low latency improvements
+  * PRFT support 
+  * Potential new algorithms
+  * Improved scheduling
+* Virtual buffer for HbbTV
+  * Instead of having a virtual buffer download the segments previous to the "real" player start
+  * When player starts segments are coming from the cache
+
+### Other items
+* dash.js awards
+  * Presented during MMSys in Istanbul
+  * https://dashif.org/news/dash-js-award-2021/
+* codem-isoboxer dependency moved
+  * https://github.com/Dash-Industry-Forum/codem-isoboxer
+  * Thanks to madebyhiro.com and @tieleman, Dean Janssen and Niels Sondervan 
+* IBC
+  * Who is attending? Meet for a coffee?
+
 ## Minutes 10th September 2021
 
 Participants: Will Law, Daniel Silhavy
