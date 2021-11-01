@@ -97,6 +97,21 @@ Note: dash.js prioritizes the license server urls in the following order:
 2. URL provided via the MPD
 3. URL provided via pssh
 
+## Ignoring init data from the PSSH
+By default, dash.js listens to `needkey` and `encrypted` events thrown by the EME. In case the init data has changed a new key session is created and a license request is triggered. In order to ignore init data coming from init and media segments the settings object needs to be adjusted:
+
+````javascript
+player.updateSettings(
+  {
+    streaming: {
+        protection: {
+          ignoreEmeEncryptedEvent: true
+        }
+    }
+  }
+)
+````
+
 ## Modifying the license payload
 In addition, dash.js allows the modification of the license request payload and the license response body.
 
