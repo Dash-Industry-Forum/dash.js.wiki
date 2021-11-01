@@ -77,6 +77,25 @@ const protData = {
 player.setProtectionData(protData)
 ```
 
+## Licenser server url via MPD
+DRM systems generally use the concept of license requests as the mechanism for obtaining content keys and associated usage constraints. For DRM systems that use this concept, one or more dashif:Laurl elements may be present under the ContentProtection descriptor, with the value of the element being the URL to send license requests to. . An example looks the following:
+
+````xml
+<ContentProtection
+	schemeIdUri="urn:uuid:d0ee2730-09b5-459f-8452-200e52b37567"
+	value="FirstDRM 2.0">
+	<cenc:pssh>
+		YmFzZTY0IGVuY29kZWQgY29udGVudHMgb2YgkXBzc2iSIGJveCB3aXRoIHRoaXMgU3lzdGVtSUQ=
+	</cenc:pssh>
+	<dashif:Authzurl>https://example.com/tenants/5341/authorize</dashif:Authzurl>
+	<dashif:Laurl>https://example.com/AcquireLicense</dashif:Laurl>
+</ContentProtection>
+````
+
+Note: dash.js prioritizes the license server urls in the following order:
+1. URL provided via the the API
+2. URL provided via the MPD
+3. URL provided via pssh
 
 ## Modifying the license payload
 In addition, dash.js allows the modification of the license request payload and the license response body.
