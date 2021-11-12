@@ -11,11 +11,96 @@ Meeting link:
 * Password:p6vXBcNx523
 * Occurs the second Thursday of every month effective Thursday, February 13, 2020 from 5:00 PM to 6:00 PM, Berlin (Germany) timezone. 
 
-* **Next call: Thursday, November 11th 05:00pm - 06:00pm CEST**
+* **Next call: Thursday, December 12th 05:00pm - 06:00pm CEST**
 
 ### Slack
 In addition, most of communication is done through Slack in a more dynamic and agile way.
 So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsites.net/). Community behind dash.js will be happy to attend any of your questions/concerns. 
+
+## Minutes 11th November 2021
+
+Participants: Will Law, David Eisenbacher, Daniel Silhavy
+
+### Version 4.1.1
+* RC freeze: 19.11.2021
+* Might increase version number to 4.2.0 instead of 4.1.1 because not a simple bugfix release
+* Milestone: https://github.com/Dash-Industry-Forum/dash.js/milestone/45
+* Shifted priorities based on user requests and issues. Mainly a bugfix release with some new DRM features
+#### DRM
+* Closed
+  * See https://github.com/Dash-Industry-Forum/dash.js/pull/3793 , based on latest DASH-IF IOP V5 Part 6
+  * Add promises if possible to control async functions. The previous usage of events was messy, made the content hard to maintain and was not required for most of the functions (except for keymessage and needkey).
+  * Add ignoreEmeEncryptedEvent to ignore pssh from init and media segments, implements PlayReady PSSH/PRO from Manifest instead of MPD #3423
+  * Implement License server via MPD tags #3801
+  * Removed call to protectionModel.requestKeySystemAccess in case a new key session is created after the keysystem has already been selected.
+  * Clear and update mediaInfo in ProtectionController after each MPD update
+  * Updated https://github.com/Dash-Industry-Forum/dash.js/wiki/Digital-Rights-Management-(DRM)-and-license-acquisition
+* Open
+  * Refactor protection and fix key rotation: https://github.com/Dash-Industry-Forum/dash.js/pull/3805
+  * Verify ECCP support
+  * Potential improvement: Failback URL, when original url failed
+
+#### Closed Bugfixes/Improvements
+* Add example for fastswitch: https://github.com/Dash-Industry-Forum/dash.js/commit/2b3976b23a08f868368907f3a28ec4e24d0d8d80 
+* Disable UTC sync via settings flag: https://github.com/Dash-Industry-Forum/dash.js/pull/3802 
+* Avoid uncaught exception on SourceBuffer.abort() https://github.com/Dash-Industry-Forum/dash.js/pull/3799 
+* Add warning to DRM samples in case http is used: https://github.com/Dash-Industry-Forum/dash.js/commit/0d1a4c368cdcfa756be27a8274871c5693455338
+* Fix issue in WebVTT tracks: https://github.com/Dash-Industry-Forum/dash.js/pull/3791 
+* Fix seeking to 0: https://github.com/Dash-Industry-Forum/dash.js/pull/3789 
+* Avoid creating multiple instances of HTTPLoader: https://github.com/Dash-Industry-Forum/dash.js/pull/3779
+* MSS: Do not update manifest if already updating at tracks switching for live streams: https://github.com/Dash-Industry-Forum/dash.js/pull/3780
+* Fix exception in GapController: https://github.com/Dash-Industry-Forum/dash.js/commit/a2b96237861154434dcb8bb572d8563c1437a1f4
+* Fix error when setting scheduleWhilePaused=false: https://github.com/Dash-Industry-Forum/dash.js/pull/3785
+* Fix issue on track selection: https://github.com/Dash-Industry-Forum/dash.js/pull/3783
+
+#### Other interesting issues
+* Multiperiod HbbTV test suite: https://github.com/Dash-Industry-Forum/dash.js/issues/3800 . Might improve error handling
+* When seeking to position where's a gap - stream freeze: https://github.com/Dash-Industry-Forum/dash.js/issues/3808 . Waiting for feedback should work when setting right config flag.
+
+### Version 4.2.0
+* Improved XML parsing
+  * Either new lib: https://github.com/Dash-Industry-Forum/dash.js/pull/3412
+or update existing library. We are using an outdates version of x2js: Version 1.20 vs. 3.2.3
+* ABR/ Throughput estimation improvements: https://github.com/Dash-Industry-Forum/dash.js/pull/3776
+  * Currently refactoring and cleaning the code to improve structure: HTTPLoader, XHRLoader, FetchLoader, Throughput History
+  * Next:
+    * Addition of other W3C APIs https://developer.mozilla.org/en-US/docs/Web/API/Resource_Timing_API/Using_the_Resource_Timing_API 
+    * Add additional throughput estimation options
+    * Harmonic mean
+    * tbd: identify other means
+  * Switching down / up: Take the buffer into account, extrapolate last throughput compared to buffer level
+  * Different APIs for the different mean calculation
+  * Test ABR algorithms with different trajectories and new throughput estimation options
+* CMCD enhancements
+  * mtp field not sent as an aggregated throughput value: https://github.com/Dash-Industry-Forum/dash.js/issues/3740
+  * Support for whitelist and custom key/value pairs : https://github.com/Dash-Industry-Forum/dash.js/issues/3761
+
+### Upcoming versions
+* MSE in webworkers
+  * WiP
+* New reference UI
+  * Link from current UI to the new UI
+  * Higher priority than webworker
+* CMCD improvements: 
+  * mtp improvements: https://github.com/Dash-Industry-Forum/dash.js/issues/3761
+  * Custom key/value pairs & Whitelist: https://github.com/Dash-Industry-Forum/dash.js/issues/3740
+* Low latency improvements
+  * PRFT support 
+  * Potential new algorithms
+  * Improved scheduling
+* Virtual buffer for HbbTV
+  * Instead of having a virtual buffer download the segments previous to the "real" player start
+  * When player starts segments are coming from the cache
+* Improved settings
+  * Distinguish between app, MPD and default player settings: https://github.com/Dash-Industry-Forum/dash.js/pull/3688
+* Thumbnail fixes: https://github.com/Dash-Industry-Forum/dash.js/issues/3795
+
+### Other items
+* codem-isoboxer dependency moved https://github.com/Dash-Industry-Forum/codem-isoboxer
+  * Thanks to madebyhiro.com and @tieleman, Dean Janssen and Niels Sondervan 
+  * How do we maintain this ideally
+* IBC
+  * DASH-IF Party: At Café de Jaren, Nieuwe Doelenstraat 20-22, 1012 CP Amsterdam, from 18h30 – 21:00 on Sunday Dec 5th. Entry with EventBrite pre-registration only
 
 
 ## Minutes 15th October 2021
