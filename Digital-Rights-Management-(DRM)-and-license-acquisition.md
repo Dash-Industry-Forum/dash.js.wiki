@@ -77,6 +77,17 @@ const protData = {
 player.setProtectionData(protData)
 ```
 
+## Robustness levels (Hard- & Software DRM)
+Some DRM systems like Widevine require specific robustness levels to enable L1-L3 DRM playback. The robustness level can be set as part of the protection data in the following way: 
+````javascript
+"protData": {
+    "com.widevine.alpha": {
+          "serverURL": "https://drm-widevine-licensing.axtest.net/AcquireLicense",
+           "audioRobustness": "SW_SECURE_CRYPTO",
+           "videoRobustness": "HW_SECURE_ALL"
+  }
+}
+````
 ## Licenser server url via MPD
 DRM systems generally use the concept of license requests as the mechanism for obtaining content keys and associated usage constraints. For DRM systems that use this concept, one or more `dashif:Laurl` elements may be present under the ContentProtection descriptor, with the value of the element being the URL to send license requests to. An example looks the following:
 
