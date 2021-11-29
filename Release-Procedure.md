@@ -1,6 +1,6 @@
 Release Eng - Dan Sparacio & Will Law @ Akamai
 
-# Dash.js Release Procedure
+# dash.js Release Procedure
 ##### **Pre-release: (Post Code Freeze Date)**
 * Update version numbers in Version.js, Package.json
 * Create a new release candidate for all changes pulled into development (even if they are minor).  
