@@ -3,10 +3,10 @@
 * [Join #dashjs on Slack!](https://join.slack.com/t/dashif/shared_invite/zt-egme869x-JH~UPUuLoKJB26fw7wj3Gg)
 
 ### Documentation
-* [Dash.js API Docs](http://cdn.dashjs.org/latest/jsdoc/index.html)
+* [dash.js API Docs](http://cdn.dashjs.org/latest/jsdoc/index.html)
 * [FAQ](https://github.com/Dash-Industry-Forum/dash.js/wiki/FAQ)
-* [How to Release Dash.js](https://github.com/Dash-Industry-Forum/dash.js/wiki/release-procedure)
-* [Dash.js 4.0 Migration Doc](https://github.com/Dash-Industry-Forum/dash.js/wiki/Migration-to-dash.js-4.0)
+* [How to Release dash.js](https://github.com/Dash-Industry-Forum/dash.js/wiki/release-procedure)
+* [dash.js 4.0 Migration Doc](https://github.com/Dash-Industry-Forum/dash.js/wiki/Migration-to-dash.js-4.0)
 
 ### Tutorials
 * [Low latency streaming](https://github.com/Dash-Industry-Forum/dash.js/wiki/Low-Latency-streaming)
