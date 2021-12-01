@@ -29,7 +29,7 @@ if ((!videoElement || videoElement.onencrypted !== undefined) &&
 }
 ```
 
-## Licenser server settings
+## License server settings
 In order to specify the license server for a specific key system dash.js defines the following API:
 
 ```javascript
@@ -88,7 +88,7 @@ Some DRM systems like Widevine require specific robustness levels to enable L1-L
   }
 }
 ````
-## Licenser server url via MPD
+## License server url via MPD
 DRM systems generally use the concept of license requests as the mechanism for obtaining content keys and associated usage constraints. For DRM systems that use this concept, one or more `dashif:Laurl` elements may be present under the ContentProtection descriptor, with the value of the element being the URL to send license requests to. An example looks the following:
 
 ````xml
