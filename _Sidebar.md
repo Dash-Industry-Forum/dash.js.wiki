@@ -22,7 +22,7 @@ View the latest [sample players and example implementations](http://reference.da
 
 ### Meeting Minutes
 * [2021](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-Minutes-2021)
-* [Before 2021](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-Minutes)
+* [Before 2021](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-minutes-before-2021)
 
 ### Background Info
 * [How to create DASH manifests](https://github.com/Dash-Industry-Forum/dash.js/wiki/How-to-create-DASH-manifests)
