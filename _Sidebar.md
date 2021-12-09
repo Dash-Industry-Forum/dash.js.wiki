@@ -20,7 +20,7 @@ View the latest [sample players and example implementations](http://reference.da
 ### Minimum Test vectors
 * [Smoke test files](https://github.com/Dash-Industry-Forum/dash.js/wiki/Minimum-Test-Vectors-each-PR-should-not-break)
 
-### Meeting Minutes
+### Monthly Call
 * [Logistics and information](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-Minutes)
 * [2021](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-Minutes-2021)
 * [Before 2021](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-minutes-before-2021)
