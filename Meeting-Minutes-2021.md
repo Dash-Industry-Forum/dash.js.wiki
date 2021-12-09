@@ -1,3 +1,73 @@
+## Minutes 9th December 2021
+
+Participants: Will Law, Bertrand Berthelot, Nicolas Weil, Daniel Silhavy
+
+### Version 4.2.0
+* Released on 30.11.2012
+* Release notes: https://github.com/Dash-Industry-Forum/dash.js/releases/tag/v4.2.0
+* Milestone: https://github.com/Dash-Industry-Forum/dash.js/milestone/45
+* Shifted priorities based on user requests and issues. Mainly a bugfix release with some new DRM features
+
+### Version 4.2.1
+* Plan: Small bugfix release before Christmas
+
+#### Closed issues
+* Wait for video element ready state to change to HAVE_METADATA before triggering STREAM_INITIALIZED
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3824
+* New test streams from Axinom
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3803
+* Fix autoplay parameter provided via url parameter to the reference UI
+  * https://github.com/Dash-Industry-Forum/dash.js/issues/3826
+* Fix seek 0 for cases in which there is no valid segment defined at position 0 (gap)
+  * https://github.com/Dash-Industry-Forum/dash.js/issues/3808
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3823
+
+#### Open
+* Latency attributes from the MPD shall be used if no specific scheme_id_uri is defined in the ServiceDescriptor element. Currently only applied if set to "urn:dvb:dash:lowlatency:scope:2019"
+* Move catchup functionality to separate CatchupController to reduce logic in PlaybackController.
+* Improve catchup logic, see slides: https://members.dashif.org/wg/dash_js/document/4644 
+  * Daniel to prepare an overview and check with DASH-IF Live TF
+  * Will: Always apply catchup mechanism and remove minDrift attribute
+* Move ServiceDescription functionality to separate ServiceDescriptionController to reduce logic in PlaybackController
+  * (Support for ServiceDescriptor types: OperatingQuality and OperatingBandwidth)
+* Preserve CDATA on manifest parsing and expose Dash events
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3811
+* Check segment retry logic for CDN errors
+  * https://github.com/Dash-Industry-Forum/dash.js/issues/3334
+* #t=0 anchor link no longer starts playback of live stream automatically if "calcFromSegmentTimeline" set to true
+  * https://github.com/Dash-Industry-Forum/dash.js/issues/3813
+* Check all reference streams in the list. The non DASH-IF ones
+
+### Upcoming versions
+* Improved XML parsing
+  * Either new lib: https://github.com/Dash-Industry-Forum/dash.js/pull/3412 or update existing library. We are using an outdates version of x2js: Version 1.20 vs. 3.2.3
+* ABR/ Throughput estimation improvements: https://github.com/Dash-Industry-Forum/dash.js/pull/3776
+  * Currently refactoring and cleaning the code to improve structure: HTTPLoader, XHRLoader, FetchLoader, Throughput History
+  * Next:
+    * Addition of other W3C APIs https://developer.mozilla.org/en-US/docs/Web/API/Resource_Timing_API/Using_the_Resource_Timing_API 
+    * Add additional throughput estimation options Harmonic mean, tbd: identify other means
+      * Switching down / up: Take the buffer into account, extrapolate last throughput compared to buffer level
+      * Different APIs for the different mean calculation
+    * Test ABR algorithms with different trajectories and new throughput estimation options
+* CMCD enhancements
+  * mtp field not sent as an aggregated throughput value: https://github.com/Dash-Industry-Forum/dash.js/issues/3740
+  * Support for whitelist and custom key/value pairs : https://github.com/Dash-Industry-Forum/dash.js/issues/3761
+* MSE in webworkers
+* New reference UI
+  * Link from current UI to the new UI
+  * Higher priority than webworker
+* Low latency improvements
+  * PRFT support 
+  * Potential new algorithms
+  * Improved scheduling
+* Virtual buffer for HbbTV
+  * Instead of having a virtual buffer download the segments previous to the "real" player start
+  * When player starts segments are coming from the cache
+* Improved settings
+  * Distinguish between app, MPD and default player settings: https://github.com/Dash-Industry-Forum/dash.js/pull/3688
+* Thumbnail fixes: https://github.com/Dash-Industry-Forum/dash.js/issues/3795
+* Other items
+
 ## Minutes 11th November 2021
 
 Participants: Will Law, David Eisenbacher, Daniel Silhavy
