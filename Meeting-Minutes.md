@@ -1,6 +1,8 @@
 ## Monthly Call
 We have decided to have a monthly call to coordinate all the ongoing activities in dash.js and highlight potential features and issues which are relevant for the upcoming sprints. 
 
+**Next call: Thursday, December 9th 05:00pm - 06:00pm CET**
+
 ### Meeting notes
 * [2021](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-Minutes-2021)
 * [Before 2021](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-minutes-before-2021)
@@ -14,8 +16,6 @@ Meeting link:
 * Meeting number:2557 611 0549
 * Password:p6vXBcNx523
 * Occurs the second Thursday of every month effective Thursday, February 13, 2020 from 5:00 PM to 6:00 PM, Berlin (Germany) timezone. 
-
-* **Next call: Thursday, December 9th 05:00pm - 06:00pm CET**
 
 ### Slack
 In addition, most of communication is done through Slack in a more dynamic and agile way.
