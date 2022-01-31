@@ -77,6 +77,34 @@ const protData = {
 player.setProtectionData(protData)
 ```
 
+## Key System String - Priority
+In some cases, multiple key system strings map to the same uuid/schemeIdUri of a key system. As an example, multiple platforms support the call to `requestMediaKeySystemAccess` for the Playready DRM system using the system strings `com.microsoft.playready` and `com.microsoft.playready.recommendation`. A detailed explanation is given [here](https://github.com/Dash-Industry-Forum/dash.js/issues/3852#issuecomment-1020455199) and [here](https://github.com/Dash-Industry-Forum/dash.js/issues/3852#issuecomment-1020301841).  
+
+dash.js allows the application to define a system string priority for each key system as part of the protection data: 
+
+````javascript
+var protData = {
+  'com.widevine.alpha': {
+    'serverURL': 'https://drm-widevine-licensing.axtest.net/AcquireLicense',
+    'systemStringPriority': [
+      'com.widevine.something',
+      'com.widevine.alpha'
+    ]
+  },
+  'com.microsoft.playready': {
+    'serverURL': 'https://drm-playready-licensing.axtest.net/AcquireLicense',
+    'systemStringPriority': [
+      'com.microsoft.playready.something',
+      'com.microsoft.playready.recommendation',
+      'com.microsoft.playready.hardware',
+      'com.microsoft.playready'
+    ]
+  }
+};
+````
+
+An example can be found in the [sample section](https://reference.dashif.org/dash.js/nightly/samples/drm/system-string-priority.html).
+
 ## Robustness levels (Hard- & Software DRM)
 Some DRM systems like Widevine require specific robustness levels to enable L1-L3 DRM playback. The robustness level can be set as part of the protection data in the following way: 
 ````javascript
