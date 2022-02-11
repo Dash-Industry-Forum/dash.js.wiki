@@ -4,6 +4,7 @@ We have decided to have a monthly call to coordinate all the ongoing activities 
 **Next call: Thursday, February 10th 05:00pm - 06:00pm CET**
 
 ### Meeting notes
+* [2022](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-minutes-2022)
 * [2021](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-Minutes-2021)
 * [Before 2021](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-minutes-before-2021)
 
