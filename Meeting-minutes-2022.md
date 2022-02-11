@@ -1,3 +1,93 @@
+## Minutes 10th Feb 2022
+Participants: Ali Begen, Nabajeet Barman, Will Law, Daniel Silhavy
+
+### Version 4.2.2 or 4.3.0
+* RC date set to 11th February
+* Milestone: https://github.com/Dash-Industry-Forum/dash.js/milestone/47
+
+#### Closed
+* Throw new error in case of invalid settings
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3843
+* Fix live seeking for embedded devices on which we can't set video element time at unavailable range in audio AND video buffers.   
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3837
+* Load the last remaining segment when the user seeks to end
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3847
+*This PR fixes a memory leak for inline events without id, presentation time and duration.
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3851
+* Add support for multiple system strings for a single key system
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3859
+* Additional bugfixes
+  * Exclude text StreamProcessor when checking buffer level for initial playback
+    * https://github.com/Dash-Industry-Forum/dash.js/pull/3857
+  * Set default fragment request timeout to 10 seconds
+    * Might need to change this to a lower value in case there is no response at all 
+    * https://github.com/Dash-Industry-Forum/dash.js/commit/13a8c23a5ce48f2b07a71191cb4cacebf24a7935
+  * Improve special character escaping in CMCD string values
+    * https://github.com/Dash-Industry-Forum/dash.js/pull/3866
+  * Add types definition for custom initial track selection function
+    * https://github.com/Dash-Industry-Forum/dash.js/pull/3867
+  * Fix issue in GapController when reset playback
+    * https://github.com/Dash-Industry-Forum/dash.js/pull/3868
+  * Fix issue after a track switch if enableSeekDecorrelationFix is enabled
+    * https://github.com/Dash-Industry-Forum/dash.js/pull/3874
+  * Fix VideoModel currentTime and seeking
+    * https://github.com/Dash-Industry-Forum/dash.js/pull/3872
+
+#### In Progress
+* Service Description and Catchup logic
+  * See presentation: https://members.dashif.org/wg/dash_js/document/4644
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3831
+    * Already changed > 40 files, probably move to next release
+  * Catchup logic
+    * Moved to separate controller class: CatchupController, reduces size of PlaybackController
+    * Cleaned up the existing code.
+    * Discussed with DASH-IF
+      * Decided to remove minDrift
+    * Daniel decided to also remove
+      * enableLowLatency flag. Should be enabled automatically and handled internally in the player
+      * catchup mode can be deactivated using the "enableCatchup" setting
+      * Single point of live delay calculation. Right now two parts where liveDelay is calculated: playbackController and mediaplayerModel
+    * Discussion items
+      * When to automatically enable/disable catchup?
+        * Suggestion: Enable once at playback start for low latency stream. If a user seeks disable it in the application not in the player. The logic when to enable/disable can then be controlled by the application
+        * Remove threshold parameter from settings
+        * @Daniel: Collect all the different combinations and make a suggestion
+  * Service Description
+    * Moved to separate controller class: ServiceDescriptionController, reduces size of PlaybackController
+    * Changed code architecture to easily distinguish between different DASH profiles. For instance, apply different default settings for min/max catchup drift parameters for DVB-DASH vs. other profiles.
+    * Added support for <OperatingBandwidth>, using "minBitrate", "maxBitrate" and "initialBitrate" of settings objects
+    * Skipped OperatingQuality because we do not support @qualityRanking attribute of Representation yet. Should we add this as well? We would be feature complete regarding the ServiceDescription elements defined in Annex K of 23009-1. Requires changes in the ABRController and possible other classes.
+      * @qualityRanking: specifies a quality ranking of the Representation relative to other Representations in the same Adaptation Set. Lower values represent higher quality content.
+      * Test vectors required, ignore for now
+  * Reference UI
+    * Adding "export settings" function to the current reference UI since new UI is delayed.
+    * https://github.com/Dash-Industry-Forum/dash.js/pull/3865
+  * Improved functional tests. Account for timeouts in browserstack by splitting the tests into different jobs.
+    * https://github.com/Dash-Industry-Forum/dash.js/pull/3870
+
+#### Upcoming versions
+* See dash.js roadmap planning
+  * https://github.com/Dash-Industry-Forum/dash.js/discussions/3863
+* CMSD
+  * Throughput estimate from server
+    * Ali + team has some code available
+      * Open source Nginx implementation
+      * Unified: Packager/Origin
+      * Akamai: CDN
+      * dash.js: Client
+  * Dispatch information to application
+   * Select starting bitrate
+
+#### Other items
+* Work on LiveSim might continue, Ali has a student interested in doing some work
+* Ali, May
+  * Throughput calculation problems with 4.2.1?
+* dash.js awards
+  * @Daniel: Send email to DASH-IF 
+* MWS dash.js face to face
+  * Pick a time slot
+  * Maybe start 14:00 - 18:00 or similar
+
 ## Minutes 14th Jan 2022
 
 Participants: Ali Begen, Will Law, Daniel Silhavy
