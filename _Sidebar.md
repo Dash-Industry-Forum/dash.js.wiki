@@ -22,6 +22,7 @@ View the latest [sample players and example implementations](http://reference.da
 
 ### Monthly Call
 * [Logistics and information](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-Minutes)
+* [2022](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-Minutes-2022)
 * [2021](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-Minutes-2021)
 * [Before 2021](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-minutes-before-2021)
 
