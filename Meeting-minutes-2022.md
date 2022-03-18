@@ -1,3 +1,98 @@
+## Minutes 18th March 2022
+Participants: Will Law, Nabajeet Barman, Ali Begen, Michael Dolan, Stephan Schreiner, Matthew Juggins, KV Pasupuleti, Daniel Silhavy
+
+### Version 4.3.0
+* Released on 25th February
+* Milestone: https://github.com/Dash-Industry-Forum/dash.js/milestone/47
+* Release: https://github.com/Dash-Industry-Forum/dash.js/releases/tag/v4.3.0
+
+#### Main changes
+
+##### Features
+* Add support for multiple system strings for a single key system, e.g "com.microsoft.playready.recommendation" and "com.microsoft.playready" for the Playready DRM
+* Add an "export settings" feature to reference UI to share all settings via a generated URL
+
+##### Improvements
+* Fix live seeking for embedded devices on which we can't set video element time at unavailable range in audio AND video buffers
+* Solve situations in which there is a gap at the start of a period in a dynamic MPD with <SegmentTimeline>.
+
+##### Bugfixes
+* Fix calculation of thumbnail timestamps for SegmentTimeline
+* Load the last remaining segment when the user seeks to the very end currentTime = duration
+
+### Version 4.3.1 or 4.4.0
+* RC date set to 15th April 
+* Milestone: https://github.com/Dash-Industry-Forum/dash.js/milestone/48
+
+#### In Progress
+* Service Description and Catchup logic
+* See presentation: https://members.dashif.org/wg/dash_js/document/4644
+* https://github.com/Dash-Industry-Forum/dash.js/pull/3831
+* Catchup logic
+  * Moved to separate controller class: CatchupController, reduces size of PlaybackController
+  * Cleaned up the existing code.
+  * Discussed with DASH-IF
+    * Decided to remove minDrift
+  * Catchup mode can be deactivated using the "enableCatchup" setting
+  * Single point of live delay calculation. Right now two parts where liveDelay is calculated: playbackController and mediaplayerModel
+  * Discussion items
+    * When to automatically enable/disable catchup?
+      * Suggestion: Enable once at playback start for low latency stream. If a user seeks disable it in the application not in the player. The logic when to enable/disable can then be controlled by the application
+      * Remove threshold parameter from settings
+      * @Daniel: Collect all the different combinations and make a suggestion
+    * enableLowLatency flag. Should be enabled automatically and handled internally in the player
+      * Do we need a flag to disable chunk appending mode for incompatible MSE implementations?
+  * Service Description
+    * Moved to separate controller class: ServiceDescriptionController, reduces size of PlaybackController
+    * Changed code architecture to easily distinguish between different DASH profiles. For instance, apply different default settings for min/max catchup drift parameters for DVB-DASH vs. other profiles.
+    * Added support for <OperatingBandwidth>, using "minBitrate", "maxBitrate" and "initialBitrate" of settings objects
+* Lots of great new pull requests
+  * Producer Reference Time - Adds calculation of liveDelay described in TS 103 285 Clause 10.20.4
+    * https://github.com/Dash-Industry-Forum/dash.js/pull/3895
+    * Questions / Comments
+      * Teststreams available?
+        * Matt: To check if streams can be make available
+      * Support for parsing of prft boxes from media segments?
+        * Matt: Currently not supported 
+      * We can use the PR #3831 from above to apply this for the DVB DASH profile
+  * CMCD whitelist
+    * https://github.com/Dash-Industry-Forum/dash.js/pull/3893
+  * Bugfixes/Improvements
+    * Fix BOLA rule on track switch - empty audio buffer can lead to switch to lowest video quality
+      * https://github.com/Dash-Industry-Forum/dash.js/pull/3884
+    * Remove non-standard t metric from HttpList 
+      * https://github.com/Dash-Industry-Forum/dash.js/pull/3883
+    * Gap jumping on Samsung devices
+      * https://github.com/Dash-Industry-Forum/dash.js/pull/3887
+    * Long duration playback on Samsung - Playback stalling
+      * https://github.com/Dash-Industry-Forum/dash.js/pull/3888
+    * DVB Metrics reporting "withCredentials"
+      * https://github.com/Dash-Industry-Forum/dash.js/pull/3898
+      * withCredentials: indicates whether or not cross-site Access-Control requests should be made using credentials such as cookies, authorization headers or TLS client certificates
+    * Update manifest url without re-initializing the player
+      * https://github.com/Dash-Industry-Forum/dash.js/pull/3900
+      * Background:  Refresh CDN token on the manifest URL
+    * Fix concurrent internal seeks
+      * https://github.com/Dash-Industry-Forum/dash.js/pull/3903
+
+#### Upcoming versions
+* See dash.js roadmap planning
+  * https://github.com/Dash-Industry-Forum/dash.js/discussions/3863
+
+#### Other items
+* Finding optimal latency target
+* Mike - Problems with specific streams
+  * IMSC1
+    * Error in conformance server, can not download MPD 
+    * @Daniel: To check MPD
+* dash.js awards
+  * @Daniel: Send email to DASH-IF 
+* MWS dash.js face to face
+  * 20th June : 13:00 - 18:00 
+* MHV Video dash.js presentation
+  * Add link here when recordings available
+
+
 ## Minutes 10th Feb 2022
 Participants: Ali Begen, Nabajeet Barman, Will Law, Daniel Silhavy
 
