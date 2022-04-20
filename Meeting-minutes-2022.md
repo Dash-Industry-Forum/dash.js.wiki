@@ -1,3 +1,99 @@
+## Minutes 14th April 2022
+
+Participants: Ali Begen, Nabajeet Barman, Will Law, Daniel Silhavy
+
+### Version  4.4.0
+* RC date set to 22nd April to finalize some open PRs
+* Extended testing period due to changes in numerous classes
+* Milestone: https://github.com/Dash-Industry-Forum/dash.js/milestone/48
+
+#### Closed
+* Service Description and Catchup logic
+  * Changed 62 files, extend RC testing period to two weeks: https://github.com/Dash-Industry-Forum/dash.js/pull/3831
+  * Move catchup logic to a separate `CatchupController` class
+  * Move ServiceDescription logic to a separate class `ServiceDescriptionController`
+  * Remove `minDrift`, always apply catchup logic if enabled. Catchup can explicitly be disabled in Settings.js
+    * Collect options and come back to DASH-IF
+  * Remove `enableLowLatency` from `Settings.js`. Switch to low latency mode internally based on MPD parameters `availabilityTimeComplete=false`
+    * Update documentation based on new features
+  * Do not overwrite `Settings.js` parameters when applying the ServiceDescription logic.
+  * Use `MediaPlayerModel` as a proxy between classes and Settings.js if additional logic needs to be applied and the settings can not be used 1:1
+  * Add new class `CustomParametersModel` to save all callback functions and additional parameters defined by the app
+  * Calculate the live latency at a central place `PlaybackController.computeAndSetLiveDelay`. Add notification to recalculate once settings are changed, see bullet below
+  * Add `DISPATCH_KEY_MAP` to `Settings.js` to trigger events once a specific setting is updated
+  * Fix minor bugs when applying catchup mechanism
+  * Added support for <OperatingBandwidth>, using "minBitrate", "maxBitrate" and "initialBitrate" of settings objects
+* CMCD whitelist
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3893
+  * Whitelist implemented and merged, custom key/value pairs as part of next release
+* Trigger event when AS is removed due to unsupported capabilities
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3910
+* ECP: JSON stringify the license request payload to Clearkey servers
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3894
+* Fix BOLA rule on track switch - empty audio buffer can lead to switch to lowest video quality
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3884
+* Remove non-standard t metric from HttpList 
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3883
+* DVB Metrics reporting "withCredentials"
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3898
+  * withCredentials: indicates whether or not cross-site Access-Control requests should be made using credentials such as cookies, authorization headers or TLS client certificates
+* Update manifest url without re-initializing the player
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3900
+  * Background:  Refresh CDN token on the manifest URL
+* Fix concurrent internal seeks
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3903
+
+#### In Progress
+* Reduce export settings url length
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3918
+* Playready UTF-8 vs UTF-16 encoded keymessage - Auto detection
+  * Derive license request headers and license request challenge from key message. Automatically detect if UTF-16 or UTF-8
+  * https://github.com/Dash-Industry-Forum/dash.js/issues/3899
+* Producer Reference Time - Adds calculation of liveDelay described in TS 103 285 Clause 10.20.4
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3895
+  * Discussion on the usage of the PRFT values. agreed on additional change to account for Latency@min values
+  * Rebase on top of current dev branch
+* Bugfixes/Improvements
+  * Gap jumping on Samsung devices
+    * https://github.com/Dash-Industry-Forum/dash.js/pull/3887
+  * Long duration playback on Samsung - Playback stalling
+    * https://github.com/Dash-Industry-Forum/dash.js/pull/3888
+  * Fix liniting errors - No consistent indent
+    * https://github.com/Dash-Industry-Forum/dash.js/pull/3921
+### Next release
+
+#### In Progress
+* Looking into throughput and ABR
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3776
+  * Implemented Resource Timing API for XHR
+    * https://developer.mozilla.org/en-US/docs/Web/API/Resource_Timing_API/Using_the_Resource_Timing_API
+    * Does not work for SegmentBase because no mapping to range, only to url
+      * Add query parameters to identify the urls, could match the range
+      * Could be used to tune default algorithm
+    * Add relevant headers to livesim
+    * Standard Akamai ll-livestream: https://cmafref.akamaized.net/cmaf/live-ull/2006350/akambr/out.mpd
+  * Found an issue with current XHR throughput calculation
+    * Progress event is used, "firstByteDate" is set to timestamp of first progress event. By then already some bytes have been received. The timestamp does not account for those bytes since firstByteDate is used as the starting timestamp. See slides for detailed explanation: https://members.dashif.org/wg/dash_js/document/4682
+    * Might be useful to calculate the values individual for all the parts
+    * Does XHR gets dispatched at specific time cadence of when buffer is filled
+  * Related issues
+    * Abandon request rule : https://github.com/Dash-Industry-Forum/dash.js/issues/3840
+    * Stability at high bitrates: https://github.com/Dash-Industry-Forum/dash.js/issues/3853
+    * CMCD mtp field: https://github.com/Dash-Industry-Forum/dash.js/issues/3740 
+    * Low latency throughput calculation: https://github.com/Dash-Industry-Forum/dash.js/issues/3538
+
+#### Other items
+* MWS dash.js face to face
+  * 20th June : 13:00 - 18:00 
+  * Registration open: https://www.eventbrite.com/e/dashjs-face-to-face-meeting-2022-tickets-311628327717
+  * Attend remotely?
+    * Keep it offline
+* DASH-IF f2f
+  * Advanced capabilities of DASH. How to advertise this?
+  * How to extend the environment/background (always the same people)
+* NPM download numbers: Latest version exceeds 3.2.2 and 2.9.3 for the first time --> Majority of the users on latest version
+
+
 ## Minutes 18th March 2022
 Participants: Will Law, Nabajeet Barman, Ali Begen, Michael Dolan, Stephan Schreiner, Matthew Juggins, KV Pasupuleti, Daniel Silhavy
 
