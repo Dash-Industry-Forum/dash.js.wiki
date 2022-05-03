@@ -40,20 +40,16 @@ So let’s assume we have 8 second segments and we are currently 3 seconds into 
 With CMAF chunks, on the other hand, we are able to play segment four before it is completely available. In the example above, we have CMAF chunks with a 1 second duration, which leads to eight chunks per segment. Let’s assume that only the first chunk contains an IDR frame and therefore we always need to start the playback from the beginning of a segment. Being three seconds into segment four leaves us with 3 seconds of latency. That’s much better than what we achieved with classic segments. We can also fast decode the first chunks and play even closer to the live edge [2].
 
 ## CMAF low latency streaming with dash.js
-dash.js supports CMAF low latency streaming since version 2.6.8. For that reason, multiple samples are available:
+dash.js supports CMAF low latency streaming since version 2.6.8. For that reason, a dedicated sample page is available:
 
-* [Basic example using Throughput and BOLA based ABR](http://reference.dashif.org/dash.js/nightly/samples/low-latency/index.html)
-* [Example using the L2ALL ABR algorithm](http://reference.dashif.org/dash.js/nightly/samples/low-latency/l2all_index.html)
-* [Example using the LoL+ ABR algorithm](http://reference.dashif.org/dash.js/nightly/samples/low-latency/lolp_index.html)
+* [Low latency sample page](https://reference.dashif.org/dash.js/nightly/samples/low-latency/testplayer/testplayer.html)
 
 ### dash.js configuration
 The following Sections below will give a detailed explanation on L2ALL and LoL+. Some parameters are valid for all low latency algorithms:
 
 Parameter | Description 
 --- | --- 
-lowLatencyEnabled | Enable low latency mode
 liveDelay | Lowering this value will lower latency but may decrease the player's ability to build a stable buffer. 
-minDrift | Minimum latency deviation allowed before activating catch-up mechanism. 
 maxDrift | Maximum latency deviation allowed before dash.js to do a seeking to live position
 playbackRate | Maximum catch-up rate, as a percentage, for low latency live streams.
 latencyThreshold | The maximum threshold for which live catch up is applied. For instance, if this value is set to 8 seconds, then live catchup is only applied if the current live latency is equal or below 8 seconds. The reason behind this parameter is to avoid an increase of the playback rate if the user seeks within the DVR window.
@@ -63,12 +59,10 @@ The corresponding API call looks the following:
 ```javascript
 player.updateSettings({
     streaming: {
-         lowLatencyEnabled: true, 
           delay: {
             liveDelay: 4
          },
          liveCatchup: {
-            minDrift: 0.02,
             maxDrift: 0,
             playbackRate: 0.5,
             latencyThreshold: 60    
@@ -76,6 +70,8 @@ player.updateSettings({
     }
 });
 ```
+
+
 
 Please check the [API documentation](http://cdn.dashjs.org/latest/jsdoc/module-Settings.html) for additional information.
 
@@ -291,20 +287,23 @@ player.updateSettings({
 When playing in low latency mode the client needs to maintain a consistent live edge allowing only small deviations compared to the target latency. 
 
 ### Maintaining a consistent live edge in dash.js
-In order to maintain a consistent live edge dash.js either adjusts the playback rate of the video (catchup mechanism), or performs a seek back to the live edge.
+In order to maintain a consistent live edge dash.js either adjusts the playback rate of the video (catchup mechanism), or performs a seek back to the live edge. The catchup behavior of dash.js based on the deviation compared to the target latency is depicted below:
+
+<img width="1076" alt="Bildschirmfoto 2022-05-03 um 10 35 34" src="https://user-images.githubusercontent.com/2427039/166425465-7734787e-8726-47b8-8f72-fe30572d91fe.png">
+
 
 #### Default catchup mechanism
 In order to determine whether the catchup mechanism should be enabled the following logic is applied:
 
 ```javascript
 function _defaultNeedToCatchUp(currentLiveLatency, liveDelay, liveCatchupLatencyThreshold, minDrift) {
-    try {
-        const latencyDrift = Math.abs(currentLiveLatency - liveDelay);
+  try {
+        const latencyDrift = Math.abs(_getLatencyDrift());
 
-        return latencyDrift > minDrift && (isNaN(liveCatchupLatencyThreshold) || currentLiveLatency <= liveCatchupLatencyThreshold);
-    } catch (e) {
+        return latencyDrift > 0;
+       } catch (e) {
         return false;
-    }
+        }
 }
 ```
 
@@ -357,13 +356,13 @@ The LoL+ based catchup mechanism follows the same principles as the default catc
 
 ```javascript
 function _lolpNeedToCatchUpCustom(currentLiveLatency, liveDelay, minDrift, currentBuffer, playbackBufferMin, liveCatchupLatencyThreshold) {
-    try {
-        const latencyDrift = Math.abs(currentLiveLatency - liveDelay);
+        try {
+            const latencyDrift = Math.abs(_getLatencyDrift());
 
-        return (isNaN(liveCatchupLatencyThreshold) || currentLiveLatency <= liveCatchupLatencyThreshold) && (latencyDrift > minDrift || currentBuffer < playbackBufferMin);
-    } catch (e) {
-        return false;
-    }
+            return latencyDrift > 0 || currentBuffer < playbackBufferMin;
+        } catch (e) {
+            return false;
+        }
 }
 ```
 Compared to the default catchup mechanism, the LoL+ based catchup check uses `playbackBufferMin`. If either the latency drift is larger than the minimum allowed drift `minDrift` or the current buffer length is smaller than the minimum buffer `playbackBufferMin` the catchup mode is activated. 
@@ -482,11 +481,13 @@ player.updateSettings({
 In addition, both catchup algorithms share a common logic to seek back to the live edge. If the latency delta exceeds the threshold defined in `maxDrift` the seek is performed:
 
 ```javascript
-if (settings.get().streaming.liveCatchup.maxDrift > 0 && !isLowLatencySeekingInProgress &&
-    deltaLatency > settings.get().streaming.liveCatchup.maxDrift) {
-    logger.info('Low Latency catchup mechanism. Latency too high, doing a seek to live point');
-    isLowLatencySeekingInProgress = true;
-    seekToLive();
+// we reached the maxDrift. Do a seek
+const maxDrift = mediaPlayerModel.getCatchupMaxDrift();
+if (!isNaN(maxDrift) && maxDrift > 0 &&
+    deltaLatency > maxDrift) {
+    logger.info('[CatchupController]: Low Latency catchup mechanism. Latency too high, doing a seek to live point');
+    isCatchupSeekInProgress = true;
+    _seekToLive();
 }
 ```
 
@@ -506,7 +507,7 @@ The modules can be found in the following files (as of dash.js v3.2):
 	`dash.js/src/streaming/rules/abr/lolp/LoLpRule.js` and
 	`LearningAbrController.js`
 2.	Playback speed control module:
-	`dash.js/src/streaming/controllers/PlaybackController.js`
+	`dash.js/src/streaming/controllers/CatchupController.js`
 3.	Throughput measurement module: 
 	`dash.js/src/streaming/net/FetchLoader.js`
 4.	QoE evaluation module:
@@ -521,8 +522,9 @@ How to enable each of the LoL+ modules:
 // Code snippet from the samples Section `lolp_index.html`
 player.updateSettings({
     streaming: {
-        stallThreshold: 0.05,    // used in BufferController for more accurate stall tracking in low-latency live streaming
-        lowLatencyEnabled: true,
+        buffer: {
+          stallThreshold: 0.05    // used in BufferController for more accurate stall tracking in low-latency live streaming
+        }
         abr: {
             useDefaultABRRules: true,
             ABRStrategy: 'abrLoLP',    // to enable LoLp bitrate selection module
@@ -544,7 +546,6 @@ An example for low latency streaming with LoL+ can be found [here](http://refere
 Parameter | Description | Recommended value
 --- | --- | ---
 liveDelay | Lowering this value will lower latency but may decrease the player's ability to build a stable buffer. Note that this value affects several dash.js components (in addition to the calculation of playback rate), such as deriving which segment to request based on deviation from the live edge. | 1.5s-2s
-minDrift | Minimum latency deviation allowed before activating catch-up mechanism. | 0.05s
 playbackRate | Maximum catch-up rate, as a percentage, for low latency live streams. | 0.3 (i.e., 0.7x-1.3x). 
 playbackBufferMin | Minimum buffer allowed before activating buffer-based playback speed control (in place of latency-based). | 0.5s
 
@@ -557,7 +558,6 @@ player.updateSettings({
             liveDelay: 2
          },
          liveCatchup: {
-            minDrift: 0.05,
             playbackRate: 0.3,
             playbackBufferMin: 0.5    
           }
@@ -642,7 +642,6 @@ How to enable L2A:
 ```javascript
 player.updateSettings({
     streaming: {
-        lowLatencyEnabled: true,
         abr: {
             useDefaultABRRules: true,
             ABRStrategy: 'abrL2A'    // to enable L2A bitrate selection module
