@@ -1,3 +1,84 @@
+## Meeting minutes 10.06.2022
+
+Participants: Stephan Schreiner, Ali Begen, Casey Occialini, Nabajeet, Nicolas Weil, Daniel Silhavy
+
+### Face to Face meeting
+* 20th June : 13:00 - 18:00 
+* Registration open: https://www.eventbrite.com/e/dashjs-face-to-face-meeting-2022-tickets-311628327717
+* Proposed agenda: https://github.com/Dash-Industry-Forum/dash.js/discussions/3912
+* Check remote participation
+* Currently 21 registrations
+* Stephan might have a discussion topic regarding audio, text processing, accessibility implementation in dash.js
+
+### 4.4.1 / 4.5.0 release
+Release date: tbd
+
+#### Minor issues
+
+##### Closed
+* Check for keyPairs in clearkeys object before updating the key session
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3939
+* Fix/clearkey from ref UI: Check for initData in protData before overwriting
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3942
+* Fix SegmentTimeline's segment getter from requested time
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3928
+
+##### Open
+* Invalid frames using videos at 29.97fps and Smooth Streaming
+  * https://github.com/Dash-Industry-Forum/dash.js/issues/3933
+
+#### Major issues
+
+##### In Progress
+* ABR testbed
+  * Collect test results of open-source players to test against
+  * Competing clients in same limited network
+* New documentation based on Github pages
+  * Current draft: https://github.com/dsilhavy/dashjs-jekyll-documentation 
+* Looking into throughput and ABR
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3776
+  * Fix for AbandonRequestRule: https://github.com/Dash-Industry-Forum/dash.js/pull/3944
+  * Implemented Resource Timing API for XHR
+    * https://developer.mozilla.org/en-US/docs/Web/API/Resource_Timing_API/Using_the_Resource_Timing_API
+  * Found an issue with current XHR throughput calculation
+    * Progress event is used, "firstByteDate" is set to timestamp of first progress event. By then already some bytes have been received. The timestamp does not account for those bytes since firstByteDate is used as the starting timestamp. See slides for detailed explanation: https://members.dashif.org/wg/dash_js/document/4682
+  * Currently, reworking code structure for throughput calculation and adding new calculation methods
+    * Split storing of traces and concrete calculation into ThroughputModel and ThroughputController classes 
+    * Harmonic mean (new), Arithmetic mean, Exponential Weighted Moving Average
+    * Any other method? LSTM (Long short-term memory)?
+  * Timeout should be relative to segment duration
+  * Abandon segment download before running into an empty buffer
+  * Related issues
+    * Separate project board for related issues: https://github.com/Dash-Industry-Forum/dash.js/projects/3 
+    * Abandon request rule : https://github.com/Dash-Industry-Forum/dash.js/issues/3840
+    * Stability at high bitrates: https://github.com/Dash-Industry-Forum/dash.js/issues/3853
+    * CMCD mtp field: https://github.com/Dash-Industry-Forum/dash.js/issues/3740
+    * Low latency throughput calculation: https://github.com/Dash-Industry-Forum/dash.js/issues/3538
+
+#### Future topics
+* ARI track
+  * Parse track information and dispatch them via event
+  * @Daniel: Ask Thomas about slide deck explaining usage and use cases
+* PRFT box parsing
+* Content Steering
+  * Server needed, but could easily be added
+  * Document: https://onedrive.live.com/edit.aspx?resid=D699C028F8104923!42739&ithint=file%2cdocx&authkey=!AGAGj2Ol2gjLgS4
+  * F2F discussion item
+* Support for adaptation-set-switching <SupplementalProperty>
+* MSE in webworkers
+* Improve developer documentation
+* New reference UI
+* Improved XML parsing
+  * Push up in priority
+  * Compare the object model
+  * Discuss in the F2F
+  * Might improve the existing library
+  *  update
+  *  remove unused non "_asArray" representation
+
+#### Other items
+* Casey/CBS planning to do some contributions regarding multiperiod 
+
 ## Minutes 14th April 2022
 
 Participants: Ali Begen, Nabajeet Barman, Will Law, Daniel Silhavy
