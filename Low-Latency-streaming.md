@@ -441,7 +441,7 @@ newRate = (1 - cpr) + s;
 * `d` is defined as a multiple of the delta latency or the delta buffer
 * `Math.E` represents the base of natural logarithms, e, approximately 2.718.
 
-If the current live latency is greater larger than the target latency `d` is positive, otherwise `d` is negative. Consequently, if the playback rate needs to be incremented to reach the target latency the equation `Math.pow(Math.E, -d)` will result in values smaller than 1. For negative `d` values, situations in which the playback rate should be decreased, the equation `Math.pow(Math.E, -d)` will result in values greater than 1.
+If the current live latency is larger than the target latency then `d` is positive, otherwise `d` is negative. Consequently, if the playback rate needs to be incremented to reach the target latency the equation `Math.pow(Math.E, -d)` will result in values smaller than 1. For negative `d` values, situations in which the playback rate should be decreased, the equation `Math.pow(Math.E, -d)` will result in values greater than 1.
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Exp.svg/2880px-Exp.svg.png" height="400" />
  
