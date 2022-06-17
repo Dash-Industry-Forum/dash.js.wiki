@@ -21,10 +21,10 @@
 #### Documentation on Github pages (Daniel)
 * See https://dsilhavy.github.io/dashjs-jekyll-documentation/
 
-### Short break 15:00 - 15:15 (all)
-
 #### Subtitle Rendering in LL DASH (Andreas Tai)
 * See https://github.com/Dash-Industry-Forum/dash.js/discussions/3912#discussioncomment-2955060
+
+### Short break 15:00 - 15:15 (all)
 
 #### Throughput and ABR refactoring (Daniel)
 * Changes to the ABR and throughput implementation
