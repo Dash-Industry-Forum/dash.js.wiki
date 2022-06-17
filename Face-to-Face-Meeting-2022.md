@@ -10,7 +10,7 @@
 * The latest features and additions
 * Related projects & activities
 
-### Features & Demos (14:00 - 16:00) (all)
+### Features & Demos (14:00 - 16:30) (all)
 
 #### Catchup logic (Daniel)
 * Recent changes to the low latency catchup logic
@@ -42,13 +42,13 @@
 
 #### Demo: ABR testbed (Vinay, Björn)
 
-### Short break (16:00 - 16:15)
+### Short break (16:15 - 16:30)
 
 ### Developer workflows: Tools and more
 * Which tools are you using for development
 * Any tips & tricks to be shared?
 
-### Roadmap planing 16:15 - 17:15 (all)
+### Roadmap planing 16:30 - 17:00 (all)
 * ARI track
   * Parse track information and dispatch them via event
 * PRFT box parsing
@@ -62,7 +62,7 @@
 * Preload support
   * https://github.com/Dash-Industry-Forum/dash.js/issues/3954
 
-### Other discussion items (17:15 - 17:45)
+### Other discussion items (17:00 - 17:30)
 * dash.js Release cycle
 * Coordination: Slack, Google Groups, Github
 * How to attract more developers?
