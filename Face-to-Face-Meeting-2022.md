@@ -42,11 +42,11 @@
 
 #### Demo: ABR testbed (Vinay, Björn)
 
-### Short break (16:15 - 16:30)
-
 ### Developer workflows: Tools and more
 * Which tools are you using for development
 * Any tips & tricks to be shared?
+
+### Short break (16:15 - 16:30)
 
 ### Roadmap planing 16:30 - 17:00 (all)
 * ARI track
