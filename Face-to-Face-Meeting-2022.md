@@ -21,6 +21,12 @@
 #### Documentation on Github pages (Daniel)
 * See https://dsilhavy.github.io/dashjs-jekyll-documentation/
 
+#### AdaptationSet selection mechanism
+https://github.com/Dash-Industry-Forum/dash.js/issues/3961
+
+#### Player benchmarks
+* Any benchmarks to compare performance of different players against each other
+
 #### Subtitle Rendering in LL DASH (Andreas Tai)
 * See https://github.com/Dash-Industry-Forum/dash.js/discussions/3912#discussioncomment-2955060
 
