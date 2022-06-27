@@ -1,5 +1,5 @@
-## F2F Agenda
-* Timeslot: 20.06.2022 - 13:00 - 18:00
+### Attendance
+Björn Altmann, Vinay Rosenberg, Aswin Pyakurel, Babak Taraghi, Torbjörn Einarson, Wolfgang Schildbach, Will Law, Bernd Czelhan, David Eisenbacher, Moritz Fuchs, Görkem Güclü, Stefan Pham, Stephan Schreiner, Guillaume Bichot, Ali Begen, Cise Midoglu, Andreas Tai  
 
 ### Welcome session 13:00 - 13:30 (all)
 * Introductions (all)
