@@ -2,8 +2,8 @@
 Björn Altmann, Vinay Rosenberg, Aswin Pyakurel, Babak Taraghi, Torbjörn Einarson, Wolfgang Schildbach, Will Law, Bernd Czelhan, David Eisenbacher, Moritz Fuchs, Görkem Güclü, Stefan Pham, Stephan Schreiner, Guillaume Bichot, Ali Begen, Cise Midoglu, Andreas Tai, Daniel Silhavy
 
 ### Slides
-[catchup logic.pdf](https://github.com/Dash-Industry-Forum/dash.js/files/8989951/catchup.logic.pdf)
-[overview.pdf](https://github.com/Dash-Industry-Forum/dash.js/files/8989954/overview.pdf)
+* [catchup logic.pdf](https://github.com/Dash-Industry-Forum/dash.js/files/8989951/catchup.logic.pdf)
+* [overview.pdf](https://github.com/Dash-Industry-Forum/dash.js/files/8989954/overview.pdf)
 
 
 ### Welcome session 13:00 - 13:30 (all)
