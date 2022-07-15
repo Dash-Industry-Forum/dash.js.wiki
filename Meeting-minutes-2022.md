@@ -1,3 +1,169 @@
+## Meeting minutes 14.07.2022
+Participants: Stephan Schreiner, Will Law, Nicolas Weil, Daniel Silhavy
+
+### Face to Face meeting
+
+* 20th June : 13:00 - 18:00 
+* Registration open: https://www.eventbrite.com/e/dashjs-face-to-face-meeting-2022-tickets-311628327717
+* Meeting minutes: https://github.com/Dash-Industry-Forum/dash.js/wiki/European-2022-face-to-face-meeting,-June-20th
+
+### 4.4.1 release
+* Release candidate date: 15.07.2022
+* Release date 22.07.2022
+
+#### Features
+
+* Add support for specifying the start time of the stream as part of the initialize or the attachSource call
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3988
+  * VoD: Start time relative to first period
+  * Live:
+    * Option A: Start time relative to AST
+    * Option B: Start time relative to DVRWindow.start
+    * Option C: Start time relative to first period
+    * Option D: Start time: UTC time
+      * Use this one, aligns with posix attribute from MPD anchor
+      * See annex C of 23009-1
+
+#### Improvements
+* JSDoc cleanup 
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3968
+* Dispatch volumechange from the native video element via dedicated MediaPlayerEvent
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3969
+* Extends the License Request Complete event to include the original server response when DRM errors are reported
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3963
+* Add example for multi audio tracks with initial track selection
+  * https://github.com/Dash-Industry-Forum/dash.js/commit/b98673e661cd93dd5cd379a624b091a5160c8b77
+
+#### Bugfixes
+
+* Do not trigger inline and inband events multiple times after a manifesh refresh.
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3980
+* Account for events defined in different periods in the EventController.js
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3984
+  * In general: Increasing complexity for event handling
+    * Inline & Inband events
+    * Same IDs in different periods
+    * Version 0 vs. Version 1 events
+    * onReceive and onStart mode
+    * Handling after MPD updates
+      * Update events vs. ignore identical IDs
+      * Do not dispatch onReceive again
+    * Would be good to define test content for all the different variants with concrete expectations regarding client behavior.
+      * Reach out to Rufael, Nicolas
+        * AWS might have version 0 and version 1 events 
+      * Extend EMSG sample player to allow users to specify own urls
+        * http://reference.dashif.org/dash.js/nightly/samples/advanced/listening-to-SCTE-EMSG-events.html
+* Fix for a rounding error not allowing BUFFERING_COMPLETED to get fired
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3985
+* Fix _checkPortalSize and initialRatio caluculation for unsorted Representations in an AS
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3970
+* Fix text track enabling for MSS live streams
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3966
+* Fix bug in abandon request workflow. Also enable rule by default
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3944
+* Use lastBitrateCachingInfo.enabled and lastMediaSettingsCachingInfo.enabled
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3953
+* Check for keyPairs in clearkeys object before updating the key session
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3939
+* Fix/clearkey from ref UI: Check for initData in protData before overwriting
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3942
+* Fix SegmentTimeline's segment getter from requested time
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3928
+* Fix wrong description of PLAYBACK_LOADED_DATA event
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3978
+* Fix a bug that lead to undefined customParametersModel after calling Mediaplayer.reset()
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3979 
+
+#### Open
+
+* Fix d trace httpList metric reporting
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3986
+* Overwrite manifest mediaPresentationDuration if duration mismatch
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3971
+  * Only applied if enabled via settings and if mediaPresentationDuration is longer than Period durations. Any concerns with this?
+ 
+
+### Next releases
+
+#### In Progress
+
+* ABR testbed
+  * Collect test results of open-source players to test against
+  * Competing clients in same limited network
+  * Discussing synergies and cooperation in SVA - Players and Playback Study Group Call
+* New documentation based on Github pages
+  * Current draft: https://github.com/dsilhavy/dashjs-jekyll-documentation 
+* Looking into throughput and ABR
+  * https://github.com/Dash-Industry-Forum/dash.js/pull/3776
+  * Fix for AbandonRequestRule: https://github.com/Dash-Industry-Forum/dash.js/pull/3944
+  * Implemented Resource Timing API for XHR
+    * https://developer.mozilla.org/en-US/docs/Web/API/Resource_Timing_API/Using_the_Resource_Timing_API
+  * Found an issue with current XHR throughput calculation
+    * Progress event is used, "firstByteDate" is set to timestamp of first progress event. By then already some bytes have been received. The timestamp does not account for those bytes since firstByteDate is used as the starting timestamp. See slides for detailed explanation: https://members.dashif.org/wg/dash_js/document/4682
+  * Currently, reworking code structure for throughput calculation and adding new calculation methods
+    * Split storing of traces and concrete calculation into ThroughputModel and ThroughputController classes 
+    * Harmonic mean (new), Arithmetic mean, Exponential Weighted Moving Average
+    * Any other method? LSTM (Long short-term memory)?
+  * Timeout should be relative to segment duration
+  * Abandon segment download before running into an empty buffer
+  * Related issues
+    * Separate project board for related issues: https://github.com/Dash-Industry-Forum/dash.js/projects/3 
+    * Abandon request rule : https://github.com/Dash-Industry-Forum/dash.js/issues/3840
+    * Stability at high bitrates: https://github.com/Dash-Industry-Forum/dash.js/issues/3853
+    * CMCD mtp field: https://github.com/Dash-Industry-Forum/dash.js/issues/3740
+    * Low latency throughput calculation: https://github.com/Dash-Industry-Forum/dash.js/issues/3538
+  * CMCD Whitelisting
+
+### Future topics
+
+* Improved track selection
+  * PRs from Dolby incoming
+  * https://github.com/Dash-Industry-Forum/dash.js/issues/3976
+  * https://github.com/Dash-Industry-Forum/dash.js/issues/3961
+* Multiperiod improvements
+  * Consistent track selection
+  * CBS doing some stuff
+* ARI track
+  * Parse track information and dispatch them via event
+  * Discussion in Live TF
+* PRFT box parsing
+* Adjusted catchup logic
+  * See discussion at f2f
+  * set the target live delay to the seek target. Catchup mechanism is applied at this “new” live delay. We need to maintain the original live delay if the user wants to seek back to the initial live edge.
+* Content Steering
+  * Server needed, but could easily be added
+  * Document: https://onedrive.live.com/edit.aspx?resid=D699C028F8104923!42739&ithint=file%2cdocx&authkey=!AGAGj2Ol2gjLgS4
+* Support for adaptation-set-switching <SupplementalProperty>
+* MSE in webworkers
+* Improve developer documentation
+* New reference UI
+* New/Improved controlbars
+  * Export as a module
+  * React, Vue?
+  * Student project?
+* Improved XML parsing
+  * Push up in priority
+  * Compare the object model
+  * Discuss in the F2F
+  * Might improve the existing library
+    * update
+    * remove unused non "_asArray" representation
+
+### Other items
+
+* Content Steering questions
+  * BaseURLs can have same serviceLocation:
+    * This attribute specifies a relationship between Base URLs such that BaseURL elements with the same @serviceLocation value are likely to have their URLs resolve to services at a common network location, for example a common Content Delivery Network.
+    * DASH_pathway might report value of a BaseURL that is currently blacklisted. Is this ok?
+    * Will to file update to spec: Adjust content steering spec to have unique serviceLocation element. No similar serviceLocation element for multiple BaseURLs
+    * Nicolas: Different steering for ad and primary content. How to differentiate?
+  * Might use different ServiceLocations for audio and video. What to report as DASH_pathway?
+  * How to steer MPD location?
+    * Location element needs an identifier like @serviceLocation
+    * Or use full location as the id
+      * Problems with query strings and token, strip them off in the player?
+  * What to report as DASH_throughput? Segments might be coming from different BaseURLs/CDNs. Differentiate between audio and video?
+    * Video preferred, only use audio if audio only manifest
 ## Meeting minutes 10.06.2022
 
 Participants: Stephan Schreiner, Ali Begen, Casey Occialini, Nabajeet, Nicolas Weil, Daniel Silhavy
