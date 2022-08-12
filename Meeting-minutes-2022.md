@@ -1,3 +1,247 @@
+## Meeting minutes 11.08.2022
+Participants:  Ali Begen, Casey Occhialini, Daniel Silhavy
+
+### 4.4.1
+
+-   Released: 25.07.2022
+
+#### Main changes (complete release notes can be found at the link below)
+
+-   Add support for specifying the start time of the stream as part of
+    the initialize or the attachSource call. A demo can be found here
+
+-   Fix errors when dispatching inline and inband events after manifest
+    refreshes
+
+-   ABR: Fix bugs in abandon request workflow and enable the rule by
+    default
+
+-   Check for keyPairs in clearkeys object before updating the key
+    session
+
+ 
+
+#### Release information
+
+-   Complete
+    Release notes: <https://github.com/Dash-Industry-Forum/dash.js/releases/tag/v4.4.1>
+
+-   DASH-IF Hosted
+    Player:  <https://reference.dashif.org/dash.js/v4.4.1/samples/dash-if-reference-player/index.html>
+
+-   Samples
+    Page: <https://reference.dashif.org/dash.js/v4.4.1/samples/index.html>
+
+ 
+
+### Next release (4.5.0)
+
+-   <https://github.com/Dash-Industry-Forum/dash.js/milestone/50>
+
+#### Done
+
+-   Fix: Initialize DRM with robustnessLevel settings
+
+    -   <https://github.com/Dash-Industry-Forum/dash.js/pull/4023>
+
+-   Implement new catchup seeking/pausing logic as discussed during the
+    F2F
+
+    -   <https://github.com/Dash-Industry-Forum/dash.js/pull/4003>
+
+    -   Adjust live delay when user seeks and pauses the video and then
+        apply catchup mechanism at this new target delay
+
+    -   Save the original live delay and allow the app to seek back to
+        this initial value by calling *player.seekToLive*
+
+    -   *latencyThreshold* has been removed
+
+-   Lower minPlaybackRateChange for non Safari browsers depending on the
+    maximum catchup rate
+
+    -   <https://github.com/Dash-Industry-Forum/dash.js/pull/4020>
+
+-   Add user agent parser to enable reliable browser name and version
+    parsing
+
+    -   <https://github.com/Dash-Industry-Forum/dash.js/pull/4001>
+
+-   Fix stalling when using buffer.fastSwitchEnabled. 
+
+    -   <https://github.com/Dash-Industry-Forum/dash.js/pull/4004>
+
+-   Pass URL info to modifyRequestHeader
+
+    -   <https://github.com/Dash-Industry-Forum/dash.js/pull/3996>
+
+-   Add hashtag mechanism to sample sections
+
+    -   <https://github.com/Dash-Industry-Forum/dash.js/pull/4002>
+
+    -   Example: <https://reference.dashif.org/dash.js/nightly/samples/index.html#LiveLowLatency>
+
+-   Add popup notification to low latency testplayer page
+
+    -   <https://github.com/Dash-Industry-Forum/dash.js/commit/09c5016b69cd8eaf2d69a9b2a5839646ce8a4aa1>
+
+-   Fix wrong call to \_abortBeforeAppend
+
+    -   <https://github.com/Dash-Industry-Forum/dash.js/pull/4019>
+
+#### In Progress (might be part of this release)
+
+-   Looking into throughput and ABR
+
+    -   <https://github.com/Dash-Industry-Forum/dash.js/pull/3776>
+
+    -   Fix for
+        AbandonRequestRule: <https://github.com/Dash-Industry-Forum/dash.js/pull/3944>
+
+    -   Implemented Resource Timing API for XHR
+
+        -   <https://developer.mozilla.org/en-US/docs/Web/API/Resource_Timing_API/Using_the_Resource_Timing_API>
+
+    -   Found an issue with current XHR throughput calculation
+
+        -   Progress event is used, "firstByteDate" is set to timestamp
+            of first progress event. By then already some bytes have
+            been received. The timestamp does not account for those
+            bytes since firstByteDate is used as the starting timestamp.
+            See slides for detailed
+            explanation: <https://members.dashif.org/wg/dash_js/document/4682>
+
+    -   Currently, reworking code structure for throughput calculation
+        and adding new calculation methods
+
+        -   Split storing of traces and concrete calculation into
+            ThroughputModel and ThroughputController classes 
+
+        -   Harmonic mean (new), Arithmetic mean, Exponential Weighted
+            Moving Average
+
+        -   Any other method? LSTM (Long short-term memory)?
+
+    -   Timeout should be relative to segment duration
+
+    -   Abandon segment download before running into an empty buffer
+
+    -   Related issues
+
+        -   Separate project board for related
+            issues: <https://github.com/Dash-Industry-Forum/dash.js/projects/3> 
+
+        -   Abandon request rule
+            : <https://github.com/Dash-Industry-Forum/dash.js/issues/3840>
+
+        -   Stability at high
+            bitrates: <https://github.com/Dash-Industry-Forum/dash.js/issues/3853>
+
+        -   CMCD mtp
+            field: <https://github.com/Dash-Industry-Forum/dash.js/issues/3740>
+
+        -   Low latency throughput
+            calculation: <https://github.com/Dash-Industry-Forum/dash.js/issues/3538>
+
+-   CMCD Whitelisting
+
+### Future topics
+
+-   Improved track selection
+
+    -   PRs from Dolby incoming
+
+    -   <https://github.com/Dash-Industry-Forum/dash.js/issues/3976>
+
+    -   <https://github.com/Dash-Industry-Forum/dash.js/issues/3961>
+
+    -   <https://github.com/Dash-Industry-Forum/dash.js/pull/4015>
+
+    -   <https://github.com/Dash-Industry-Forum/dash.js/pull/4018>
+
+-   Multiperiod improvements
+
+    -   Consistent track selection
+
+    -   CBS doing some stuff
+
+-   ARI track
+
+    -   Parse track information and dispatch them via event
+
+    -   Discussion in Live TF
+
+-   PRFT box parsing
+
+-   Content Steering
+
+    -   Server needed, but could easily be added
+
+    -   Document: <https://onedrive.live.com/edit.aspx?resid=D699C028F8104923!42739&ithint=file%2cdocx&authkey=!AGAGj2Ol2gjLgS4>
+
+    -   F2F discussion item
+
+-   Support for adaptation-set-switching \<SupplementalProperty>
+
+-   MSE in webworkers
+
+-   Improve developer documentation
+
+-   New reference UI
+
+-   New/Improved controlbars
+
+    -   Export as a module
+
+    -   React, Vue?
+
+    -   Student project?
+
+    -   Mux MediaChrome project, web component based UI can be used with
+        dash.js
+
+-   Improved XML parsing
+
+    -   Push up in priority
+
+    -   Compare the object model
+
+    -   Discuss in the F2F
+
+    -   Might improve the existing library
+
+        -   update
+
+        -   remove unused non "\_asArray" representation
+
+-   ABR testbed
+
+    -   Collect test results of open-source players to test against
+
+    -   Competing clients in same limited network
+
+    -   Discussing synergies and cooperation in SVTA - Players and
+        Playback Study Group Call
+
+-   New documentation based on Github pages
+
+    -   Current
+        draft: <https://github.com/dsilhavy/dashjs-jekyll-documentation> 
+
+### Other items
+
+-   Reference page incident: Company used dash.js in a way that kills
+    our EC2 instances. Linked directly
+    to <https://reference.dashif.org/dash.js/v3.2.2/dist/dash.all.debug.js> from
+    their production app. Reference client hosted on GoDaddy was not
+    available anymore.
+
+    -   Conclusion/Plan: We move the reference client to
+        cdn.dashjs.org/dashjs and use CNAME record to map to this URL.
+
+    -   Daniel to upload all the relevant files and then do a check.
+
+
 ## Meeting minutes 14.07.2022
 Participants: Stephan Schreiner, Will Law, Nicolas Weil, Daniel Silhavy
 
