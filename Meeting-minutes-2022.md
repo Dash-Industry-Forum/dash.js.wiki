@@ -1,3 +1,145 @@
+## Meeting minutes 10.11.2022
+Participants: Stephan Schreiner, Torbjörn Einarsson, Will Law, Gwendal Simon, Cise Midoglu, Casey Occhialini, Daniel Silhavy
+
+## Version 4.5.0
+
+- Released: 28.09.2022
+
+### Main changes  (complete release notes can be found at the link below)
+
+- Features
+  - Add support for content steering as defined in the [IOP specification](https://dashif.org/docs/DASH-IF-CTS-00XX-Content-Steering-Community-Review.pdf)
+  - New playback catchup seeking/pausing logic: Adjust the liveDelay when the user seeks/pauses. Then catchup mode is applied with the new live delay as target value.By calling player.seekToLive() the app can jump back to this original live delay
+  - Allow requests to be modified in an async manner.
+  - Matcher" for the XML parser; it checks @lang attributes read from MPDs and normalizes them into a BCP-47 compliant format. In addition, normalize language tags provided through dash.js' setInitialMediaSettingsFor()-API as Strings, while using RegExp through this API is maintained.
+- Improvements/ Bugfixes
+  - Fixes the selection of a key system with parameters specified by the application. As an example, the robustnessLevel can be specified individually for audio and video tracks. Before this PR, only one of the provided values was used, either audio or video.
+  - Lower minPlaybackRateChange for non-Safari browsers depending on the maximum catchup rate. Otherwise the target live delay is not reached for low catchup rates.
+
+### Release information
+
+- Complete Release notes: [https://github.com/Dash-Industry-Forum/dash.js/releases/tag/v4.5.0](https://github.com/Dash-Industry-Forum/dash.js/releases/tag/v4.5.0)
+- Reference Player: [https://reference.dashif.org/dash.js/v4.5.0/samples/dash-if-reference-player/index.html](https://reference.dashif.org/dash.js/v4.5.0/samples/dash-if-reference-player/index.html)
+- Samples: [https://reference.dashif.org/dash.js/v4.5.0/samples/index.html](https://reference.dashif.org/dash.js/v4.5.0/samples/index.html)
+
+## Version 4.5.1
+
+- [https://github.com/Dash-Industry-Forum/dash.js/milestone/51](https://github.com/Dash-Industry-Forum/dash.js/milestone/51)
+- Release date: Tomorrow, 2022-11-11
+
+### Done
+
+- Fix a bug that lead to wrong selection of initial WebVTT track
+  - [https://github.com/Dash-Industry-Forum/dash.js/pull/4086](https://github.com/Dash-Industry-Forum/dash.js/pull/4086)
+- This PR adds an example which shows how a dash.js player can be connected to a TimingObject.
+  - [https://github.com/Dash-Industry-Forum/dash.js/pull/4064](https://github.com/Dash-Industry-Forum/dash.js/pull/4064)
+  - See Demuxed Talk
+  - What happens when player buffers
+  - Is there a master
+    - How is the master selected? Always the first one
+- Separate settings matcher functions to work on each of the properties provided by the application individualy
+  - [https://github.com/Dash-Industry-Forum/dash.js/pull/4018](https://github.com/Dash-Industry-Forum/dash.js/pull/4018)
+- Separate playbackRate into a min and max value. This means the application of rates can be the same between ServiceDescription and dash.js settings.
+  - [https://github.com/Dash-Industry-Forum/dash.js/pull/4054](https://github.com/Dash-Industry-Forum/dash.js/pull/4054)
+- Add settings attribute to define manifest request timeout value
+  - [https://github.com/Dash-Industry-Forum/dash.js/pull/4082](https://github.com/Dash-Industry-Forum/dash.js/pull/4082)
+- Fix buffer pruning range for buffer ahead: Use continuous buffer to not introduce gaps.
+  - [https://github.com/Dash-Industry-Forum/dash.js/pull/4056](https://github.com/Dash-Industry-Forum/dash.js/pull/4056)
+- Fix Typescript typing in MediaPlayer.on() method
+  - [https://github.com/Dash-Industry-Forum/dash.js/pull/4058](https://github.com/Dash-Industry-Forum/dash.js/pull/4058)
+- Limit the seek range to the duration of the content
+  - [https://github.com/Dash-Industry-Forum/dash.js/pull/4057](https://github.com/Dash-Industry-Forum/dash.js/pull/4057)
+- Add min width to video time of Controlbar to overcome issues when seeking between a time less than one hour and a time larger than one hour
+  - [https://github.com/Dash-Industry-Forum/dash.js/commit/2a398d841796c36c451ca96a75d61d002e7a6151](https://github.com/Dash-Industry-Forum/dash.js/commit/2a398d841796c36c451ca96a75d61d002e7a6151)
+- Fix rounding issue when finding right time to seek over gaps
+  - [https://github.com/Dash-Industry-Forum/dash.js/pull/4068](https://github.com/Dash-Industry-Forum/dash.js/pull/4068)
+- Some platforms provide changeType as a function but actually using it causes problems when switching between tracks with different codecs. This PR adds a settings flag to disable the usage of changeType even when it is available on the platform.
+  - [https://github.com/Dash-Industry-Forum/dash.js/pull/4069](https://github.com/Dash-Industry-Forum/dash.js/pull/4069)
+- Only run Github actions if we are on the official repository
+  - [https://github.com/Dash-Industry-Forum/dash.js/pull/4079](https://github.com/Dash-Industry-Forum/dash.js/pull/4079)
+- Add supplementalProperties to index.d.ts and MediaInfo.js
+  - [https://github.com/Dash-Industry-Forum/dash.js/pull/4080](https://github.com/Dash-Industry-Forum/dash.js/pull/4080)
+- Catch errors when applying styles ob WebVTT cue
+  - [https://github.com/Dash-Industry-Forum/dash.js/pull/4081](https://github.com/Dash-Industry-Forum/dash.js/pull/4081)
+- Fix an issue that causes an exception when calling extendedFilter an empty string
+  - [https://github.com/Dash-Industry-Forum/dash.js/pull/4085](https://github.com/Dash-Industry-Forum/dash.js/pull/4085)
+- Set minimum catchup rate in LL testplayer to -0.1
+  - [https://github.com/Dash-Industry-Forum/dash.js/commit/b63d175ad85c0c622a4af466560895b54b067788](https://github.com/Dash-Industry-Forum/dash.js/commit/b63d175ad85c0c622a4af466560895b54b067788)
+
+## Version 4.6.0
+
+- Improved XML parsing
+  - [https://github.com/Dash-Industry-Forum/dash.js/pull/3412](https://github.com/Dash-Industry-Forum/dash.js/pull/3412)
+
+## Backlog
+
+- Support for adaptation-set-switching \<SupplementalProperty\>
+- Content Steering
+  - Optimizations: [https://github.com/Dash-Industry-Forum/dash.js/issues/4034](https://github.com/Dash-Industry-Forum/dash.js/issues/4034)
+  - Compare to next iteration of specification
+  - Use LiveSim as a steering server?
+    - Different encodings for the n CDNs
+    - Different subtitles
+  - Content Steering Server spec coming from CTA WAVE
+    - Will to reach out to Zach and discuss with Apple
+  - Steering Content from Will
+    - [https://dash.akamaized.net/akamai/tos/tears-live-steering-2.mpd](https://dash.akamaized.net/akamai/tos/tears-live-steering-2.mpd)
+- Support for CMSD
+- ABR optimizations
+  - [https://github.com/Dash-Industry-Forum/dash.js/pull/3776](https://github.com/Dash-Industry-Forum/dash.js/pull/3776)
+- Multiperiod improvements
+  - Consistent track selection
+  - CBS doing some stuff
+- ARI track
+  - Parse track information and dispatch them via event
+  - Discussion in Live TF
+- PRFT box parsing
+  - Additional logic required to use this information
+- MSE in webworkers
+- Preload functionality
+  - Prebuffer segments in virtual buffer before appending them via MSE
+  - Enables ad insertion on HbbTV devices that typically only have one decoder
+- Custom rendering of WebVTT instead of native rendering
+  - [https://github.com/Dash-Industry-Forum/dash.js/tree/fix/webvttHbbtv](https://github.com/Dash-Industry-Forum/dash.js/tree/fix/webvttHbbtv)
+  - [https://github.com/Dash-Industry-Forum/dash.js/issues/4032](https://github.com/Dash-Industry-Forum/dash.js/issues/4032)
+- Textrack Optimizations?
+  - See Dan Sparacios talk from Demuxed
+- Improve developer documentation
+- New reference UI
+- New/Improved controlbars
+  - Export as a module
+  - React, Vue?
+  - Student project?
+  - Mux MediaChrome project, web component based UI can be used with dash.js
+- ABR testbed
+  - Collect test results of open-source players to test against
+  - Competing clients in same limited network
+  - Discussing synergies and cooperation in SVTA - Players and Playback Study Group Call
+- New documentation based on Github pages
+  - Current draft: [https://github.com/dsilhavy/dashjs-jekyll-documentation](https://github.com/dsilhavy/dashjs-jekyll-documentation)
+
+## Other items
+
+- dash.js awards
+  - Extend deadline to May or say no submissions achieve the criteria
+    - Hand out at F2F meeting in May
+  - Use money for challenge or other related task
+    - [https://2023.acmmmsys.org/participation/challenges/](https://2023.acmmmsys.org/participation/challenges/)
+    - No clear solution
+    - Dashboards and quality assessment tool required
+    - @Daniel: Create thread on Github
+- Move to Akamai CDN
+  - Example:
+    - [https://cdn.dashjs.org/dash.js/nightly/samples/dash-if-reference-player/index.html](https://cdn.dashjs.org/dash.js/nightly/samples/dash-if-reference-player/index.html)
+    - [http://reference.dashif.org/dash.js/nightly/samples/dash-if-reference-player/index.html](http://reference.dashif.org/dash.js/nightly/samples/dash-if-reference-player/index.html)
+  - Adjust CNAME, @Daniel to send mail to Angela
+- Presentations
+  - Will: DASH Content Steering - [https://www.facebook.com/atscaleevents/videos/413100761015390/](https://www.facebook.com/atscaleevents/videos/413100761015390/)
+  - Daniel: Streamlining WebRTC and DASH for Near-Real-Time Media Delivery
+  - Demuxed
+    - Recordings to be published
+    - Will, Ali, Cise, Chris
+
 ## Meeting minutes 11.08.2022
 Participants:  Ali Begen, Casey Occhialini, Daniel Silhavy
 
