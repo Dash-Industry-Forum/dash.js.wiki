@@ -297,18 +297,17 @@ In order to maintain a consistent live edge dash.js either adjusts the playback 
 In order to determine whether the catchup mechanism should be enabled the following logic is applied:
 
 ```javascript
-function _defaultNeedToCatchUp(currentLiveLatency, liveDelay, liveCatchupLatencyThreshold, minDrift) {
-  try {
-        const latencyDrift = Math.abs(_getLatencyDrift());
+function _defaultNeedToCatchUp() {
+        try {
+            const latencyDrift = Math.abs(_getLatencyDrift());
 
-        return latencyDrift > 0;
-       } catch (e) {
-        return false;
+            return latencyDrift > 0;
+        } catch (e) {
+            return false;
         }
 }
 ```
-
-The latency drift is compared against the minimum allowed drift `minDrift`. In addition, the catchup mechanism is only applied if the current live latency is smaller than the defined threshold in `latencyThreshold` (see dash.js configuration above). 
+ 
 
 In case the catchup mechanism is applied the new playback rate is calculated the following way:
 
@@ -356,7 +355,7 @@ minPlaybackRateChange = isSafari ? 0.25 : 0.02;
 The LoL+ based catchup mechanism follows the same principles as the default catchup mechanism. In the first step dash.js checks if the catchup mechanism should be applied:
 
 ```javascript
-function _lolpNeedToCatchUpCustom(currentLiveLatency, liveDelay, minDrift, currentBuffer, playbackBufferMin, liveCatchupLatencyThreshold) {
+    function _lolpNeedToCatchUpCustom(currentBuffer, playbackBufferMin) {
         try {
             const latencyDrift = Math.abs(_getLatencyDrift());
 
@@ -364,9 +363,9 @@ function _lolpNeedToCatchUpCustom(currentLiveLatency, liveDelay, minDrift, curre
         } catch (e) {
             return false;
         }
-}
+    }
 ```
-Compared to the default catchup mechanism, the LoL+ based catchup check uses `playbackBufferMin`. If either the latency drift is larger than the minimum allowed drift `minDrift` or the current buffer length is smaller than the minimum buffer `playbackBufferMin` the catchup mode is activated. 
+Compared to the default catchup mechanism, the LoL+ based catchup check uses `playbackBufferMin`. If either the latency drift exceeds zero or the current buffer length is smaller than the minimum buffer `playbackBufferMin` the catchup mode is activated. 
 
 > Note that a change of playback rate can also mean that the playback rate is **decreased**. This can be useful to avoid buffer underruns.
 
