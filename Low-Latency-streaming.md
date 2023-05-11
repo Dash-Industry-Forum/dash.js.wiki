@@ -564,8 +564,6 @@ Weight selection module | weightObj.throughput, weightObj.latency, weightObj.buf
 ### Detailed code description
 The ABR algorithm used in LoL+ bitrate selection module is explained below in pseudocode and code snippets:
 
-<img src="http://reference.dashif.org/dash.js/markdown_images/lolp_pseudocode.png" height="600" />
-
 At each segment download, the bitrate selection module is triggered and works as follows:
 
 ##### (1) Obtain input parameters (pseudocode lines 4-10):
