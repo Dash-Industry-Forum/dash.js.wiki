@@ -51,8 +51,7 @@ Parameter | Description
 --- | --- 
 liveDelay | Lowering this value will lower latency but may decrease the player's ability to build a stable buffer. 
 maxDrift | Maximum latency deviation allowed before dash.js to do a seeking to live position
-playbackRate | Maximum catch-up rate, as a percentage, for low latency live streams.
-latencyThreshold | The maximum threshold for which live catch up is applied. For instance, if this value is set to 8 seconds, then live catchup is only applied if the current live latency is equal or below 8 seconds. The reason behind this parameter is to avoid an increase of the playback rate if the user seeks within the DVR window.
+playbackRate | Catch-up rate, as a percentage, for low latency live streams.
 
 The corresponding API call looks the following:
 
@@ -64,8 +63,10 @@ player.updateSettings({
          },
          liveCatchup: {
             maxDrift: 0,
-            playbackRate: 0.5,
-            latencyThreshold: 60    
+            playbackRate: {
+               min: 0.5
+               max: 0.5 
+            }
           }
     }
 });
