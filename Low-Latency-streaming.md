@@ -312,37 +312,31 @@ function _defaultNeedToCatchUp() {
 In case the catchup mechanism is applied the new playback rate is calculated the following way:
 
 ```javascript
-function _calculateNewPlaybackRateDefault(liveCatchUpPlaybackRate, currentLiveLatency, liveDelay, bufferLevel, currentPlaybackRate) {
-    const cpr = liveCatchUpPlaybackRate;
-    const deltaLatency = currentLiveLatency - liveDelay;
-    const d = deltaLatency * 5;
-
-    // Playback rate must be between (1 - cpr) - (1 + cpr)
-    // ex: if cpr is 0.5, it can have values between 0.5 - 1.5
-    const s = (cpr * 2) / (1 + Math.pow(Math.E, -d));
-    let newRate = (1 - cpr) + s;
-    // take into account situations in which there are buffer stalls,
-    // in which increasing playbackRate to reach target latency will
-    // just cause more and more stall situations
-    if (playbackStalled) {
-        // const bufferLevel = getBufferLevel();
-        if (bufferLevel > liveDelay / 2) {
-            // playbackStalled = false;
-            playbackStalled = false;
-        } else if (deltaLatency > 0) {
-            newRate = 1.0;
+  function _calculateNewPlaybackRateDefault(liveCatchUpPlaybackRates, currentLiveLatency, liveDelay, bufferLevel) {
+        // if we recently ran into an empty buffer we wait for the buffer to recover before applying a new rate
+        if (playbackStalled) {
+            return 1.0;
         }
-    }
 
-    // don't change playbackrate for small variations (don't overload element with playbackrate changes)
-    if (Math.abs(currentPlaybackRate - newRate) <= minPlaybackRateChange) {
-        newRate = null;
-    }
+        const deltaLatency = currentLiveLatency - liveDelay;
+        const cpr = (deltaLatency < 0) ? Math.abs(liveCatchUpPlaybackRates.min) : liveCatchUpPlaybackRates.max;
+        const d = deltaLatency * 5;
 
-    return {
-        newRate: newRate
-    };
-}
+        // Playback rate must be between (1 - cpr) - (1 + cpr)
+        // ex: if cpr is 0.5, it can have values between 0.5 - 1.5
+        const s = (cpr * 2) / (1 + Math.pow(Math.E, -d));
+        let newRate = (1 - cpr) + s;
+        // take into account situations in which there are buffer stalls,
+        // in which increasing playbackRate to reach target latency will
+        // just cause more and more stall situations
+        if (playbackController.getPlaybackStalled()) {
+            if (bufferLevel <= liveDelay / 2 && deltaLatency > 0) {
+                newRate = 1.0;
+            }
+        }
+
+        return newRate;
+    }
 ```
 
 Note that the new playback rate must differ from the current playback rate by a hardcoded threshold:
@@ -373,58 +367,44 @@ The new playback rate is calculated in the following way:
 
 ```javascript
 function _calculateNewPlaybackRateLolP(liveCatchUpPlaybackRate, currentLiveLatency, liveDelay, minDrift, playbackBufferMin, bufferLevel, currentPlaybackRate) {
-    const cpr = liveCatchUpPlaybackRate;
-    let newRate;
+let newRate;
 
-    // Hybrid: Buffer-based
-    if (bufferLevel < playbackBufferMin) {
-        // Buffer in danger, slow down
-        const deltaBuffer = bufferLevel - playbackBufferMin;  // -ve value
-        const d = deltaBuffer * 5;
-
-        // Playback rate must be between (1 - cpr) - (1 + cpr)
-        // ex: if cpr is 0.5, it can have values between 0.5 - 1.5
-        const s = (cpr * 2) / (1 + Math.pow(Math.E, -d));
-        newRate = (1 - cpr) + s;
-
-        logger.debug('[LoL+ playback control_buffer-based] bufferLevel: ' + bufferLevel + ', newRate: ' + newRate);
-    } else {
-        // Hybrid: Latency-based
-        // Buffer is safe, vary playback rate based on latency
-
-        // Check if latency is within range of target latency
-        const minDifference = 0.02;
-        if (Math.abs(currentLiveLatency - liveDelay) <= (minDifference * liveDelay)) {
-            newRate = 1;
-        } else {
-            const deltaLatency = currentLiveLatency - liveDelay;
-            const d = deltaLatency * 5;
+        // Hybrid: Buffer-based
+        if (bufferLevel < playbackBufferMin) {
+            // Buffer in danger, slow down
+            const cpr = Math.abs(liveCatchUpPlaybackRates.min); // Absolute value as negative delta value will be used.
+            const deltaBuffer = bufferLevel - playbackBufferMin; // -ve value
+            const d = deltaBuffer * 5;
 
             // Playback rate must be between (1 - cpr) - (1 + cpr)
             // ex: if cpr is 0.5, it can have values between 0.5 - 1.5
             const s = (cpr * 2) / (1 + Math.pow(Math.E, -d));
             newRate = (1 - cpr) + s;
+
+            logger.debug('[LoL+ playback control_buffer-based] bufferLevel: ' + bufferLevel + ', newRate: ' + newRate);
+        } else {
+            // Hybrid: Latency-based
+            // Buffer is safe, vary playback rate based on latency
+            const cpr = liveCatchUpPlaybackRates.max;
+            // Check if latency is within range of target latency
+            const minDifference = 0.02;
+            if (Math.abs(currentLiveLatency - liveDelay) <= (minDifference * liveDelay)) {
+                newRate = 1;
+            } else {
+                const deltaLatency = currentLiveLatency - liveDelay;
+                const d = deltaLatency * 5;
+
+                // Playback rate must be between (1 - cpr) - (1 + cpr)
+                // ex: if cpr is 0.5, it can have values between 0.5 - 1.5
+                const s = (cpr * 2) / (1 + Math.pow(Math.E, -d));
+                newRate = (1 - cpr) + s;
+            }
+
+            logger.debug('[LoL+ playback control_latency-based] latency: ' + currentLiveLatency + ', newRate: ' + newRate);
         }
 
-        logger.debug('[LoL+ playback control_latency-based] latency: ' + currentLiveLatency + ', newRate: ' + newRate);
-    }
-
-    if (playbackStalled) {
-        if (bufferLevel > liveDelay / 2) {
-            playbackStalled = false;
-        }
-    }
-
-    // don't change playbackrate for small variations (don't overload element with playbackrate changes)
-    if (Math.abs(currentPlaybackRate - newRate) <= minPlaybackRateChange) {
-        newRate = null;
-    }
-
-    return {
-        newRate: newRate
-    };
+        return newRate
 }
-
 ``` 
 
 If the buffer level is smaller than the buffer level defined in `playbackBufferMin` the playback rate is decreased. If the buffer is "safe", the playback rate is adjusted depending on the latency. 
@@ -558,7 +538,10 @@ player.updateSettings({
             liveDelay: 2
          },
          liveCatchup: {
-            playbackRate: 0.3,
+            playbackRate: {
+               min: 0.3
+               max: 0.3 
+            },
             playbackBufferMin: 0.5    
           }
     }
