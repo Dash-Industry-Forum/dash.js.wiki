@@ -2,7 +2,7 @@
 We have decided to have a monthly call to coordinate all the ongoing activities in dash.js and highlight potential features and issues which are relevant for the upcoming sprints. 
 
 * Next call: Thursday, August 11th 05:00pm - 06:00pm CEST 
-* Calendar Invite: https://owncloud.fokus.fraunhofer.de/index.php/s/lfTissXATKBmey6 
+* Calendar Invite: https://owncloud.fokus.fraunhofer.de/index.php/s/PCQ8WghhRzJsva1
 
 ### Meeting notes
 * [2022](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-minutes-2022)
