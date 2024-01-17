@@ -1,8 +1,7 @@
 ## Monthly Call
-We have decided to have a monthly call to coordinate all the ongoing activities in dash.js and highlight potential features and issues which are relevant for the upcoming sprints. 
+We have decided to have a monthly call to coordinate all the ongoing activities in dash.js and highlight potential features and issues which are relevant for the upcoming sprints. The monthly call is scheduled for every third Tuesday of a month. 
 
-* Next call: Thursday, August 11th 05:00pm - 06:00pm CEST 
-* Calendar Invite: https://owncloud.fokus.fraunhofer.de/index.php/s/PCQ8WghhRzJsva1
+* Next call: 20th Feb 2024
 
 ### Meeting notes
 * [2022](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-minutes-2022)
@@ -14,11 +13,11 @@ Monthly dash.js call
 Hosted by DASH-IF Administration
 
 Meeting link:
-* https://dashif.my.webex.com/dashif.my/j.php?MTID=mc377a1ce36815009ebd7c688a66fcd60
+* https://dashif.my.webex.com/dashif.my/j.php?MTID=m7691b14ed9ebc9b90c68117b350d7e50
 * Meeting number:2557 611 0549
 * Password:p6vXBcNx523
-* Occurs the second Thursday of every month effective Thursday, February 13, 2020 from 5:00 PM to 6:00 PM, Berlin (Germany) timezone. 
+* Occurs the third Tuesday of every month effective Tuesday, January 16, 2024
 
 ### Slack
-In addition, most of communication is done through Slack in a more dynamic and agile way.
-So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsites.net/). Community behind dash.js will be happy to attend any of your questions/concerns. 
+In addition, most communication is done through Slack in a more dynamic and agile way.
+So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsites.net/). The community behind dash.js will be happy to answer and respond to any of your questions/concerns. 
