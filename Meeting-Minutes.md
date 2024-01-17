@@ -4,9 +4,8 @@ We have decided to have a monthly call to coordinate all the ongoing activities 
 * Next call: 20th Feb 2024
 
 ### Meeting notes
-* [2022](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-minutes-2022)
-* [2021](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-Minutes-2021)
-* [Before 2021](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-minutes-before-2021)
+* [2024](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-minutes-2024)
+* [Before 2024](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-minutes-before-2024)
 
 ### Dial in data:
 Monthly dash.js call
