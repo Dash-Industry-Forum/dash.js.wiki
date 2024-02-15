@@ -19,4 +19,4 @@ Meeting link:
 
 ### Slack
 In addition, most communication is done through Slack in a more dynamic and agile way.
-So, please, feel free to join our Slack channel (https://dashif-slack.azurewebsites.net/). The community behind dash.js will be happy to answer and respond to any of your questions/concerns. 
+So, please, feel free to join our Slack channel (https://join.slack.com/t/dashif/shared_invite/zt-191r8cjva-4bu_5_SJ1U~d_oltjqWkEQ). The community behind dash.js will be happy to answer and respond to any of your questions/concerns. 
