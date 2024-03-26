@@ -12,10 +12,11 @@ Monthly dash.js call
 Hosted by DASH-IF Administration
 
 Meeting link:
-* https://dashif.my.webex.com/dashif.my/j.php?MTID=m7691b14ed9ebc9b90c68117b350d7e50
-* Meeting number:2557 611 0549
-* Password:p6vXBcNx523
-* Occurs the third Tuesday of every month effective Tuesday, January 16, 2024
+* https://dashif.my.webex.com/dashif.my/j.php?MTID=mc377a1ce36815009ebd7c688a66fcd60
+* Tuesday, Jan 16, 2024 8:00 am | 1 hour | (UTC-07:00) Pacific Time (US & Canada)
+* Occurs the third Tuesday of every month effective 1/16/2024 from 8:00 AM to 9:00 AM, (UTC-07:00) Pacific Time (US & Canada)
+* Meeting number: 2557 611 0549
+* Password: p6vXBcNx523
 
 ### Slack
 In addition, most communication is done through Slack in a more dynamic and agile way.
