@@ -64,7 +64,7 @@ player.updateSettings({
          liveCatchup: {
             maxDrift: 0,
             playbackRate: {
-               min: 0.5
+               min: 0.5,
                max: 0.5 
             }
           }
