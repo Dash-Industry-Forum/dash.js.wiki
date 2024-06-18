@@ -1,7 +1,7 @@
 ## Monthly Call
 We have decided to have a monthly call to coordinate all the ongoing activities in dash.js and highlight potential features and issues which are relevant for the upcoming sprints. The monthly call is scheduled for every third Tuesday of a month. 
 
-* Next call: 26th March 2024 16:00 - 17:00 CET
+* Next call: 18th June 2024 17:00 - 18:00 CET
 
 ### Meeting notes
 * [2024](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-minutes-2024)
