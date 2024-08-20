@@ -1,22 +1,16 @@
 ## Monthly Call
 We have decided to have a monthly call to coordinate all the ongoing activities in dash.js and highlight potential features and issues which are relevant for the upcoming sprints. The monthly call is scheduled for every third Tuesday of a month. 
 
-* Next call: 18th June 2024 17:00 - 18:00 CET
+* Next call: 20th August 2024 17:00 - 18:00 CEST
 
 ### Meeting notes
 * [2024](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-minutes-2024)
 * [Before 2024](https://github.com/Dash-Industry-Forum/dash.js/wiki/Meeting-minutes-before-2024)
 
 ### Dial in data:
-Monthly dash.js call
-Hosted by DASH-IF Administration
+All information can be found in the SVTA calendar: https://www.svta.org/svta-calendar/
 
-Meeting link:
-* https://dashif.my.webex.com/dashif.my/j.php?MTID=mc377a1ce36815009ebd7c688a66fcd60
-* Tuesday, Jan 16, 2024 8:00 am | 1 hour | (UTC-07:00) Pacific Time (US & Canada)
-* Occurs the third Tuesday of every month effective 1/16/2024 from 8:00 AM to 9:00 AM, (UTC-07:00) Pacific Time (US & Canada)
-* Meeting number: 2557 611 0549
-* Password: p6vXBcNx523
+The call is open to anyone who is interested in dash.js.
 
 ### Slack
 In addition, most communication is done through Slack in a more dynamic and agile way.
